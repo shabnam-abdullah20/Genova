@@ -99,6 +99,39 @@ FILES=inventory()
 CSV_DATA=load_csvs()
 PAPERS=load_papers()
 
+# Public interface scope: PCOS and Endometriosis only.
+# Source files remain untouched.
+if not FILES.empty:
+    _file_text=FILES.astype(str).agg(" ".join,axis=1)
+    FILES=FILES.loc[
+        ~_file_text.str.contains(
+            r"uterine|fibroid",
+            case=False,
+            na=False
+        )
+    ].reset_index(drop=True)
+
+CSV_DATA=[
+    (p,df) for p,df in CSV_DATA
+    if not re.search(
+        r"uterine|fibroid",
+        str(p),
+        re.I
+    )
+]
+
+PAPERS=[
+    p for p in PAPERS
+    if not re.search(
+        r"uterine|fibroid",
+        str(p.get("title",""))+" "+
+        str(p.get("text",""))+" "+
+        str(p.get("source","")),
+        re.I
+    )
+]
+
+
 # ---------- LITERATURE RETRIEVAL ----------
 @st.cache_resource(show_spinner=False)
 def paper_index(texts):
@@ -106,14 +139,52 @@ def paper_index(texts):
     mat=vec.fit_transform(texts) if texts else None
     return vec,mat
 
-def retrieve(query,k=5):
+def _retrieve_tfidf(query,k=None):
     if not PAPERS: return []
     texts=[p["title"]+" "+p["text"] for p in PAPERS]
     vec,mat=paper_index(tuple(texts))
     q=vec.transform([query])
     scores=cosine_similarity(q,mat).ravel()
-    order=np.argsort(scores)[::-1][:k]
-    return [(PAPERS[i],float(scores[i])) for i in order if scores[i]>0]
+    order=np.argsort(scores)[::-1]
+    results=[(PAPERS[i],float(scores[i])) for i in order if scores[i]>0]
+    return results if k is None else results[:k]
+
+def retrieve(query,k=5):
+    results=_retrieve_tfidf(query)
+    if not results:
+        return []
+
+    model_path=LIT/"xgboost_reranker.joblib"
+
+    if model_path.exists() and XGBRanker is not None:
+        try:
+            import joblib
+            model=joblib.load(model_path)
+
+            features=np.asarray(
+                [[score,len(p["text"])] for p,score in results],
+                dtype=float
+            )
+
+            predictions=model.predict(features)
+
+            ranked=sorted(
+                zip(results,predictions),
+                key=lambda item:float(item[1]),
+                reverse=True
+            )
+
+            return [
+                (item[0][0],float(item[1]))
+                for item in ranked[:k]
+            ]
+
+        except Exception as e:
+            st.warning(
+                f"XGBoost unavailable; using TF-IDF ranking. Details: {e}"
+            )
+
+    return results[:k]
 
 def feedback_path():
     return LIT/"relevance_labels.csv"
@@ -136,7 +207,7 @@ def train_ranker():
     # Build query-paper features from retrieval score and text similarity.
     rows=[]
     for q,g in labels.groupby("query",sort=False):
-        retrieved=retrieve(q,len(PAPERS))
+        retrieved=_retrieve_tfidf(q)
         scores={p["id"]:s for p,s in retrieved}
         for _,r in g.iterrows():
             paper=next((p for p in PAPERS if p["id"]==r.paper_id),None)
@@ -184,14 +255,11 @@ with st.sidebar:
     st.divider()
     page=st.radio("WORKSPACES",[
         "Research overview","PCOS workspace","Endometriosis workspace",
-        "Uterine fibroids","Gene & evidence explorer","Model evaluation",
+        "Gene & evidence explorer","Model evaluation",
         "Literature intelligence","Data provenance","Settings"
     ],label_visibility="visible")
     st.divider()
-    st.caption("THREE-DISEASE INTEGRATION")
-    st.markdown("**PCOS** · Evidence available")
-    st.markdown("**Endometriosis** · Evidence available")
-    st.markdown("**Fibroids** · Pending data")
+    st.caption("PCOS · Endometriosis")
     st.caption("GENOVA · Research build")
 
 def hero(eyebrow,title,subtitle):
@@ -207,42 +275,74 @@ def section_csv(disease_terms):
 
 if page=="Research overview":
     hero("RESEARCH INTELLIGENCE PLATFORM","Evidence before conclusions.",
-         "A multi-disease research environment for gene prioritisation, model evaluation and literature evidence.")
-    a,b,c,d=st.columns(4)
+         "A focused research environment for PCOS, Endometriosis, gene prioritisation and literature evidence.")
+
+    a,b,c=st.columns(3)
     a.metric("Project files",len(FILES))
     b.metric("CSV datasets",len(CSV_DATA))
     c.metric("Paper records",len(PAPERS))
-    d.metric("Disease workspaces","3")
+
     st.subheader("Research workspaces")
-    cols=st.columns(3)
+    cols=st.columns(2)
+
     cards=[
-        ("01 · PCOS","Dataset-level evidence, differential expression and recovered ML results.","Available"),
-        ("02 · Endometriosis","Cross-dataset gene evidence, enrichment and model comparisons.","Available"),
-        ("03 · Uterine fibroids","Workspace reserved for incoming disease-specific data.","Pending")
+        ("01 · PCOS",
+         "Dataset-level evidence, differential expression and recovered ML results.",
+         "Available"),
+        ("02 · Endometriosis",
+         "Cross-dataset gene evidence, enrichment and model comparisons.",
+         "Available")
     ]
+
     for col,(name,desc,status) in zip(cols,cards):
         with col:
-            st.markdown(f'<div class="panel"><div class="smallcap">{status}</div><h3>{name}</h3><p>{desc}</p></div>',unsafe_allow_html=True)
+            st.markdown(
+                f'<div class="panel"><div class="smallcap">{status}</div>'
+                f'<h3>{name}</h3><p>{desc}</p></div>',
+                unsafe_allow_html=True
+            )
+
     st.subheader("Evidence integrity")
-    st.info("Exploratory overlaps are not validated shared biomarkers. Reconstructed model outputs are not original trained model artifacts. Fibroid analysis remains pending until its data is supplied.")
+    st.info(
+        "Exploratory overlaps are not validated shared biomarkers. "
+        "Reconstructed model outputs are not original trained model artifacts."
+    )
+
     st.subheader("Recent data inventory")
     st.dataframe(FILES.head(12),use_container_width=True,hide_index=True)
 
-elif page in ["PCOS workspace","Endometriosis workspace","Uterine fibroids"]:
+elif page in ["PCOS workspace","Endometriosis workspace"]:
     disease=page.split()[0].lower()
-    hero("DISEASE WORKSPACE",page,"Dataset evidence, candidate genes and analysis outputs.")
-    if disease=="uterine":
-        st.warning("Uterine Fibroids integration is pending. No fibroid disease dataset was found in the supplied project inventory. This workspace does not invent results.")
-    else:
-        terms=["pcos"] if disease=="pcos" else ["endometriosis","endo"]
-        matches=section_csv(terms)
-        st.metric("Matching CSV files",len(matches))
-        if not matches: st.warning("No matching CSV files found by filename. Review Data provenance.")
-        for p,df in matches[:20]:
-            with st.expander(f"{p.name}  ·  {len(df):,} rows × {len(df.columns)} columns"):
-                st.caption(str(p.relative_to(ROOT)))
-                st.dataframe(df.head(100),use_container_width=True)
-                st.download_button("Download this table",df.to_csv(index=False),file_name=p.name,mime="text/csv",key=str(p))
+
+    hero(
+        "DISEASE WORKSPACE",
+        page,
+        "Dataset evidence, candidate genes and analysis outputs."
+    )
+
+    terms=["pcos"] if disease=="pcos" else ["endometriosis","endo"]
+    matches=section_csv(terms)
+
+    st.metric("Matching CSV files",len(matches))
+
+    if not matches:
+        st.warning(
+            "No matching CSV files found by filename. Review Data provenance."
+        )
+
+    for p,df in matches[:20]:
+        with st.expander(
+            f"{p.name}  ·  {len(df):,} rows × {len(df.columns)} columns"
+        ):
+            st.caption(str(p.relative_to(ROOT)))
+            st.dataframe(df.head(100),use_container_width=True)
+            st.download_button(
+                "Download this table",
+                df.to_csv(index=False),
+                file_name=p.name,
+                mime="text/csv",
+                key=str(p)
+            )
 
 elif page=="Gene & evidence explorer":
     hero("GENE INTELLIGENCE","Explore the evidence.","Search gene symbols or inspect candidate and cross-dataset evidence tables.")
@@ -296,7 +396,7 @@ elif page=="Literature intelligence":
             st.subheader("Retrieved sources")
             for i,(pid,score) in enumerate(st.session_state.get("last_results",[]),1):
                 paper=st.session_state["last_papers"][pid]
-                with st.expander(f"[{i}] {paper['title']} · retrieval score {score:.3f}",expanded=True):
+                with st.expander(f"[{i}] {paper['title']} · ranking score {score:.3f}",expanded=True):
                     st.write(paper["text"])
                     st.caption(f"Source document: {paper['source']} · Record ID: {pid}")
                     st.markdown("**Relevance feedback**")
@@ -321,7 +421,7 @@ elif page=="Literature intelligence":
                 import joblib
                 joblib.dump(model,LIT/"xgboost_reranker.joblib")
         if st.session_state.get("ranker_status"): st.info(st.session_state["ranker_status"])
-        st.caption("The initial retrieval is TF-IDF lexical retrieval. XGBoost is trained only after sufficient genuine relevance judgements; it is not represented as trained beforehand.")
+        st.caption("TF-IDF retrieves candidate papers. Once trained, the saved XGBoost model reranks candidates using retrieval score and text length. Until then, results use TF-IDF ranking. Training requires genuine relevance judgements.")
 
 elif page=="Data provenance":
     hero("DATA & METHODS","Know what is in the system.","Inspect indexed project files, file sizes and data availability.")
@@ -332,7 +432,6 @@ elif page=="Data provenance":
     st.markdown("- PCOS: data and recovered analysis outputs detected.")
     st.markdown("- Endometriosis: project demo and evidence files detected.")
     st.markdown("- PCOS–Endometriosis integration: exploratory overlap can be derived; do not treat as validated.")
-    st.markdown("- Uterine Fibroids: pending data.")
     st.markdown("- Literature: paper summaries, not full-text articles.")
 
 elif page=="Settings":
