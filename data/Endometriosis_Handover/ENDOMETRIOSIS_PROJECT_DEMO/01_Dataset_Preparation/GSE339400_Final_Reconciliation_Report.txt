@@ -1,0 +1,40 @@
+GSE339400 FINAL RECONCILIATION
+============================================================
+
+dataset: GSE339400
+
+timestamp: 2026-12-08T14:26:46.106351
+
+source_sample_list: 30 GSM titles supplied from NCBI GEO
+
+GSM_records: 30
+
+unique_patients_from_sample_titles: 20
+
+unique_biological_sample_codes: 29
+
+repeated_sample_code_records: 2
+
+GEO_records_retrieved: 30
+
+explicit_symptom_labels: 13
+
+SRR_accessions_from_local_manifest: 30
+
+SRX_accessions_from_GEO_relations: 30
+
+ENA_records_retrieved: 0
+
+official_GEO_supplementary_files: 3
+
+local_expression_candidates: 7
+
+possible_expression_matrices: 0
+
+FASTQ_downloaded: False
+
+ML_ready: False
+
+blockers: ['Symptomatic/asymptomatic labels are not explicitly verified for every GSM.', 'ENA authoritative run-to-sample crosswalk was not recovered.', 'No local sample-level expression matrix was identified.', 'Repeated sample codes and sequencing lanes require library-level validation.']
+
+output_folder: /content/drive/MyDrive/Endometriosis_GEO_Screening/ML_Preparation_GSE339400_GSE266265/GSE339400/GSE339400_Authoritative_Reconciliation_v2

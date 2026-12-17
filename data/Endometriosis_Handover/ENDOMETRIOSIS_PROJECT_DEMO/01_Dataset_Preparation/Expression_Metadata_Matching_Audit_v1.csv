@@ -1,0 +1,7 @@
+GEO,Expression_Rows,Expression_Samples,Metadata_Samples,Matched_Samples,Expression_Only,Metadata_Only,Missing_Values,Infinite_Values,Duplicate_Feature_IDs,Minimum,Maximum,Median,Status
+GSE37837,41093,36,36,36,0,0,0,0,0,-8.1626,13.5197,-0.0151,Audited
+GSE11691,22283,18,18,18,0,0,0,0,0,0.1,54983.6,153.2,Audited
+GSE5108,19163,22,22,22,0,0,126471,0,0,-0.4114,1073.467,0.7399,Audited
+GSE309027,17939,8,8,0,8,8,0,0,0,0.0,64305.124940872665,10.00361430238451,Audited
+GSE315857,22965,8,8,0,8,8,0,0,3,0.0,31627.73225,11.444473335000001,Audited
+GSE303635,21033,20,20,20,0,0,0,0,0,0.0,58512.28225,3.5976475,Audited

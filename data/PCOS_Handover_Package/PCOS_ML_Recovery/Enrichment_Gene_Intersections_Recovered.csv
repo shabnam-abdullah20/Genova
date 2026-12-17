@@ -1,0 +1,33 @@
+Gene_Set,Ontology,Enriched_Term,Adjusted_P_Value,Intersection_Size,Contributing_Genes
+ML_175,GO:BP,defense response,0.0043995361176216,38,ADAM8; ARL8B; AZI2; BNIP3; CD1D; CEACAM1; CLEC4A; CLEC4E; CSF3R; CST7; CXCR2; DAPK1; EIF2AK1; FAM114A1; FCAR; FCGR2A; FFAR2; FKRP; FPR1; FPR2; IKBKB; IRF1; ITGAX; KLK3; LRRK2; LYN; LYST; MMP25; MMP9; NLRP12; PADI4; SLPI; SMARCA5; SRPK2; TMEM106A; TREM1; TRIM17; TSPAN2
+ML_175,GO:MF,interleukin-8 binding,0.0456468676790106,2,CXCR1; CXCR2
+ML_175,GO:MF,scavenger receptor binding,0.0456468676790106,2,FPR1; FPR2
+ML_175,GO:MF,endopeptidase inhibitor activity,0.0456468676790106,7,APLP2; CARD16; COL4A3; CST7; SLPI; SORL1; UCHL5
+ML_175,GO:MF,interleukin-8 receptor activity,0.0456468676790106,2,CXCR1; CXCR2
+ML_175,GO:MF,endopeptidase regulator activity,0.0456468676790106,8,APLP2; CARD16; COL4A3; CST7; NLRP12; SLPI; SORL1; UCHL5
+ML_175,GO:MF,peptidase inhibitor activity,0.0456468676790106,7,APLP2; CARD16; COL4A3; CST7; SLPI; SORL1; UCHL5
+Final_15,GO:BP,positive regulation of mitochondrial calcium ion concentration,0.0207482757697405,2,BNIP3; SLC25A23
+Final_15,GO:BP,stimulatory C-type lectin receptor signaling pathway,0.0250268147946484,2,IKBKB; LYN
+Final_15,GO:BP,mitochondrial calcium ion homeostasis,0.0250268147946484,2,BNIP3; SLC25A23
+Final_15,GO:BP,negative regulation of vascular associated smooth muscle cell proliferation,0.0250268147946484,2,GNA12; NDRG2
+Final_15,GO:BP,response to lectin,0.0250268147946484,2,IKBKB; LYN
+Final_15,GO:BP,cellular response to lectin,0.0250268147946484,2,IKBKB; LYN
+Final_15,GO:MF,protein-membrane adaptor activity,0.0250559714545678,2,BNIP3; SYNE2
+Final_15,GO:MF,signaling receptor binding,0.0250559714545678,6,COL4A3; FPR1; GNA12; IKBKB; ITGAX; LYN
+Final_15,GO:MF,endoplasmic reticulum-organelle membrane tether activity,0.0250559714545678,1,BNIP3
+Final_15,GO:MF,autophagosome-membrane adaptor activity,0.0250559714545678,1,BNIP3
+Final_15,GO:MF,endoplasmic reticulum-autophagosome adaptor activity,0.0250559714545678,1,BNIP3
+Final_15,GO:MF,integrin binding,0.0250559714545678,3,COL4A3; ITGAX; LYN
+Final_15,GO:MF,autophagy cargo adaptor activity,0.0250559714545678,1,BNIP3
+Final_15,GO:MF,mitochondrion autophagosome adaptor activity,0.0250559714545678,1,BNIP3
+Final_15,GO:MF,ADP:phosphate antiporter activity,0.0337624456376872,1,SLC25A23
+Final_15,GO:MF,scaffold protein binding,0.0337624456376872,2,IKBKB; LYN
+Final_15,GO:MF,D5 dopamine receptor binding,0.0337624456376872,1,GNA12
+Final_15,GO:MF,vitamin E binding,0.0337624456376872,1,SEC14L2
+Final_15,GO:BP,Fc-epsilon receptor signaling pathway,0.0353647968339521,2,IKBKB; LYN
+Final_15,GO:MF,IkappaB kinase activity,0.0400502957507095,1,IKBKB
+Final_15,GO:MF,scavenger receptor binding,0.0400502957507095,1,FPR1
+Final_15,GO:MF,ATP:phosphate antiporter activity,0.0400502957507095,1,SLC25A23
+Final_15,GO:BP,locomotion,0.0422398727703215,6,CCDC25; FPR1; GNA12; ITGAX; LYN; SYNE2
+Final_15,GO:MF,cytoskeleton-nuclear membrane anchor activity,0.0470949227251492,1,SYNE2
+Final_15,GO:MF,N-formyl peptide receptor activity,0.0470949227251492,1,FPR1

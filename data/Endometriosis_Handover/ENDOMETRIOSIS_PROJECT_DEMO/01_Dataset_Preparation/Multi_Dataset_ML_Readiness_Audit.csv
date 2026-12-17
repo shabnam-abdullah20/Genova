@@ -1,0 +1,6 @@
+Dataset,Design,Expression_file,Samples,Genes,Missing_values,Status
+GSE11691,Paired ectopic vs eutopic,Multiple candidates,,,,Manual file selection required
+GSE37837,Paired ectopic vs eutopic,Multiple candidates,,,,Manual file selection required
+GSE5108,Paired ectopic vs eutopic,Multiple candidates,,,,Manual file selection required
+GSE315857,Disease vs control; normalization review,Multiple candidates,,,,Manual file selection required
+GSE303635,Separate tissue-group analysis,Multiple candidates,,,,Manual file selection required

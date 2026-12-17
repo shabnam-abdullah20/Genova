@@ -1,0 +1,2 @@
+Dataset,Disease,Platform,Verified_Cases,Verified_Healthy_Controls,Excluded_Unlabelled_or_Other_Samples,Patient_Metadata_Field_Found,Batch_Metadata_Field_Found,ML_Integration,DEG_Integration,Reason
+GSE51981,Endometriosis,GPL570,75,34,39,False,True,READY - previously completed ML results may be retained,EXPLORATORY ONLY - do not add as confirmed DEG evidence,Patient independence and batch effects are not yet established.

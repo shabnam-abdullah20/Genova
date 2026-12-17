@@ -1,0 +1,3 @@
+Gene_set,Term,P-value,Adjusted P-value,Old P-value,Old Adjusted P-value,Odds Ratio,Combined Score,Genes,Library
+GO_Biological_Process_2023,Regulation Of Sodium Ion Transport (GO:0002028),4.061186761576975e-05,0.0245701799075407,0,0,24.175426849681955,244.44862533755924,SPTBN4;P2RX4;ANK3;SCN1B,GO_Biological_Process_2023
+WikiPathways_2024_Human,Leucine Isoleucine And Valine Metabolism WP4686,0.0003217228446587706,0.03217228446587706,0,0,26.05096153846154,209.49714648734096,ACAD8;ALDH6A1;BCKDHB,WikiPathways_2024_Human

@@ -1,0 +1,3 @@
+source,native,name,p_value,significant,description,term_size,query_size,intersection_size,effective_domain_size,precision,recall,query,parents,intersections,evidences
+KEGG,KEGG:05166,Human T-cell leukemia virus 1 infection,0.005741458919791569,True,Human T-cell leukemia virus 1 infection,220,10,4,8716,0.4,0.01818181818181818,query_1,['KEGG:00000'],"['EGR1', 'JAK1', 'FOS', 'ZFP36']","[['KEGG'], ['KEGG'], ['KEGG'], ['KEGG']]"
+KEGG,KEGG:05167,Kaposi sarcoma-associated herpesvirus infection,0.04595504811191152,True,Kaposi sarcoma-associated herpesvirus infection,195,10,3,8716,0.3,0.015384615384615385,query_1,['KEGG:00000'],"['JAK1', 'FOS', 'ZFP36']","[['KEGG'], ['KEGG'], ['KEGG']]"

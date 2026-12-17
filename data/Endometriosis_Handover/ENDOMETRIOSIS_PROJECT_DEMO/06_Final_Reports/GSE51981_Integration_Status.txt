@@ -1,0 +1,9 @@
+GSE51981 FINAL STATUS
+=====================
+Cases: 75
+Healthy controls: 34
+Unlabelled/other samples: 39
+ML integration: READY; retain previously completed results.
+DEG integration: EXPLORATORY ONLY; exclude from confirmed DEG evidence.
+Patient independence and batch effects remain unverified.
+No original dataset or completed ML result was modified.

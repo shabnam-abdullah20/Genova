@@ -1,0 +1,119 @@
+
+ENDOMETRIOSIS GEO SCREENING — PROGRESS CHECKPOINT
+Date: 8 December 2026
+
+NEXT SESSION PRIORITY:
+Start ML using already prepared datasets.
+
+DATASET STATUS:
+
+1. GSE7305
+20 samples, 10 disease + 10 normal.
+Initial internal ML evaluation completed.
+Small sample size; external validation not established.
+
+2. GSE6364
+37 samples, 21 disease + 16 normal.
+Phase-adjusted limma and initial internal ML evaluation completed.
+
+3. GSE11691
+18 samples, 9 paired patients.
+Ectopic vs eutopic.
+ML input prepared.
+
+4. GSE37837
+36 samples, 18 paired patients.
+Ectopic vs autologous eutopic.
+ML input and paired differences prepared.
+18 pairs verified.
+
+5. GSE5108
+22 samples, 11 paired patients.
+18,891 genes retained.
+ML input prepared; paired design verified.
+
+6. GSE315857
+8 samples, 4 Control + 4 Eosis.
+Exploratory ML input prepared.
+Very small dataset; normalization scale not established.
+
+7. GSE303635
+20 samples, 4 groups: C, DE, OMA, SF.
+Four-class exploratory input prepared.
+C is eutopic endometrium from affected patients, NOT healthy controls.
+TPM transformed using log2(TPM+1).
+
+8. GSE309027
+8 samples, 4 paired patients.
+Tucidinostat vs DMSO.
+Expression and paired treatment differences prepared.
+Treatment-response analysis, not disease classification.
+
+9. GSE339400
+27 samples / 19 patients.
+Published differential-expression and enrichment tables available.
+No sample-level expression matrix found.
+Can support biological interpretation, not sample-level ML.
+
+10. GSE266265
+Single-cell dataset.
+Full EndoAtlas RDS is approximately 41.7 GB and was not downloaded.
+Epithelial-cell Monocle3 RDS downloaded (~1.035 GB).
+
+RDS PATH:
+Remaining_Datasets_Source_Recovery/GSE266265/
+GSE266265_epithelial_cells_monocle3.rds
+
+RDS object class confirmed as cell_data_set from monocle3.
+Monocle3 installation/inspection was attempted in Colab.
+Latest output:
+"Mounted at /content/drive
+Installing/checking Monocle3 and inspecting the RDS...
+This may take some time because Monocle3 has dependencies."
+
+No confirmed successful installation or RDS inspection yet.
+No pseudobulk preparation completed yet.
+
+IMPORTANT:
+Do not run pseudobulk preparation blindly.
+First inspect actual patient, condition and cell-type metadata.
+Monocle3 may not be needed for the whole project, but may be needed to read this RDS object.
+
+OVERALL:
+8 datasets have prepared inputs or initial ML evaluation, with different purposes and limitations.
+GSE339400 lacks sample-level expression.
+GSE266265 needs inspection and patient-level, cell-type-specific pseudobulk.
+
+NEXT SESSION — START WITH ML:
+Disease vs normal:
+GSE7305 and GSE6364.
+
+Ectopic vs eutopic:
+GSE11691, GSE37837 and GSE5108.
+
+Control vs Eosis:
+GSE315857 (exploratory only).
+
+Four-class tissue classification:
+GSE303635 (exploratory only).
+
+Treatment response:
+GSE309027.
+
+Do not combine all datasets into one training matrix.
+
+ML SAFEGUARDS:
+- Use patient-grouped cross-validation for paired datasets.
+- Keep patient pairs together in folds.
+- Fit scaling and feature selection inside each training fold.
+- Avoid data leakage.
+- Treat small datasets as exploratory.
+- Distinguish internal cross-validation from external validation.
+- Save new ML outputs in a separate dated folder.
+- Never overwrite original data.
+
+USER PREFERENCE:
+Beginner-friendly explanations.
+One step at a time.
+Prefer one consolidated Colab code cell.
+Preserve original files.

@@ -1,0 +1,37 @@
+{
+    "dataset": "GSE339400",
+    "audit_timestamp": "2026-12-08T14:09:24.555646",
+    "sample_records": 30,
+    "unique_GSMs": 30,
+    "unique_patients": 20,
+    "repeated_patient_IDs": 9,
+    "ENA_runs": 30,
+    "runs_with_FASTQ_links": 29,
+    "runs_without_FASTQ_links": 1,
+    "FASTQ_links_found": 58,
+    "local_FASTQ_files_found": 0,
+    "local_FASTQ_size_GB": 0.0,
+    "explicitly_labelled_mapping_records": 0,
+    "unverified_mapping_records": 30,
+    "candidate_expression_files": [
+        "/content/drive/MyDrive/Endometriosis_GEO_Screening/Remaining_Datasets_Source_Recovery/GSE339400_Table_1_-_Patient_charcteristic.csv",
+        "/content/drive/MyDrive/Endometriosis_GEO_Screening/Remaining_Datasets_Source_Recovery/GSE339400_Table_2_-_Top_15_upregulated_ge.csv",
+        "/content/drive/MyDrive/Endometriosis_GEO_Screening/Remaining_Datasets_Source_Recovery/GSE339400_Table_3_-_Top_15_downregulated_.csv",
+        "/content/drive/MyDrive/Endometriosis_GEO_Screening/Remaining_Datasets_Source_Recovery/GSE339400_Supp_Table_1_-_Full_DE_results.csv",
+        "/content/drive/MyDrive/Endometriosis_GEO_Screening/ML_Preparation_GSE339400_GSE266265/GSE339400/GSE339400_Supplementary_File_Inventory.csv",
+        "/content/drive/MyDrive/Endometriosis_GEO_Screening/ML_Preparation_GSE339400_GSE266265/GSE339400/GSE339400_PreML_File_Inventory.csv",
+        "/content/drive/MyDrive/Endometriosis_GEO_Screening/ML_Preparation_GSE339400_GSE266265/GSE339400/GSE339400_All_Project_Files_Found.csv",
+        "/content/drive/MyDrive/Endometriosis_GEO_Screening/ML_Preparation_GSE339400_GSE266265/GSE339400/GSE339400_Preparation_v2/GSE339400_Repeated_Patient_Records.csv",
+        "/content/drive/MyDrive/Endometriosis_GEO_Screening/Remaining_Datasets_Source_Recovery/GSE339400_GEO_Supplementary_Links.txt",
+        "/content/drive/MyDrive/Endometriosis_GEO_Screening/Remaining_Datasets_Source_Recovery/GSE339400_GEO_Sample_IDs.txt",
+        "/content/drive/MyDrive/Endometriosis_GEO_Screening/ML_Preparation_GSE339400_GSE266265/GSE339400/GSE339400_Preparation_v2/GSE339400_Preparation_Status.txt"
+    ],
+    "sample_level_expression_matrix_found": true,
+    "FASTQ_downloaded_by_this_cell": false,
+    "ML_ready": false,
+    "blockers": [
+        "Verified GSM-to-symptom-group mapping is incomplete.",
+        "No local FASTQ files were found."
+    ],
+    "readiness_status": "NOT ML-READY \u2014 required biological inputs are missing."
+}

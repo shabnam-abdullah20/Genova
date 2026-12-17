@@ -1,0 +1,11 @@
+Dataset,Screening_Metadata,Expression_Availability,Expression_QC,Annotation,Differential_Expression,ML_Analysis,Biological_Interpretation,Validation,Next_Action
+GSE37837,Completed,Available,Completed,Pending,Pending,Pending,Pending,Pending,GPL6480 probe annotation and annotation QC
+GSE7305,Completed,Not verified,Pending,Pending,Pending,Pending,Pending,Pending,Check expression matrix and paired sample structure
+GSE11691,Partially completed,Not verified,Pending,Pending,Pending,Pending,Pending,Pending,Verify tissue and xenograft study design
+GSE5108,Completed,Not verified,Pending,Pending,Pending,Pending,Pending,Pending,Check expression matrix and paired design
+GSE6364,Completed,Not verified,Pending,Pending,Pending,Pending,Pending,Pending,Check expression matrix and independent case-control design
+GSE339400,Completed,Not verified,Pending,Pending,Pending,Pending,Pending,Pending,Resolve GEO versus publication sample discrepancy
+GSE266265,Completed,Single-cell data; analysis files not verified,Metadata audits completed,Pending,Published subset identified,Pending,Pending,Pending,Plan cell-type-aware single-cell analysis
+GSE315857,Completed,Available,Basic screening completed,Pending,Pending,Pending,Pending,Pending,Investigate expression values and cohort overlap
+GSE309027,Previous screening findings available,Not available in project folder,Previous findings only,Pending,Not suitable for case-control DEG,Pending,Pending,Pending,Recover files if drug-response analysis is retained
+GSE303635,Completed,Available,Completed,Transcript-to-gene mapping completed,Exploratory comparisons saved,Pending,Pending,Candidate consistency completed,Review exploratory comparisons before formal group-specific DEG

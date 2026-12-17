@@ -1,0 +1,69 @@
+ENDOMETRIOSIS MACHINE LEARNING VALIDATION REPORT
+============================================================
+
+Six classification algorithms were evaluated across the available datasets.
+Validation strength differs according to dataset design and sample size.
+
+GSE11691 — Ectopic vs eutopic tissue
+Models: 6
+Key result: Best F1 approximately 0.86
+Validation: Performance results available; independent validation not established
+Limitation: Tissue comparison; not a direct disease-versus-healthy diagnostic task
+
+GSE266265 — Exploratory comparison
+Models: 6
+Key result: Best F1 approximately 0.552
+Validation: Exploratory
+Limitation: Patient-level independence not verified
+
+GSE303635 — Exploratory comparison
+Models: 6
+Key result: Best F1 approximately 0.968
+Validation: Exploratory
+Limitation: Small-sample and repeated-comparison limitations
+
+GSE309027 — Treatment response
+Models: 6
+Key result: Five models F1=1.00; Naive Bayes F1=0.80
+Validation: LOPO predictions recalculated
+Limitation: Only 4 patients and 8 samples; preliminary evidence
+
+GSE315857 — Exploratory comparison
+Models: 6
+Key result: Best F1 approximately 0.545
+Validation: Exploratory
+Limitation: Only 8 samples; weak model performance
+
+GSE37837 — Ectopic vs eutopic tissue
+Models: 6
+Key result: Best F1 approximately 0.667
+Validation: Performance results available
+Limitation: Tissue comparison; modest performance
+
+GSE5108 — Paired ectopic vs eutopic tissue
+Models: 6
+Key result: F1 ranges from 0.96 to 1.00
+Validation: Patient pairing verified; ML split procedure unverified
+Limitation: 11 paired patients; patient-level separation not confirmed
+
+GSE6364 — Disease vs control
+Models: 6
+Key result: SVM F1=0.834; Logistic Regression AUC=0.850
+Validation: Repeated phase-stratified 3-fold CV, 10 repetitions
+Limitation: 37 samples and 20,821 features; overfitting risk
+
+GSE7305 — Disease vs control
+Models: 6
+Key result: All six models report perfect scores across 5 folds
+Validation: Original and leakage-safe result files agree; procedure not independently inspected
+Limitation: 20 samples; perfect scores require further leakage investigation
+
+GSE339400 — Symptom association
+Models: 0
+Key result: No supervised ML performed
+Validation: Retained as supporting gene-expression evidence
+Limitation: Symptom labels unknown; patient-sample mapping unavailable
+
+GENERAL CONCLUSION
+------------------------------------------------------------
+The ML findings are exploratory. Recalculation of saved predictions and cross-validation do not establish independent external validation. Patient-level separation, feature-selection timing and possible data leakage must be considered before making generalisation claims.

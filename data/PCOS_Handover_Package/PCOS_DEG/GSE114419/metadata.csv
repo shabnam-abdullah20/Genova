@@ -1,0 +1,7 @@
+sample_id,title,group,tissue
+GSM3141461,"Normal, biological rep1",Control,Granulosa cells
+GSM3141462,"Normal, biological rep2",Control,Granulosa cells
+GSM3141463,"Normal, biological rep3",Control,Granulosa cells
+GSM3141464,"PCOS, biological rep1",PCOS,Granulosa cells
+GSM3141465,"PCOS, biological rep2",PCOS,Granulosa cells
+GSM3141466,"PCOS, biological rep3",PCOS,Granulosa cells

@@ -1,0 +1,4 @@
+Dataset,Type,Status,Samples,Features,Classes,Patient_Validation,Validation,Models_completed
+GSE266265,Disease_vs_Control,COMPLETED,58,17545,"{1: 33, 0: 25}",No usable patient ID,StratifiedKFold_sample_level,6
+GSE11691,Tissue_Comparison,COMPLETED,18,12548,"{0: 9, 1: 9}",Patient grouped (9 groups),StratifiedGroupKFold,6
+GSE37837,Tissue_Comparison,COMPLETED,36,19565,"{0: 18, 1: 18}",Patient grouped (18 groups),StratifiedGroupKFold,6

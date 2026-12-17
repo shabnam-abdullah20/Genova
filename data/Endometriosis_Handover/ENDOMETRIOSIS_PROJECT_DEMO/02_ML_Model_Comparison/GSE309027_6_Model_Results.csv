@@ -1,0 +1,7 @@
+Dataset,Model,Accuracy,Precision,Recall,F1,ROC_AUC
+GSE309027,Gaussian Naive Bayes,0.75,0.6666666666666666,1.0,0.8,0.75
+GSE309027,Gradient Boosting,1.0,1.0,1.0,1.0,1.0
+GSE309027,LASSO Logistic Regression,1.0,1.0,1.0,1.0,1.0
+GSE309027,Logistic Regression,1.0,1.0,1.0,1.0,1.0
+GSE309027,Random Forest,1.0,1.0,1.0,1.0,1.0
+GSE309027,SVM,1.0,1.0,1.0,1.0,1.0

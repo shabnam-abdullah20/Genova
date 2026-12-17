@@ -1,0 +1,9 @@
+,accuracy,accuracy,precision,precision,recall,recall,f1,f1,roc_auc,roc_auc
+,mean,std,mean,std,mean,std,mean,std,mean,std
+Model,,,,,,,,,,
+Gaussian Naive Bayes,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+Gradient Boosting,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+LASSO,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+Logistic Regression,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+Random Forest,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+SVM,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0

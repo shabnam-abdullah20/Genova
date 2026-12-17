@@ -1,0 +1,11 @@
+Revised_Rank,Gene,Total_Datasets_Supporting,Total_FDR_Significant_Datasets,Primary_Disease_Control_Datasets_Supporting,Primary_Disease_Control_FDR_Significant_Datasets,Primary_Disease_Control_Direction,Ectopic_vs_Eutopic_Direction,Symptom_Association_Direction,Exploratory_Direction,Primary_Direction_Consistency,Evidence_Tier
+1,ALDH6A1,8,4,3.0,2.0,Down,Mixed,Up,Up,Consistent_Down,Tier_1_Replicated_Primary_Consistent
+2,ADK,8,3,3.0,2.0,Down,Mixed,Up,Down,Consistent_Down,Tier_1_Replicated_Primary_Consistent
+3,AGMAT,8,3,3.0,2.0,Down,Down,Down,Down,Consistent_Down,Tier_1_Replicated_Primary_Consistent
+4,CTNNA2,8,3,3.0,2.0,Down,Down,Up,Up,Consistent_Down,Tier_1_Replicated_Primary_Consistent
+5,DYNC1I1,8,3,3.0,2.0,Down,Down,Down,Down,Consistent_Down,Tier_1_Replicated_Primary_Consistent
+6,FOLR2,8,3,3.0,2.0,Up,Up,Up,Down,Consistent_Up,Tier_1_Replicated_Primary_Consistent
+7,PTAFR,8,3,3.0,2.0,Up,Mixed,Down,Up,Consistent_Up,Tier_1_Replicated_Primary_Consistent
+8,VDR,8,3,3.0,2.0,Up,Up,Down,Down,Consistent_Up,Tier_1_Replicated_Primary_Consistent
+9,BACE2,8,2,3.0,2.0,Down,Mixed,Down,Down,Consistent_Down,Tier_1_Replicated_Primary_Consistent
+14,SPI1,8,2,3.0,2.0,Up,Mixed,Down,Down,Consistent_Up,Tier_1_Replicated_Primary_Consistent

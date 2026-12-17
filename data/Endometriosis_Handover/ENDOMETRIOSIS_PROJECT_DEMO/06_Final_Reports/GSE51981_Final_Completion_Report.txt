@@ -1,0 +1,67 @@
+
+GSE51981 - FINAL DATASET COMPLETION REPORT
+===========================================
+
+Dataset: GSE51981
+Platform: GPL570
+
+SAMPLE INFORMATION
+------------------
+Total GEO samples: 148
+Selected samples: 109
+Endometriosis samples: 75
+Healthy controls: 34
+Excluded samples: 39
+
+GENE AND MACHINE LEARNING ANALYSIS
+----------------------------------
+Gene features: 20,848
+ML models evaluated: 6
+Validation: 5-fold stratified sample-level CV
+Best model: SVM
+Best mean F1-score: 0.9357
+Best mean ROC-AUC: 0.9771
+
+Important limitation:
+Patient-level independence could not be verified.
+The validation is sample-level, not confirmed patient-level
+independent validation.
+
+CONSENSUS GENE ANALYSIS
+-----------------------
+Consensus candidate genes: 20
+Candidates with significant previous evidence:
+14
+
+FUNCTIONAL ENRICHMENT
+---------------------
+GO Biological Process terms returned: 57
+KEGG pathways returned: 2
+
+Enrichment was performed using g:Profiler with
+FDR significance threshold method and threshold 0.05.
+
+PREVIOUS EVIDENCE
+-----------------
+Previous evidence was examined across the existing
+Endometriosis master evidence table.
+
+Repeated statistical tests from the same dataset
+were not counted as independent dataset confirmations.
+
+INTERPRETATION LIMITATIONS
+--------------------------
+The ML ranking is exploratory.
+The GSE51981 ML ranking does not establish that
+the candidate genes are differentially expressed
+in GSE51981.
+Previous evidence comes from different datasets
+and different biological comparisons.
+Enrichment indicates statistical associations,
+not proof of disease causation.
+
+STATUS
+------
+Core GSE51981 processing, six-model evaluation,
+consensus ranking, previous evidence comparison,
+and functional enrichment have been completed.

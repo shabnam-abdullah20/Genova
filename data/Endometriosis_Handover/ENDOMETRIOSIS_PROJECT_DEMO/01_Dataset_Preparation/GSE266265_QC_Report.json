@@ -1,0 +1,11 @@
+{
+    "dataset": "GSE266265",
+    "original_samples": 58,
+    "original_genes": 29034,
+    "retained_genes": 17545,
+    "removed_genes": 11489,
+    "control_samples": 25,
+    "endometriosis_samples": 33,
+    "zero_count_genes": 9644,
+    "filter_rule": "At least 1 count in at least 3 samples"
+}

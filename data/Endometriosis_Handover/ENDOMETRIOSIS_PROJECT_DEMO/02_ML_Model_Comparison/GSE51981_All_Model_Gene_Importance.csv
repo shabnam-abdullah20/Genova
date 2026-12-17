@@ -1,0 +1,3001 @@
+Gene,Model,Importance
+AAAS,Logistic Regression,0.018570275616452355
+AAGAB,Logistic Regression,0.329690041316217
+AASDHPPT,Logistic Regression,0.030309522728459364
+ABCD1,Logistic Regression,0.02994754257666678
+ABHD2,Logistic Regression,0.1876653056513209
+ACAD8,Logistic Regression,0.15803827016689032
+ACBD4,Logistic Regression,0.019748672372093722
+ACER3,Logistic Regression,0.1180378470152186
+ACOX1,Logistic Regression,0.03944499220871781
+ACTR8,Logistic Regression,0.20912872750514186
+ADGRL3,Logistic Regression,0.005555239116760179
+ADNP2,Logistic Regression,0.04948645515842256
+AFG3L2,Logistic Regression,0.11754718233036159
+AGGF1,Logistic Regression,0.00726205325330477
+ALDH3A2,Logistic Regression,0.026904303331114997
+ALKBH8,Logistic Regression,0.05491505141830753
+ANAPC2,Logistic Regression,0.0552857903079666
+AP1G2,Logistic Regression,0.019321748918610434
+APBB2,Logistic Regression,0.009421398799590206
+APC,Logistic Regression,0.09384385110436375
+API5,Logistic Regression,0.11119857260678091
+APPL1,Logistic Regression,0.0615221010936463
+ARFIP2,Logistic Regression,0.019077566897834165
+ARHGEF17,Logistic Regression,0.02850418869669056
+ARHGEF9,Logistic Regression,0.005220026584760135
+ARID4B,Logistic Regression,0.0005374516974808816
+ASB8,Logistic Regression,0.1165754928793392
+ASTE1,Logistic Regression,0.08743663650853889
+ATF6,Logistic Regression,0.06361099253662181
+ATP5F1,Logistic Regression,0.013796977355880233
+ATP6V0C,Logistic Regression,0.07745488193620141
+ATXN3,Logistic Regression,0.0059905456739415205
+B3GALNT1,Logistic Regression,0.028727118592166496
+BANF1,Logistic Regression,0.06752776788376444
+BCLAF1,Logistic Regression,0.033549118307315925
+BDH2,Logistic Regression,0.055442021784685346
+BEND6,Logistic Regression,0.05950344312359096
+BHLHB9,Logistic Regression,0.12249831502480484
+BICD2,Logistic Regression,0.08545986274325235
+BMPR2,Logistic Regression,0.06559002814575007
+BMT2,Logistic Regression,0.030785389287265066
+BORA,Logistic Regression,0.0031475332967946523
+BRAP,Logistic Regression,0.01472488898753421
+BRD7,Logistic Regression,0.028019061695666817
+BRMS1L,Logistic Regression,0.11318422525174288
+BTBD7,Logistic Regression,0.05798411346291018
+BTC,Logistic Regression,0.02441488426284226
+BUB3,Logistic Regression,0.0004908622965478674
+BZW2,Logistic Regression,0.03710710265320675
+C11orf57,Logistic Regression,0.013326751082677888
+C14orf37,Logistic Regression,0.10921084753727299
+C17orf75,Logistic Regression,0.019534307414246804
+C1orf112,Logistic Regression,0.10290778352623442
+C5orf24,Logistic Regression,0.021967189736133118
+C5orf34,Logistic Regression,0.06333814122469557
+C7orf43,Logistic Regression,0.04926944524673646
+C8orf48,Logistic Regression,0.2143650386244337
+C8orf76,Logistic Regression,0.012554982210888195
+CAP2,Logistic Regression,0.09106258860176249
+CASP2,Logistic Regression,0.0976695313242515
+CASP3,Logistic Regression,0.05966209623545223
+CASP6,Logistic Regression,0.05681091606732801
+CBX3,Logistic Regression,0.11349635007893782
+CCDC138,Logistic Regression,0.0538360910951973
+CCDC25,Logistic Regression,0.0421778512643539
+CCDC43,Logistic Regression,0.015118226945639367
+CCDC71,Logistic Regression,0.08377028101766958
+CCDC77,Logistic Regression,0.02290219490441486
+CCDC9,Logistic Regression,0.043742282090221005
+CCSER2,Logistic Regression,0.06957250393788819
+CDADC1,Logistic Regression,0.0549610700262824
+CDC27,Logistic Regression,0.08354660064087283
+CDC37L1,Logistic Regression,0.029667846708927113
+CDC40,Logistic Regression,0.05125107933127521
+CENPB,Logistic Regression,0.0660685696152356
+CENPBD1,Logistic Regression,0.012726384813156633
+CENPL,Logistic Regression,0.08114404214099162
+CEP162,Logistic Regression,0.03981862196459466
+CEP19,Logistic Regression,0.08960117018978762
+CEP290,Logistic Regression,0.13112288399365102
+CEP76,Logistic Regression,0.12311936129399159
+CFL1,Logistic Regression,0.04047789524939509
+CHMP2B,Logistic Regression,0.007626830085276496
+CHST12,Logistic Regression,0.06396626515881193
+CIPC,Logistic Regression,0.03267440358864328
+CLCN3,Logistic Regression,0.06061003202173567
+CMTM6,Logistic Regression,0.047654719166876754
+CNOT6,Logistic Regression,0.028522810669056518
+CNOT9,Logistic Regression,0.058274098151096194
+COA7,Logistic Regression,0.053466689289568284
+COIL,Logistic Regression,0.03758059086756652
+COL6A2,Logistic Regression,0.046201845696058716
+COMMD2,Logistic Regression,0.03657535340824372
+COPG2,Logistic Regression,0.04104431061613004
+COX1,Logistic Regression,0.06805187615017627
+COX11,Logistic Regression,0.015815350511113827
+COX2,Logistic Regression,0.0010632743113427275
+COX7B,Logistic Regression,0.04302131543362562
+CROT,Logistic Regression,0.08410236977680086
+CRTC1,Logistic Regression,0.10024095782564509
+CSTF2,Logistic Regression,0.11323912854080984
+CYB5D1,Logistic Regression,0.015126491005272866
+DBR1,Logistic Regression,0.061062543708945725
+DBT,Logistic Regression,0.035794854825836366
+DCAF16,Logistic Regression,0.15578832710158122
+DCAF5,Logistic Regression,0.07523785836871838
+DCLRE1A,Logistic Regression,0.10947741191216895
+DCTN5,Logistic Regression,0.06850897667746447
+DHX29,Logistic Regression,0.005176368114600082
+DNAJC3-AS1,Logistic Regression,0.04691299385811279
+DRAP1,Logistic Regression,0.025892340883209148
+DSG2,Logistic Regression,0.01689016444886203
+DSN1,Logistic Regression,0.036168655480079366
+DUBR,Logistic Regression,0.19996875591139643
+DUS4L,Logistic Regression,0.002467821698186153
+EGR1,Logistic Regression,0.3474119164811399
+EHHADH,Logistic Regression,0.07755298248347561
+EIF2AK4,Logistic Regression,0.007253256187799531
+EIF3F,Logistic Regression,0.09382893504610886
+ELF1,Logistic Regression,0.04812267763443002
+ELOVL6,Logistic Regression,0.019774389286175274
+EML3,Logistic Regression,0.08152685941038205
+EMP3,Logistic Regression,0.01862081609276734
+ENPP5,Logistic Regression,0.01603524025209149
+ENTPD7,Logistic Regression,0.014393364417143402
+EPB41L2,Logistic Regression,0.023805429797107924
+EPHX1,Logistic Regression,0.14545750637351423
+ERCC6L2,Logistic Regression,0.16026407168229725
+ERG,Logistic Regression,0.09555968636950898
+ERI1,Logistic Regression,0.03250042590837604
+ERLIN2,Logistic Regression,0.18207259037313606
+ERN2,Logistic Regression,0.06528955875896952
+EXO1,Logistic Regression,0.1853612878122439
+EXOC2,Logistic Regression,0.038419068427884784
+EXOSC9,Logistic Regression,0.07330951474590953
+FAM149B1,Logistic Regression,0.004802075218673753
+FAM161A,Logistic Regression,0.11487249715130642
+FAM175A,Logistic Regression,0.0709380201933932
+FAM200A,Logistic Regression,0.1622283374494101
+FAM204A,Logistic Regression,0.021049307206340965
+FAM210B,Logistic Regression,0.03908550053036937
+FBXL2,Logistic Regression,0.08731509925961381
+FER,Logistic Regression,0.019504039988175122
+FGFR1OP2,Logistic Regression,0.04258263529303295
+FKBP14,Logistic Regression,0.05146877505294982
+FOS,Logistic Regression,0.40748492224837307
+FOSB,Logistic Regression,0.26577406828060723
+FXR1,Logistic Regression,0.026079451927129977
+G2E3,Logistic Regression,0.05114811886341991
+GALNT7,Logistic Regression,0.0012539189991244276
+GAPVD1,Logistic Regression,0.042526649615516075
+GATA2-AS1,Logistic Regression,0.020648983539667244
+GDI1,Logistic Regression,0.02354214116597806
+GEMIN2,Logistic Regression,0.049766939769271885
+GINM1,Logistic Regression,0.16464447789157877
+GLRB,Logistic Regression,0.043421155928358185
+GOLGA1,Logistic Regression,0.05483142274127596
+GOLIM4,Logistic Regression,0.18094870456613124
+GOPC,Logistic Regression,0.056219829914049356
+GPAM,Logistic Regression,0.07869431777601711
+GPATCH11,Logistic Regression,0.04096062677960043
+GPD2,Logistic Regression,0.0408956833305262
+GPX8,Logistic Regression,0.04309511996873209
+GTF2A2,Logistic Regression,0.01414927175800682
+GTF3C4,Logistic Regression,0.11301613461888776
+GUF1,Logistic Regression,0.043295533537771116
+GXYLT1,Logistic Regression,0.16736916796200266
+HACD2,Logistic Regression,0.12189196201499489
+HAUS2,Logistic Regression,0.009812535271015313
+HCG11,Logistic Regression,0.2707924746112167
+HDGFRP3,Logistic Regression,0.09595202505175206
+HEATR6,Logistic Regression,0.06409212507508139
+HECA,Logistic Regression,0.043575557763979075
+HECTD3,Logistic Regression,0.07118737804328196
+HELQ,Logistic Regression,0.007437987293703134
+HENMT1,Logistic Regression,0.030053156927314424
+HIBADH,Logistic Regression,0.09366624078961701
+HIP1,Logistic Regression,0.16198890481380582
+HNRNPUL2,Logistic Regression,0.023202970608126344
+HS2ST1,Logistic Regression,0.013530509798923368
+HSDL1,Logistic Regression,0.03519652668451924
+HSDL2,Logistic Regression,0.05316025147558356
+HSPG2,Logistic Regression,0.04194615849043848
+HTR7P1,Logistic Regression,0.07841973146997844
+IER2,Logistic Regression,0.16208098793889705
+IFT52,Logistic Regression,0.08724242343764288
+IGSF8,Logistic Regression,0.016699237295348664
+IL13RA1,Logistic Regression,0.0478865360038051
+IMPACT,Logistic Regression,0.054514817131262314
+INIP,Logistic Regression,0.11624587030057378
+INO80E,Logistic Regression,0.09910158100161737
+INTS7,Logistic Regression,0.048679612869191376
+IRAK1BP1,Logistic Regression,0.041865484782715165
+IRF3,Logistic Regression,0.030496585590583023
+ITPR2,Logistic Regression,0.137322902364818
+ITPRIPL2,Logistic Regression,0.11628741478658995
+JAK1,Logistic Regression,0.16793040137817808
+JUNB,Logistic Regression,0.181487767616283
+KANK2,Logistic Regression,0.04122597170594611
+KBTBD6,Logistic Regression,0.15985098493453717
+KDELC1,Logistic Regression,0.11853707678479927
+KDM4A,Logistic Regression,0.03947500182232924
+KHDRBS1,Logistic Regression,0.012452605035268792
+KIAA1143,Logistic Regression,0.07403278220359151
+KIAA1549,Logistic Regression,0.05757221575365632
+KIAA1652,Logistic Regression,0.010207649472140791
+KIF21A,Logistic Regression,0.007595854048500065
+KPNA3,Logistic Regression,0.009208990287207895
+LIAS,Logistic Regression,0.09004284639606545
+LIN52,Logistic Regression,0.05583644212380585
+LIN7C,Logistic Regression,0.07455670420532312
+LINC00865,Logistic Regression,0.07697166332182319
+LINC00938,Logistic Regression,0.003279750499279984
+LINC01000,Logistic Regression,0.03409380903216404
+LMBR1,Logistic Regression,0.039908911219443836
+LOC100287896,Logistic Regression,0.06791732514601016
+LOC101927027,Logistic Regression,0.0508321472523329
+LOC284926,Logistic Regression,0.1051526375291914
+LOC730101,Logistic Regression,0.09435769983859915
+LRP1,Logistic Regression,0.014999053460245014
+LRP12,Logistic Regression,0.07773758232250737
+LRRC8D,Logistic Regression,0.0015670592780686419
+LYRM2,Logistic Regression,0.05354772533709944
+LYRM7,Logistic Regression,0.06268161829026712
+LZIC,Logistic Regression,0.02206813436459395
+M6PR,Logistic Regression,0.10522654561770362
+MANEA,Logistic Regression,0.05820342459035131
+MAP2K4,Logistic Regression,0.11050819396170254
+MAP3K1,Logistic Regression,0.05893585014262299
+MAP9,Logistic Regression,0.0042819000803521
+MAPKAPK5-AS1,Logistic Regression,0.03793538629162603
+MBD5,Logistic Regression,0.08262159657082602
+MBD6,Logistic Regression,0.06097408868996531
+MCM6,Logistic Regression,0.015825670024216785
+MED1,Logistic Regression,0.02702526216822127
+MED20,Logistic Regression,0.11675296384715687
+MEF2D,Logistic Regression,0.021173926715204294
+METAP2,Logistic Regression,0.05274873470424593
+MFAP3,Logistic Regression,0.10991568781569187
+MFSD9,Logistic Regression,0.10866406524866051
+MGAT5,Logistic Regression,0.18357774714127317
+MIB1,Logistic Regression,0.019598359178127
+MIEF1,Logistic Regression,0.06932315636370912
+MIER2,Logistic Regression,0.01774177970204034
+MIIP,Logistic Regression,0.037863931595494636
+MIPEP,Logistic Regression,0.041232865935112176
+MIS18BP1,Logistic Regression,0.05093497833568411
+MOSPD1,Logistic Regression,0.023050126459182637
+MPP5,Logistic Regression,0.009456110681381635
+MR1,Logistic Regression,0.039689979482983515
+MRM2,Logistic Regression,0.08786999971512431
+MRPL30,Logistic Regression,0.06857043781342995
+MRPL35,Logistic Regression,0.06853693865834226
+MRPS10,Logistic Regression,0.002919777175840559
+MRPS18C,Logistic Regression,0.08814858765901455
+MRPS21,Logistic Regression,0.023976875625610378
+MSH3,Logistic Regression,0.016778886250044738
+MTAP,Logistic Regression,0.010752366147669985
+MTERF1,Logistic Regression,0.010835019262913158
+MTMR2,Logistic Regression,0.010750352138208925
+MTPAP,Logistic Regression,0.02120800287827475
+MYEF2,Logistic Regression,0.012347870450521308
+MYH10,Logistic Regression,0.11824359056726239
+NAA35,Logistic Regression,0.03482408448865265
+NANP,Logistic Regression,0.047855400287830446
+NCBP1,Logistic Regression,0.006819163390151164
+ND2,Logistic Regression,0.07300000609004544
+NDUFA6,Logistic Regression,0.024148653007023818
+NDUFAF7,Logistic Regression,0.001985758161036905
+NETO2,Logistic Regression,0.11784559232629281
+NFKB2,Logistic Regression,0.03405977366837935
+NIPA2,Logistic Regression,0.0034745416447518095
+NIPAL3,Logistic Regression,0.25440698161886866
+NLK,Logistic Regression,0.1485608610459393
+NOL10,Logistic Regression,0.014690130816409052
+NORAD,Logistic Regression,0.05908645573164009
+NT5DC1,Logistic Regression,0.01583203220669426
+NUBPL,Logistic Regression,0.048693427473442255
+NUFIP2,Logistic Regression,0.013650579789899014
+NUP155,Logistic Regression,0.09729618725349243
+NUP62CL,Logistic Regression,0.0006787596781897887
+NVL,Logistic Regression,0.07770183331296197
+ORC5,Logistic Regression,0.05598885373843567
+OSBPL1A,Logistic Regression,0.05206263147173568
+OSGEPL1,Logistic Regression,0.10733621796405136
+OTUD6B-AS1,Logistic Regression,0.09994525656422226
+PAK4,Logistic Regression,0.0386321922890971
+PALLD,Logistic Regression,0.037387778389897944
+PALMD,Logistic Regression,0.19155487453981615
+PANK1,Logistic Regression,0.06724870710798211
+PARG,Logistic Regression,0.0717313107582707
+PAXIP1,Logistic Regression,0.016156752059914542
+PCBD2,Logistic Regression,0.12425192299959367
+PCGF1,Logistic Regression,0.08148149148230496
+PDIK1L,Logistic Regression,0.04844946307402562
+PDS5A,Logistic Regression,0.04483256479997953
+PEX2,Logistic Regression,0.02147575961239599
+PFN1,Logistic Regression,0.0037279340188296115
+PGBD1,Logistic Regression,0.04133938833769882
+PGF,Logistic Regression,0.07033223099297006
+PHAX,Logistic Regression,0.04828167211305344
+PHF14,Logistic Regression,0.014055005357084288
+PHTF1,Logistic Regression,0.021446071304526373
+PIGM,Logistic Regression,0.1034366025868514
+PKP4,Logistic Regression,0.12513027326469456
+PLCL2,Logistic Regression,0.1212833899268405
+PLK4,Logistic Regression,0.04940284318142352
+PLOD2,Logistic Regression,0.024943055644483323
+PLPPR2,Logistic Regression,0.06099057503218721
+POGK,Logistic Regression,0.0009558605817354543
+POLE2,Logistic Regression,0.009894035165088324
+POLR2J2,Logistic Regression,0.00045847851208254505
+PPAT,Logistic Regression,0.044625548794792504
+PPCS,Logistic Regression,0.014652100738247248
+PPIG,Logistic Regression,0.035567722512853374
+PPP2R5E,Logistic Regression,0.004824594144669297
+PPP6R1,Logistic Regression,0.08916490544296225
+PRKCI,Logistic Regression,0.07387620509966292
+PRKCSH,Logistic Regression,0.05256847827512201
+PSMA5,Logistic Regression,0.003885132517239554
+PTCD2,Logistic Regression,0.13406862998248742
+PTENP1,Logistic Regression,0.055454010236714465
+PTER,Logistic Regression,0.09337260789494599
+PTMA,Logistic Regression,0.20059978103144183
+PTPA,Logistic Regression,0.01964564805199717
+PXK,Logistic Regression,0.07631123140559475
+RAB22A,Logistic Regression,0.04800036615693928
+RAB29,Logistic Regression,0.03396114923991349
+RABL3,Logistic Regression,0.011564569250205523
+RAD21,Logistic Regression,0.0692225251028802
+RBAK,Logistic Regression,0.054468282740288816
+RBBP5,Logistic Regression,0.07271421374471163
+RBM12B,Logistic Regression,0.010959230563264779
+RBM18,Logistic Regression,0.015643938232029066
+RBM3,Logistic Regression,0.06807712124316809
+RBM41,Logistic Regression,0.12486179237141108
+RCE1,Logistic Regression,0.02545511812291458
+RFC1,Logistic Regression,0.07409639123123758
+RFX3,Logistic Regression,0.08659237689191175
+RLIM,Logistic Regression,0.04519217764097103
+RPGRIP1L,Logistic Regression,0.14688739996165467
+RPP30,Logistic Regression,0.09912122196084112
+RPRD1A,Logistic Regression,0.07115658446131468
+RRNAD1,Logistic Regression,0.027633981049346695
+RSF1,Logistic Regression,0.00401195537521279
+RSRC1,Logistic Regression,0.04527385447256766
+RWDD1,Logistic Regression,0.08515699762937051
+RYK,Logistic Regression,0.020249213054571596
+S100A11,Logistic Regression,0.02579011778399227
+SART3,Logistic Regression,0.06745413223026304
+SASS6,Logistic Regression,0.04496468355955665
+SEC22A,Logistic Regression,0.03926068281774432
+SEC23IP,Logistic Regression,0.04779104580029071
+SEMA4C,Logistic Regression,0.0009793756096474352
+SEPSECS,Logistic Regression,0.3609120816204646
+SEPT11,Logistic Regression,0.09320395540127803
+SFR1,Logistic Regression,0.00746172997505684
+SH2B2,Logistic Regression,0.0008908977794800244
+SHQ1,Logistic Regression,0.016957763853728536
+SLAIN2,Logistic Regression,0.054103886495425704
+SLC26A6,Logistic Regression,0.22497676644744516
+SLC31A1,Logistic Regression,0.11577987559916651
+SLC35G1,Logistic Regression,0.07202537395740832
+SLC4A2,Logistic Regression,0.0026642508876370888
+SLC7A6OS,Logistic Regression,0.0012817520024798702
+SMAD5,Logistic Regression,0.03814393957170534
+SMARCA2,Logistic Regression,0.26756510723631527
+SMARCC1,Logistic Regression,0.07414323310836841
+SMC3,Logistic Regression,0.06071900401725834
+SMIM10,Logistic Regression,0.1660713883847148
+SMIM14,Logistic Regression,0.07694829427002367
+SP2-AS1,Logistic Regression,0.05607039645795519
+SPAST,Logistic Regression,0.05746308583871467
+SPOP,Logistic Regression,0.17830614717672136
+SPRED1,Logistic Regression,0.03256470426619901
+SPRYD3,Logistic Regression,0.026737292950360574
+SPTLC2,Logistic Regression,0.051726700194002606
+SPTY2D1,Logistic Regression,0.11273059553139284
+SRBD1,Logistic Regression,0.00012530329024302124
+SRGAP2C,Logistic Regression,0.05084888777593784
+SRPK2,Logistic Regression,0.04959868760566715
+SSC5D,Logistic Regression,0.1026777303296212
+STX17,Logistic Regression,0.014422997799385202
+STXBP2,Logistic Regression,0.0823115477338155
+STXBP4,Logistic Regression,0.016514135864779022
+SULT1C4,Logistic Regression,0.03157643799628064
+SUSD1,Logistic Regression,0.10990148550907446
+SUV39H2,Logistic Regression,0.00010194717184379073
+SYNCRIP,Logistic Regression,0.032867073021791586
+TAF13,Logistic Regression,0.007144398899837558
+TAF1B,Logistic Regression,0.060984031555424395
+TBC1D31,Logistic Regression,0.03588829387875303
+TBKBP1,Logistic Regression,0.014243901931126788
+TCAF1,Logistic Regression,0.013688454271918464
+TFAM,Logistic Regression,0.03288087375270089
+TGFB1,Logistic Regression,0.008815074902767369
+THAP9,Logistic Regression,0.01278316151367633
+TIGD1,Logistic Regression,0.06340255670988985
+TIPRL,Logistic Regression,0.16056432010651733
+TMA16,Logistic Regression,0.030448716609649675
+TMED8,Logistic Regression,0.15845967595799434
+TMEM17,Logistic Regression,0.05277793935412068
+TMEM184C,Logistic Regression,0.07939012134392767
+TMEM214,Logistic Regression,0.09556427052668473
+TMEM237,Logistic Regression,0.0034979588810104315
+TMEM87B,Logistic Regression,0.055448924699289956
+TNK1,Logistic Regression,0.018624214369703462
+TNKS1BP1,Logistic Regression,0.06804748322246257
+TNPO1,Logistic Regression,0.00972714889211245
+TNPO3,Logistic Regression,0.16866116098192818
+TOR1AIP1,Logistic Regression,0.04555289027791201
+TPMT,Logistic Regression,0.06597244812090029
+TRAM2-AS1,Logistic Regression,0.013708579436922084
+TRAPPC1,Logistic Regression,0.05921301379312065
+TRIM24,Logistic Regression,0.0487598532575426
+TRMT1L,Logistic Regression,0.04211570518209547
+TRNT1,Logistic Regression,0.07788025780476422
+TSC22D4,Logistic Regression,0.06539950132444922
+TTC30A,Logistic Regression,0.000557412935822753
+TTC30B,Logistic Regression,0.043228129211304894
+TTF1,Logistic Regression,0.07951340649089303
+TTL,Logistic Regression,0.1647286244072918
+TUBGCP5,Logistic Regression,0.009950011272848369
+TULP4,Logistic Regression,0.04087100721237798
+TUSC3,Logistic Regression,0.014607801091478252
+TXNL4A,Logistic Regression,0.005553054100228132
+UBE2H,Logistic Regression,0.048049001948452894
+UBE2V2,Logistic Regression,0.014845201026184088
+UBXN10,Logistic Regression,0.04113310084731296
+UBXN2B,Logistic Regression,0.016973240641630662
+UBXN7,Logistic Regression,0.024572643647157524
+UGGT1,Logistic Regression,0.03566136717063001
+UNC119B,Logistic Regression,0.18253095842980321
+UQCRB,Logistic Regression,0.006506808276236314
+USP1,Logistic Regression,0.06370540013009048
+USP3-AS1,Logistic Regression,0.03522104982399008
+USP40,Logistic Regression,0.09818296835050859
+UTP20,Logistic Regression,0.07727651844222799
+UXS1,Logistic Regression,0.08471785154004388
+WAC-AS1,Logistic Regression,0.08005804601653257
+WDCP,Logistic Regression,0.22036280493057822
+WDFY1,Logistic Regression,0.02428712546076056
+WDR36,Logistic Regression,0.05048710341628887
+WDR61,Logistic Regression,0.02746567768456988
+WDR76,Logistic Regression,0.07137257182893256
+WHSC1,Logistic Regression,0.06536760479284572
+XRCC4,Logistic Regression,0.05747963953370852
+YIPF5,Logistic Regression,0.033506700749606606
+YTHDC2,Logistic Regression,0.00031930789132245227
+ZAK,Logistic Regression,0.004842656292968872
+ZBTB14,Logistic Regression,0.03866240803264948
+ZBTB5,Logistic Regression,0.057187482365687346
+ZBTB7B,Logistic Regression,0.04599501096167855
+ZC3H14,Logistic Regression,0.04393966691410442
+ZC3H7A,Logistic Regression,0.043453337942551705
+ZCCHC17,Logistic Regression,0.10106851629046379
+ZDHHC23,Logistic Regression,0.016215629323486046
+ZFP36,Logistic Regression,0.15123072840657556
+ZFP69B,Logistic Regression,0.10650395739285164
+ZFP91,Logistic Regression,0.11148797639364313
+ZNF112,Logistic Regression,0.019578310489278588
+ZNF14,Logistic Regression,0.001258955310251676
+ZNF148,Logistic Regression,0.014652255359480563
+ZNF16,Logistic Regression,0.0049186669386915224
+ZNF184,Logistic Regression,0.01918492269914137
+ZNF2,Logistic Regression,0.043847216134893244
+ZNF200,Logistic Regression,0.018605595725843818
+ZNF22,Logistic Regression,0.003070232724562653
+ZNF222,Logistic Regression,0.013058292712668933
+ZNF227,Logistic Regression,0.03693627523032212
+ZNF23,Logistic Regression,0.011000634549690351
+ZNF250,Logistic Regression,0.061201871607494955
+ZNF252P,Logistic Regression,0.07651619749073718
+ZNF271P,Logistic Regression,0.0815473902626346
+ZNF311,Logistic Regression,0.06817664310422811
+ZNF326,Logistic Regression,0.0721051836494178
+ZNF347,Logistic Regression,0.046318035460629244
+ZNF354C,Logistic Regression,0.09247327447017903
+ZNF398,Logistic Regression,0.013076782589033
+ZNF420,Logistic Regression,0.09751291285767273
+ZNF426,Logistic Regression,0.00787711284215758
+ZNF45,Logistic Regression,0.0005534375646103672
+ZNF473,Logistic Regression,0.01278715566314297
+ZNF510,Logistic Regression,0.08789066433481546
+ZNF566,Logistic Regression,0.12482007357558722
+ZNF567,Logistic Regression,0.11759343939817254
+ZNF658,Logistic Regression,0.01816298680022734
+ZNF667,Logistic Regression,0.08960779424736345
+ZNF670,Logistic Regression,0.002952489452127375
+ZNF75D,Logistic Regression,0.0546920969249195
+ZNF766,Logistic Regression,0.004776940866376005
+ZNF770,Logistic Regression,0.16155489380552546
+ZNF780A,Logistic Regression,0.06182932233521398
+ZNF788,Logistic Regression,0.07907439250779298
+ZNF813,Logistic Regression,0.0381440465069293
+ZNF829,Logistic Regression,0.02925123966707382
+ZNF830,Logistic Regression,0.07829468578872592
+ZNF879,Logistic Regression,0.11173082932389711
+ZNF883,Logistic Regression,0.06195804411263677
+ZWILCH,Logistic Regression,0.04411807326034616
+AAAS,LASSO Logistic Regression,0.0
+AAGAB,LASSO Logistic Regression,0.5138851443447716
+AASDHPPT,LASSO Logistic Regression,0.0
+ABCD1,LASSO Logistic Regression,0.0
+ABHD2,LASSO Logistic Regression,0.0
+ACAD8,LASSO Logistic Regression,0.0
+ACBD4,LASSO Logistic Regression,0.0
+ACER3,LASSO Logistic Regression,0.0
+ACOX1,LASSO Logistic Regression,0.0
+ACTR8,LASSO Logistic Regression,0.015807501324929658
+ADGRL3,LASSO Logistic Regression,0.0
+ADNP2,LASSO Logistic Regression,0.0
+AFG3L2,LASSO Logistic Regression,0.0
+AGGF1,LASSO Logistic Regression,0.0
+ALDH3A2,LASSO Logistic Regression,0.0
+ALKBH8,LASSO Logistic Regression,0.0
+ANAPC2,LASSO Logistic Regression,0.0
+AP1G2,LASSO Logistic Regression,0.0
+APBB2,LASSO Logistic Regression,0.0
+APC,LASSO Logistic Regression,0.0
+API5,LASSO Logistic Regression,0.0
+APPL1,LASSO Logistic Regression,0.0
+ARFIP2,LASSO Logistic Regression,0.0
+ARHGEF17,LASSO Logistic Regression,0.0
+ARHGEF9,LASSO Logistic Regression,0.0
+ARID4B,LASSO Logistic Regression,0.0
+ASB8,LASSO Logistic Regression,0.0
+ASTE1,LASSO Logistic Regression,0.0
+ATF6,LASSO Logistic Regression,0.0
+ATP5F1,LASSO Logistic Regression,0.0
+ATP6V0C,LASSO Logistic Regression,0.0
+ATXN3,LASSO Logistic Regression,0.0
+B3GALNT1,LASSO Logistic Regression,0.0
+BANF1,LASSO Logistic Regression,0.0
+BCLAF1,LASSO Logistic Regression,0.0
+BDH2,LASSO Logistic Regression,0.0
+BEND6,LASSO Logistic Regression,0.0
+BHLHB9,LASSO Logistic Regression,0.0
+BICD2,LASSO Logistic Regression,0.0
+BMPR2,LASSO Logistic Regression,0.0
+BMT2,LASSO Logistic Regression,0.0
+BORA,LASSO Logistic Regression,0.0
+BRAP,LASSO Logistic Regression,0.0
+BRD7,LASSO Logistic Regression,0.0
+BRMS1L,LASSO Logistic Regression,0.0
+BTBD7,LASSO Logistic Regression,0.0
+BTC,LASSO Logistic Regression,0.0
+BUB3,LASSO Logistic Regression,0.0
+BZW2,LASSO Logistic Regression,0.0
+C11orf57,LASSO Logistic Regression,0.0
+C14orf37,LASSO Logistic Regression,0.0
+C17orf75,LASSO Logistic Regression,0.0
+C1orf112,LASSO Logistic Regression,0.0
+C5orf24,LASSO Logistic Regression,0.0
+C5orf34,LASSO Logistic Regression,0.0
+C7orf43,LASSO Logistic Regression,0.0
+C8orf48,LASSO Logistic Regression,0.30769608098826856
+C8orf76,LASSO Logistic Regression,0.0
+CAP2,LASSO Logistic Regression,0.0
+CASP2,LASSO Logistic Regression,0.0
+CASP3,LASSO Logistic Regression,0.0
+CASP6,LASSO Logistic Regression,0.0
+CBX3,LASSO Logistic Regression,0.0
+CCDC138,LASSO Logistic Regression,0.0
+CCDC25,LASSO Logistic Regression,0.0
+CCDC43,LASSO Logistic Regression,0.0
+CCDC71,LASSO Logistic Regression,0.0
+CCDC77,LASSO Logistic Regression,0.0
+CCDC9,LASSO Logistic Regression,0.0
+CCSER2,LASSO Logistic Regression,0.0
+CDADC1,LASSO Logistic Regression,0.0
+CDC27,LASSO Logistic Regression,0.0
+CDC37L1,LASSO Logistic Regression,0.0
+CDC40,LASSO Logistic Regression,0.0
+CENPB,LASSO Logistic Regression,0.0
+CENPBD1,LASSO Logistic Regression,0.0
+CENPL,LASSO Logistic Regression,0.0
+CEP162,LASSO Logistic Regression,0.0
+CEP19,LASSO Logistic Regression,0.0
+CEP290,LASSO Logistic Regression,0.16058531074176127
+CEP76,LASSO Logistic Regression,0.0
+CFL1,LASSO Logistic Regression,0.0
+CHMP2B,LASSO Logistic Regression,0.0
+CHST12,LASSO Logistic Regression,0.0
+CIPC,LASSO Logistic Regression,0.0
+CLCN3,LASSO Logistic Regression,0.0
+CMTM6,LASSO Logistic Regression,0.0
+CNOT6,LASSO Logistic Regression,0.0
+CNOT9,LASSO Logistic Regression,0.0
+COA7,LASSO Logistic Regression,0.0
+COIL,LASSO Logistic Regression,0.0
+COL6A2,LASSO Logistic Regression,0.0
+COMMD2,LASSO Logistic Regression,0.0
+COPG2,LASSO Logistic Regression,0.0
+COX1,LASSO Logistic Regression,0.0
+COX11,LASSO Logistic Regression,0.0
+COX2,LASSO Logistic Regression,0.0
+COX7B,LASSO Logistic Regression,0.0
+CROT,LASSO Logistic Regression,0.0
+CRTC1,LASSO Logistic Regression,0.0
+CSTF2,LASSO Logistic Regression,0.0
+CYB5D1,LASSO Logistic Regression,0.0
+DBR1,LASSO Logistic Regression,0.0
+DBT,LASSO Logistic Regression,0.0
+DCAF16,LASSO Logistic Regression,0.2220148835263426
+DCAF5,LASSO Logistic Regression,0.0
+DCLRE1A,LASSO Logistic Regression,0.0
+DCTN5,LASSO Logistic Regression,0.0
+DHX29,LASSO Logistic Regression,0.0
+DNAJC3-AS1,LASSO Logistic Regression,0.0
+DRAP1,LASSO Logistic Regression,0.0
+DSG2,LASSO Logistic Regression,0.0
+DSN1,LASSO Logistic Regression,0.0
+DUBR,LASSO Logistic Regression,0.2772849971148229
+DUS4L,LASSO Logistic Regression,0.0
+EGR1,LASSO Logistic Regression,0.13181472911559117
+EHHADH,LASSO Logistic Regression,0.0
+EIF2AK4,LASSO Logistic Regression,0.0
+EIF3F,LASSO Logistic Regression,0.0
+ELF1,LASSO Logistic Regression,0.0
+ELOVL6,LASSO Logistic Regression,0.0
+EML3,LASSO Logistic Regression,0.0
+EMP3,LASSO Logistic Regression,0.0
+ENPP5,LASSO Logistic Regression,0.0
+ENTPD7,LASSO Logistic Regression,0.0
+EPB41L2,LASSO Logistic Regression,0.0
+EPHX1,LASSO Logistic Regression,0.0
+ERCC6L2,LASSO Logistic Regression,0.0
+ERG,LASSO Logistic Regression,0.0
+ERI1,LASSO Logistic Regression,0.0
+ERLIN2,LASSO Logistic Regression,0.0
+ERN2,LASSO Logistic Regression,0.0
+EXO1,LASSO Logistic Regression,0.054153823413470234
+EXOC2,LASSO Logistic Regression,0.0
+EXOSC9,LASSO Logistic Regression,0.0
+FAM149B1,LASSO Logistic Regression,0.0
+FAM161A,LASSO Logistic Regression,0.3058139181213497
+FAM175A,LASSO Logistic Regression,0.0
+FAM200A,LASSO Logistic Regression,0.0
+FAM204A,LASSO Logistic Regression,0.0
+FAM210B,LASSO Logistic Regression,0.0
+FBXL2,LASSO Logistic Regression,0.0
+FER,LASSO Logistic Regression,0.0
+FGFR1OP2,LASSO Logistic Regression,0.0
+FKBP14,LASSO Logistic Regression,0.0
+FOS,LASSO Logistic Regression,0.9496912496427329
+FOSB,LASSO Logistic Regression,0.0
+FXR1,LASSO Logistic Regression,0.0
+G2E3,LASSO Logistic Regression,0.0
+GALNT7,LASSO Logistic Regression,0.0
+GAPVD1,LASSO Logistic Regression,0.0
+GATA2-AS1,LASSO Logistic Regression,0.0
+GDI1,LASSO Logistic Regression,0.0
+GEMIN2,LASSO Logistic Regression,0.0
+GINM1,LASSO Logistic Regression,0.0
+GLRB,LASSO Logistic Regression,0.0
+GOLGA1,LASSO Logistic Regression,0.0
+GOLIM4,LASSO Logistic Regression,0.10482197494246329
+GOPC,LASSO Logistic Regression,0.0
+GPAM,LASSO Logistic Regression,0.0
+GPATCH11,LASSO Logistic Regression,0.0
+GPD2,LASSO Logistic Regression,0.0
+GPX8,LASSO Logistic Regression,0.0
+GTF2A2,LASSO Logistic Regression,0.0
+GTF3C4,LASSO Logistic Regression,0.0
+GUF1,LASSO Logistic Regression,0.0
+GXYLT1,LASSO Logistic Regression,0.0
+HACD2,LASSO Logistic Regression,0.0
+HAUS2,LASSO Logistic Regression,0.0
+HCG11,LASSO Logistic Regression,0.33078275566642784
+HDGFRP3,LASSO Logistic Regression,0.0
+HEATR6,LASSO Logistic Regression,0.0
+HECA,LASSO Logistic Regression,0.0
+HECTD3,LASSO Logistic Regression,0.0
+HELQ,LASSO Logistic Regression,0.0
+HENMT1,LASSO Logistic Regression,0.0
+HIBADH,LASSO Logistic Regression,0.0
+HIP1,LASSO Logistic Regression,0.0
+HNRNPUL2,LASSO Logistic Regression,0.0
+HS2ST1,LASSO Logistic Regression,0.0
+HSDL1,LASSO Logistic Regression,0.0
+HSDL2,LASSO Logistic Regression,0.0
+HSPG2,LASSO Logistic Regression,0.0
+HTR7P1,LASSO Logistic Regression,0.015256640656503338
+IER2,LASSO Logistic Regression,0.0
+IFT52,LASSO Logistic Regression,0.0
+IGSF8,LASSO Logistic Regression,0.0
+IL13RA1,LASSO Logistic Regression,0.0
+IMPACT,LASSO Logistic Regression,0.0
+INIP,LASSO Logistic Regression,0.0
+INO80E,LASSO Logistic Regression,0.0
+INTS7,LASSO Logistic Regression,0.0
+IRAK1BP1,LASSO Logistic Regression,0.0
+IRF3,LASSO Logistic Regression,0.0
+ITPR2,LASSO Logistic Regression,0.0
+ITPRIPL2,LASSO Logistic Regression,0.0
+JAK1,LASSO Logistic Regression,0.0
+JUNB,LASSO Logistic Regression,0.0
+KANK2,LASSO Logistic Regression,0.0
+KBTBD6,LASSO Logistic Regression,0.062073857302855986
+KDELC1,LASSO Logistic Regression,0.0
+KDM4A,LASSO Logistic Regression,0.0
+KHDRBS1,LASSO Logistic Regression,0.0
+KIAA1143,LASSO Logistic Regression,0.0
+KIAA1549,LASSO Logistic Regression,0.0
+KIAA1652,LASSO Logistic Regression,0.0
+KIF21A,LASSO Logistic Regression,0.0
+KPNA3,LASSO Logistic Regression,0.0
+LIAS,LASSO Logistic Regression,0.0
+LIN52,LASSO Logistic Regression,0.0
+LIN7C,LASSO Logistic Regression,0.0
+LINC00865,LASSO Logistic Regression,0.0
+LINC00938,LASSO Logistic Regression,0.0
+LINC01000,LASSO Logistic Regression,0.0
+LMBR1,LASSO Logistic Regression,0.0
+LOC100287896,LASSO Logistic Regression,0.0
+LOC101927027,LASSO Logistic Regression,0.0
+LOC284926,LASSO Logistic Regression,0.0
+LOC730101,LASSO Logistic Regression,0.0
+LRP1,LASSO Logistic Regression,0.0
+LRP12,LASSO Logistic Regression,0.0
+LRRC8D,LASSO Logistic Regression,0.0
+LYRM2,LASSO Logistic Regression,0.0
+LYRM7,LASSO Logistic Regression,0.0
+LZIC,LASSO Logistic Regression,0.0
+M6PR,LASSO Logistic Regression,0.0
+MANEA,LASSO Logistic Regression,0.0
+MAP2K4,LASSO Logistic Regression,0.0
+MAP3K1,LASSO Logistic Regression,0.0
+MAP9,LASSO Logistic Regression,0.0
+MAPKAPK5-AS1,LASSO Logistic Regression,0.0
+MBD5,LASSO Logistic Regression,0.0
+MBD6,LASSO Logistic Regression,0.0
+MCM6,LASSO Logistic Regression,0.0
+MED1,LASSO Logistic Regression,0.0
+MED20,LASSO Logistic Regression,0.0
+MEF2D,LASSO Logistic Regression,0.0
+METAP2,LASSO Logistic Regression,0.0
+MFAP3,LASSO Logistic Regression,0.0
+MFSD9,LASSO Logistic Regression,0.0
+MGAT5,LASSO Logistic Regression,0.0
+MIB1,LASSO Logistic Regression,0.0
+MIEF1,LASSO Logistic Regression,0.0
+MIER2,LASSO Logistic Regression,0.0
+MIIP,LASSO Logistic Regression,0.0
+MIPEP,LASSO Logistic Regression,0.0
+MIS18BP1,LASSO Logistic Regression,0.0
+MOSPD1,LASSO Logistic Regression,0.0
+MPP5,LASSO Logistic Regression,0.0
+MR1,LASSO Logistic Regression,0.0
+MRM2,LASSO Logistic Regression,0.0
+MRPL30,LASSO Logistic Regression,0.0
+MRPL35,LASSO Logistic Regression,0.0
+MRPS10,LASSO Logistic Regression,0.0
+MRPS18C,LASSO Logistic Regression,0.0
+MRPS21,LASSO Logistic Regression,0.0
+MSH3,LASSO Logistic Regression,0.0
+MTAP,LASSO Logistic Regression,0.0
+MTERF1,LASSO Logistic Regression,0.0
+MTMR2,LASSO Logistic Regression,0.0
+MTPAP,LASSO Logistic Regression,0.0
+MYEF2,LASSO Logistic Regression,0.0
+MYH10,LASSO Logistic Regression,0.0
+NAA35,LASSO Logistic Regression,0.0
+NANP,LASSO Logistic Regression,0.0
+NCBP1,LASSO Logistic Regression,0.0
+ND2,LASSO Logistic Regression,0.0
+NDUFA6,LASSO Logistic Regression,0.0
+NDUFAF7,LASSO Logistic Regression,0.0
+NETO2,LASSO Logistic Regression,0.0
+NFKB2,LASSO Logistic Regression,0.0
+NIPA2,LASSO Logistic Regression,0.0
+NIPAL3,LASSO Logistic Regression,0.433933678072653
+NLK,LASSO Logistic Regression,0.0
+NOL10,LASSO Logistic Regression,0.0
+NORAD,LASSO Logistic Regression,0.0
+NT5DC1,LASSO Logistic Regression,0.0
+NUBPL,LASSO Logistic Regression,0.0
+NUFIP2,LASSO Logistic Regression,0.0
+NUP155,LASSO Logistic Regression,0.0
+NUP62CL,LASSO Logistic Regression,0.0
+NVL,LASSO Logistic Regression,0.0
+ORC5,LASSO Logistic Regression,0.0
+OSBPL1A,LASSO Logistic Regression,0.0
+OSGEPL1,LASSO Logistic Regression,0.0
+OTUD6B-AS1,LASSO Logistic Regression,0.0
+PAK4,LASSO Logistic Regression,0.0
+PALLD,LASSO Logistic Regression,0.0
+PALMD,LASSO Logistic Regression,0.0
+PANK1,LASSO Logistic Regression,0.0
+PARG,LASSO Logistic Regression,0.0
+PAXIP1,LASSO Logistic Regression,0.0
+PCBD2,LASSO Logistic Regression,0.0
+PCGF1,LASSO Logistic Regression,0.0
+PDIK1L,LASSO Logistic Regression,0.0
+PDS5A,LASSO Logistic Regression,0.0
+PEX2,LASSO Logistic Regression,0.0
+PFN1,LASSO Logistic Regression,0.0
+PGBD1,LASSO Logistic Regression,0.0
+PGF,LASSO Logistic Regression,0.0
+PHAX,LASSO Logistic Regression,0.0
+PHF14,LASSO Logistic Regression,0.0
+PHTF1,LASSO Logistic Regression,0.0
+PIGM,LASSO Logistic Regression,0.0
+PKP4,LASSO Logistic Regression,0.0
+PLCL2,LASSO Logistic Regression,0.0
+PLK4,LASSO Logistic Regression,0.0
+PLOD2,LASSO Logistic Regression,0.0
+PLPPR2,LASSO Logistic Regression,0.0
+POGK,LASSO Logistic Regression,0.0
+POLE2,LASSO Logistic Regression,0.0
+POLR2J2,LASSO Logistic Regression,0.0
+PPAT,LASSO Logistic Regression,0.0
+PPCS,LASSO Logistic Regression,0.0
+PPIG,LASSO Logistic Regression,0.0
+PPP2R5E,LASSO Logistic Regression,0.0
+PPP6R1,LASSO Logistic Regression,0.0
+PRKCI,LASSO Logistic Regression,0.0
+PRKCSH,LASSO Logistic Regression,0.0
+PSMA5,LASSO Logistic Regression,0.0
+PTCD2,LASSO Logistic Regression,0.0
+PTENP1,LASSO Logistic Regression,0.0
+PTER,LASSO Logistic Regression,0.0
+PTMA,LASSO Logistic Regression,0.6140124454350131
+PTPA,LASSO Logistic Regression,0.0
+PXK,LASSO Logistic Regression,0.0
+RAB22A,LASSO Logistic Regression,0.0
+RAB29,LASSO Logistic Regression,0.0
+RABL3,LASSO Logistic Regression,0.0
+RAD21,LASSO Logistic Regression,0.0
+RBAK,LASSO Logistic Regression,0.0
+RBBP5,LASSO Logistic Regression,0.0
+RBM12B,LASSO Logistic Regression,0.0
+RBM18,LASSO Logistic Regression,0.0
+RBM3,LASSO Logistic Regression,0.0
+RBM41,LASSO Logistic Regression,0.0
+RCE1,LASSO Logistic Regression,0.0
+RFC1,LASSO Logistic Regression,0.0
+RFX3,LASSO Logistic Regression,0.08480206621144254
+RLIM,LASSO Logistic Regression,0.0
+RPGRIP1L,LASSO Logistic Regression,0.0
+RPP30,LASSO Logistic Regression,0.0
+RPRD1A,LASSO Logistic Regression,0.0
+RRNAD1,LASSO Logistic Regression,0.0
+RSF1,LASSO Logistic Regression,0.0
+RSRC1,LASSO Logistic Regression,0.0
+RWDD1,LASSO Logistic Regression,0.0
+RYK,LASSO Logistic Regression,0.0
+S100A11,LASSO Logistic Regression,0.0
+SART3,LASSO Logistic Regression,0.0
+SASS6,LASSO Logistic Regression,0.0
+SEC22A,LASSO Logistic Regression,0.0
+SEC23IP,LASSO Logistic Regression,0.0
+SEMA4C,LASSO Logistic Regression,0.0
+SEPSECS,LASSO Logistic Regression,0.9174636360675128
+SEPT11,LASSO Logistic Regression,0.0
+SFR1,LASSO Logistic Regression,0.0
+SH2B2,LASSO Logistic Regression,0.0
+SHQ1,LASSO Logistic Regression,0.0
+SLAIN2,LASSO Logistic Regression,0.0
+SLC26A6,LASSO Logistic Regression,0.13458058846310386
+SLC31A1,LASSO Logistic Regression,0.0
+SLC35G1,LASSO Logistic Regression,0.0
+SLC4A2,LASSO Logistic Regression,0.0
+SLC7A6OS,LASSO Logistic Regression,0.0
+SMAD5,LASSO Logistic Regression,0.0
+SMARCA2,LASSO Logistic Regression,0.735267409439202
+SMARCC1,LASSO Logistic Regression,0.0
+SMC3,LASSO Logistic Regression,0.0
+SMIM10,LASSO Logistic Regression,0.47909172463363137
+SMIM14,LASSO Logistic Regression,0.0
+SP2-AS1,LASSO Logistic Regression,0.0
+SPAST,LASSO Logistic Regression,0.0
+SPOP,LASSO Logistic Regression,0.0
+SPRED1,LASSO Logistic Regression,0.0
+SPRYD3,LASSO Logistic Regression,0.0
+SPTLC2,LASSO Logistic Regression,0.0
+SPTY2D1,LASSO Logistic Regression,0.0
+SRBD1,LASSO Logistic Regression,0.0
+SRGAP2C,LASSO Logistic Regression,0.0
+SRPK2,LASSO Logistic Regression,0.0
+SSC5D,LASSO Logistic Regression,0.0
+STX17,LASSO Logistic Regression,0.0
+STXBP2,LASSO Logistic Regression,0.0
+STXBP4,LASSO Logistic Regression,0.0
+SULT1C4,LASSO Logistic Regression,0.0
+SUSD1,LASSO Logistic Regression,0.0
+SUV39H2,LASSO Logistic Regression,0.0
+SYNCRIP,LASSO Logistic Regression,0.0
+TAF13,LASSO Logistic Regression,0.0
+TAF1B,LASSO Logistic Regression,0.0
+TBC1D31,LASSO Logistic Regression,0.0
+TBKBP1,LASSO Logistic Regression,0.0
+TCAF1,LASSO Logistic Regression,0.0
+TFAM,LASSO Logistic Regression,0.0
+TGFB1,LASSO Logistic Regression,0.0
+THAP9,LASSO Logistic Regression,0.0
+TIGD1,LASSO Logistic Regression,0.0
+TIPRL,LASSO Logistic Regression,0.4498631749530933
+TMA16,LASSO Logistic Regression,0.0
+TMED8,LASSO Logistic Regression,0.0
+TMEM17,LASSO Logistic Regression,0.0
+TMEM184C,LASSO Logistic Regression,0.0
+TMEM214,LASSO Logistic Regression,0.0
+TMEM237,LASSO Logistic Regression,0.0
+TMEM87B,LASSO Logistic Regression,0.0
+TNK1,LASSO Logistic Regression,0.0
+TNKS1BP1,LASSO Logistic Regression,0.0
+TNPO1,LASSO Logistic Regression,0.0
+TNPO3,LASSO Logistic Regression,0.0
+TOR1AIP1,LASSO Logistic Regression,0.0
+TPMT,LASSO Logistic Regression,0.0
+TRAM2-AS1,LASSO Logistic Regression,0.0
+TRAPPC1,LASSO Logistic Regression,0.0
+TRIM24,LASSO Logistic Regression,0.0
+TRMT1L,LASSO Logistic Regression,0.0
+TRNT1,LASSO Logistic Regression,0.0
+TSC22D4,LASSO Logistic Regression,0.0
+TTC30A,LASSO Logistic Regression,0.0
+TTC30B,LASSO Logistic Regression,0.0
+TTF1,LASSO Logistic Regression,0.0
+TTL,LASSO Logistic Regression,0.0
+TUBGCP5,LASSO Logistic Regression,0.0
+TULP4,LASSO Logistic Regression,0.0
+TUSC3,LASSO Logistic Regression,0.0
+TXNL4A,LASSO Logistic Regression,0.0
+UBE2H,LASSO Logistic Regression,0.0
+UBE2V2,LASSO Logistic Regression,0.0
+UBXN10,LASSO Logistic Regression,0.0
+UBXN2B,LASSO Logistic Regression,0.0
+UBXN7,LASSO Logistic Regression,0.0
+UGGT1,LASSO Logistic Regression,0.0
+UNC119B,LASSO Logistic Regression,0.0
+UQCRB,LASSO Logistic Regression,0.0
+USP1,LASSO Logistic Regression,0.0
+USP3-AS1,LASSO Logistic Regression,0.0
+USP40,LASSO Logistic Regression,0.0
+UTP20,LASSO Logistic Regression,0.0
+UXS1,LASSO Logistic Regression,0.0
+WAC-AS1,LASSO Logistic Regression,0.0
+WDCP,LASSO Logistic Regression,0.3521259515827126
+WDFY1,LASSO Logistic Regression,0.0
+WDR36,LASSO Logistic Regression,0.0
+WDR61,LASSO Logistic Regression,0.0
+WDR76,LASSO Logistic Regression,0.0
+WHSC1,LASSO Logistic Regression,0.0
+XRCC4,LASSO Logistic Regression,0.0
+YIPF5,LASSO Logistic Regression,0.0
+YTHDC2,LASSO Logistic Regression,0.0
+ZAK,LASSO Logistic Regression,0.0
+ZBTB14,LASSO Logistic Regression,0.0
+ZBTB5,LASSO Logistic Regression,0.0
+ZBTB7B,LASSO Logistic Regression,0.0
+ZC3H14,LASSO Logistic Regression,0.0
+ZC3H7A,LASSO Logistic Regression,0.0
+ZCCHC17,LASSO Logistic Regression,0.0
+ZDHHC23,LASSO Logistic Regression,0.0
+ZFP36,LASSO Logistic Regression,0.0
+ZFP69B,LASSO Logistic Regression,0.07066513284893768
+ZFP91,LASSO Logistic Regression,0.0
+ZNF112,LASSO Logistic Regression,0.0
+ZNF14,LASSO Logistic Regression,0.0
+ZNF148,LASSO Logistic Regression,0.0
+ZNF16,LASSO Logistic Regression,0.0
+ZNF184,LASSO Logistic Regression,0.0
+ZNF2,LASSO Logistic Regression,0.0
+ZNF200,LASSO Logistic Regression,0.0
+ZNF22,LASSO Logistic Regression,0.0
+ZNF222,LASSO Logistic Regression,0.0
+ZNF227,LASSO Logistic Regression,0.0
+ZNF23,LASSO Logistic Regression,0.0
+ZNF250,LASSO Logistic Regression,0.0
+ZNF252P,LASSO Logistic Regression,0.0
+ZNF271P,LASSO Logistic Regression,0.0
+ZNF311,LASSO Logistic Regression,0.0
+ZNF326,LASSO Logistic Regression,0.0
+ZNF347,LASSO Logistic Regression,0.0
+ZNF354C,LASSO Logistic Regression,0.0
+ZNF398,LASSO Logistic Regression,0.0
+ZNF420,LASSO Logistic Regression,0.0
+ZNF426,LASSO Logistic Regression,0.0
+ZNF45,LASSO Logistic Regression,0.0
+ZNF473,LASSO Logistic Regression,0.0
+ZNF510,LASSO Logistic Regression,0.0
+ZNF566,LASSO Logistic Regression,0.0
+ZNF567,LASSO Logistic Regression,0.0
+ZNF658,LASSO Logistic Regression,0.0
+ZNF667,LASSO Logistic Regression,0.0
+ZNF670,LASSO Logistic Regression,0.0
+ZNF75D,LASSO Logistic Regression,0.0
+ZNF766,LASSO Logistic Regression,0.0
+ZNF770,LASSO Logistic Regression,0.0
+ZNF780A,LASSO Logistic Regression,0.0
+ZNF788,LASSO Logistic Regression,0.0
+ZNF813,LASSO Logistic Regression,0.0
+ZNF829,LASSO Logistic Regression,0.0
+ZNF830,LASSO Logistic Regression,0.0
+ZNF879,LASSO Logistic Regression,0.0
+ZNF883,LASSO Logistic Regression,0.0
+ZWILCH,LASSO Logistic Regression,0.0
+AAAS,Random Forest,7.000758946208374e-05
+AAGAB,Random Forest,0.00625939563687516
+AASDHPPT,Random Forest,0.008621017321961548
+ABCD1,Random Forest,0.0002867652687229209
+ABHD2,Random Forest,0.004885849297139424
+ACAD8,Random Forest,0.006392895852748639
+ACBD4,Random Forest,0.0
+ACER3,Random Forest,8.651681041136272e-05
+ACOX1,Random Forest,0.0024683423794485643
+ACTR8,Random Forest,0.0010873757807815941
+ADGRL3,Random Forest,0.0003042593069092081
+ADNP2,Random Forest,0.008181252649692813
+AFG3L2,Random Forest,0.0005099356929412639
+AGGF1,Random Forest,0.0
+ALDH3A2,Random Forest,0.0004084623672715674
+ALKBH8,Random Forest,0.0
+ANAPC2,Random Forest,0.000645292622804385
+AP1G2,Random Forest,0.0025159109939753704
+APBB2,Random Forest,0.0001810188980666804
+APC,Random Forest,0.00028706310110250907
+API5,Random Forest,0.002662071266051257
+APPL1,Random Forest,0.007444769795065523
+ARFIP2,Random Forest,0.00022918449203402117
+ARHGEF17,Random Forest,0.0017717094161323929
+ARHGEF9,Random Forest,2.2857532859929657e-19
+ARID4B,Random Forest,0.0011530111936891025
+ASB8,Random Forest,0.0008462702628903799
+ASTE1,Random Forest,0.0
+ATF6,Random Forest,0.0001791142264449984
+ATP5F1,Random Forest,0.002689528164102643
+ATP6V0C,Random Forest,0.0006836466252817398
+ATXN3,Random Forest,0.00035221276797861275
+B3GALNT1,Random Forest,0.00032669660060565925
+BANF1,Random Forest,1.148271996606686e-18
+BCLAF1,Random Forest,0.00015066940138986246
+BDH2,Random Forest,0.0
+BEND6,Random Forest,8.537311511289351e-05
+BHLHB9,Random Forest,0.0001720664474463186
+BICD2,Random Forest,0.025053049377426816
+BMPR2,Random Forest,0.004728463909986115
+BMT2,Random Forest,0.0
+BORA,Random Forest,0.0004439664179169859
+BRAP,Random Forest,0.0
+BRD7,Random Forest,8.512223782637584e-05
+BRMS1L,Random Forest,2.146534142801694e-18
+BTBD7,Random Forest,0.00526369325987001
+BTC,Random Forest,0.00017496133424749067
+BUB3,Random Forest,9.10359582198567e-05
+BZW2,Random Forest,0.0004955867265994955
+C11orf57,Random Forest,0.0024610343787365447
+C14orf37,Random Forest,0.0003737748448503013
+C17orf75,Random Forest,0.0002888689324859534
+C1orf112,Random Forest,0.002724495404981016
+C5orf24,Random Forest,1.2387766919732536e-17
+C5orf34,Random Forest,5.002237401782817e-05
+C7orf43,Random Forest,0.004407650791279207
+C8orf48,Random Forest,9.404425091221155e-05
+C8orf76,Random Forest,0.00039657667784100587
+CAP2,Random Forest,0.000819277230366178
+CASP2,Random Forest,0.0007622122215511598
+CASP3,Random Forest,0.0025100521983376723
+CASP6,Random Forest,0.002523980126609687
+CBX3,Random Forest,0.003488257249656764
+CCDC138,Random Forest,0.0010977613301738584
+CCDC25,Random Forest,0.00046997637102803137
+CCDC43,Random Forest,2.803161617907162e-18
+CCDC71,Random Forest,0.003746159587141212
+CCDC77,Random Forest,0.0005692864295377783
+CCDC9,Random Forest,0.0037600755174217932
+CCSER2,Random Forest,0.0007759708626401852
+CDADC1,Random Forest,9.011030014358723e-05
+CDC27,Random Forest,0.000195071834629881
+CDC37L1,Random Forest,0.0002453899297772842
+CDC40,Random Forest,0.0
+CENPB,Random Forest,8.550314413692089e-05
+CENPBD1,Random Forest,0.0004323214035719334
+CENPL,Random Forest,0.0006455608431276566
+CEP162,Random Forest,0.00015988467478871674
+CEP19,Random Forest,0.0011392259379260064
+CEP290,Random Forest,0.010085629106258672
+CEP76,Random Forest,5.923414439569194e-05
+CFL1,Random Forest,0.0003956109598311424
+CHMP2B,Random Forest,0.0
+CHST12,Random Forest,0.0012162132078925181
+CIPC,Random Forest,0.0009642229759830262
+CLCN3,Random Forest,0.006259542397955681
+CMTM6,Random Forest,0.0
+CNOT6,Random Forest,0.00032343392047116097
+CNOT9,Random Forest,0.0002769652044135602
+COA7,Random Forest,1.5925198033893046e-19
+COIL,Random Forest,0.0001587301587301583
+COL6A2,Random Forest,0.000595793564062397
+COMMD2,Random Forest,0.00047817540012676094
+COPG2,Random Forest,0.0004215102431608042
+COX1,Random Forest,0.001139099744459523
+COX11,Random Forest,9.342638555141973e-05
+COX2,Random Forest,0.000349814952222014
+COX7B,Random Forest,6.168639558306363e-05
+CROT,Random Forest,0.00020693168090263241
+CRTC1,Random Forest,0.0004086470992803839
+CSTF2,Random Forest,0.0
+CYB5D1,Random Forest,0.0016459834158041177
+DBR1,Random Forest,8.747507653393659e-05
+DBT,Random Forest,0.0005918930735811214
+DCAF16,Random Forest,0.02384738672210635
+DCAF5,Random Forest,4.164399774360252e-20
+DCLRE1A,Random Forest,0.0
+DCTN5,Random Forest,0.0019140197148192703
+DHX29,Random Forest,8.843849752940645e-05
+DNAJC3-AS1,Random Forest,0.000313707069946261
+DRAP1,Random Forest,0.0010050278632972394
+DSG2,Random Forest,0.0012643119459164118
+DSN1,Random Forest,0.0
+DUBR,Random Forest,0.0007710546927162874
+DUS4L,Random Forest,0.0
+EGR1,Random Forest,0.01042826573424042
+EHHADH,Random Forest,0.0003666811301240794
+EIF2AK4,Random Forest,0.0003026373078458269
+EIF3F,Random Forest,0.002929430930956184
+ELF1,Random Forest,0.0009172751347418301
+ELOVL6,Random Forest,0.0001445982176033106
+EML3,Random Forest,0.0024325478746799792
+EMP3,Random Forest,0.0003775295831473089
+ENPP5,Random Forest,2.0195154036232674e-18
+ENTPD7,Random Forest,8.507206174998477e-05
+EPB41L2,Random Forest,0.0
+EPHX1,Random Forest,0.0014858529635984475
+ERCC6L2,Random Forest,0.0007673741087851423
+ERG,Random Forest,0.00011534714933469521
+ERI1,Random Forest,6.07015928116894e-05
+ERLIN2,Random Forest,0.010772548900048947
+ERN2,Random Forest,0.0034231391400665273
+EXO1,Random Forest,0.0014889285861561749
+EXOC2,Random Forest,0.00019900497512437789
+EXOSC9,Random Forest,0.0002541480516239906
+FAM149B1,Random Forest,0.0
+FAM161A,Random Forest,0.0032702829447186334
+FAM175A,Random Forest,0.008139751329140873
+FAM200A,Random Forest,0.001073239456447749
+FAM204A,Random Forest,0.0003589292045809367
+FAM210B,Random Forest,0.003957642624498723
+FBXL2,Random Forest,0.0002637148150260303
+FER,Random Forest,0.0
+FGFR1OP2,Random Forest,0.0033577196061384917
+FKBP14,Random Forest,0.005310929822070081
+FOS,Random Forest,0.007371192682645467
+FOSB,Random Forest,0.009528154997987441
+FXR1,Random Forest,0.0013768204082990425
+G2E3,Random Forest,0.00033524352868264377
+GALNT7,Random Forest,2.7448605464271935e-05
+GAPVD1,Random Forest,0.0002050279204175344
+GATA2-AS1,Random Forest,0.0004626029461610008
+GDI1,Random Forest,0.0010228423576513622
+GEMIN2,Random Forest,0.00010957360805692654
+GINM1,Random Forest,0.021198310157945252
+GLRB,Random Forest,0.0005086804871730038
+GOLGA1,Random Forest,0.0018824172389954904
+GOLIM4,Random Forest,0.015654469761708336
+GOPC,Random Forest,1.0694564319596372e-18
+GPAM,Random Forest,0.0032192555425289977
+GPATCH11,Random Forest,0.002029805400591916
+GPD2,Random Forest,0.002941716927922962
+GPX8,Random Forest,1.033627173606047e-05
+GTF2A2,Random Forest,0.00031471431846617835
+GTF3C4,Random Forest,0.0003456870900099474
+GUF1,Random Forest,0.0021572080365004367
+GXYLT1,Random Forest,0.00030045581205832063
+HACD2,Random Forest,0.002141237233186856
+HAUS2,Random Forest,0.003268862320157697
+HCG11,Random Forest,0.011733590890541781
+HDGFRP3,Random Forest,0.0015854815487852522
+HEATR6,Random Forest,2.857220426226858e-18
+HECA,Random Forest,0.0004476691909122881
+HECTD3,Random Forest,0.0
+HELQ,Random Forest,0.00040062366420574256
+HENMT1,Random Forest,8.507206174998548e-05
+HIBADH,Random Forest,0.003316066269521094
+HIP1,Random Forest,0.015037550630556762
+HNRNPUL2,Random Forest,0.0006300146868541617
+HS2ST1,Random Forest,0.00045804374370768673
+HSDL1,Random Forest,0.002225813352420299
+HSDL2,Random Forest,0.0025271584418962716
+HSPG2,Random Forest,0.0003414820214293805
+HTR7P1,Random Forest,0.0
+IER2,Random Forest,0.014416822351079255
+IFT52,Random Forest,8.335310477546534e-05
+IGSF8,Random Forest,0.00017196367289011835
+IL13RA1,Random Forest,0.0028808135255490833
+IMPACT,Random Forest,0.0005026162740543978
+INIP,Random Forest,0.003109825797374147
+INO80E,Random Forest,0.0
+INTS7,Random Forest,0.0
+IRAK1BP1,Random Forest,0.001992933311547064
+IRF3,Random Forest,0.0005255147270021365
+ITPR2,Random Forest,0.00047200953584877026
+ITPRIPL2,Random Forest,0.005921989039992103
+JAK1,Random Forest,0.010183901795289222
+JUNB,Random Forest,0.013129656462402993
+KANK2,Random Forest,0.000918515565532913
+KBTBD6,Random Forest,8.993441688052433e-05
+KDELC1,Random Forest,0.00026680751050878876
+KDM4A,Random Forest,0.0056987984271583275
+KHDRBS1,Random Forest,1.7585540206972926e-19
+KIAA1143,Random Forest,6.1174599054392335e-18
+KIAA1549,Random Forest,0.0
+KIAA1652,Random Forest,0.0
+KIF21A,Random Forest,8.888040160078589e-05
+KPNA3,Random Forest,0.0016834844327441646
+LIAS,Random Forest,0.0
+LIN52,Random Forest,0.002986314598672567
+LIN7C,Random Forest,0.0012969743220826659
+LINC00865,Random Forest,0.0008146982905181975
+LINC00938,Random Forest,1.2963108266177418e-19
+LINC01000,Random Forest,0.0001286904248989554
+LMBR1,Random Forest,0.00034343435026253425
+LOC100287896,Random Forest,0.0025257454477618274
+LOC101927027,Random Forest,0.0
+LOC284926,Random Forest,0.00028429687569725724
+LOC730101,Random Forest,1.3061447348531201e-18
+LRP1,Random Forest,0.002510337897188674
+LRP12,Random Forest,0.000788659166732675
+LRRC8D,Random Forest,0.00015372670807453376
+LYRM2,Random Forest,0.003949126068499984
+LYRM7,Random Forest,7.378717297195508e-05
+LZIC,Random Forest,0.0008795273379194207
+M6PR,Random Forest,0.007199479880712548
+MANEA,Random Forest,8.694814841487076e-05
+MAP2K4,Random Forest,7.788722037023043e-05
+MAP3K1,Random Forest,0.0014065991038236766
+MAP9,Random Forest,0.0001585975021636943
+MAPKAPK5-AS1,Random Forest,1.7513472491956025e-19
+MBD5,Random Forest,8.822253014035206e-05
+MBD6,Random Forest,0.0
+MCM6,Random Forest,0.0
+MED1,Random Forest,0.0033931123208437077
+MED20,Random Forest,0.0048061079506654504
+MEF2D,Random Forest,0.004544052624848207
+METAP2,Random Forest,0.0003337597989069484
+MFAP3,Random Forest,0.0005169981694067155
+MFSD9,Random Forest,0.0015930109126308812
+MGAT5,Random Forest,0.0026245631612068976
+MIB1,Random Forest,0.0003151485966976664
+MIEF1,Random Forest,0.00010134701191611732
+MIER2,Random Forest,0.0
+MIIP,Random Forest,0.004473926952681367
+MIPEP,Random Forest,1.0351400942605058e-05
+MIS18BP1,Random Forest,8.879725599321295e-18
+MOSPD1,Random Forest,0.0004065941167338825
+MPP5,Random Forest,0.0002954184995660879
+MR1,Random Forest,0.0003939983617949602
+MRM2,Random Forest,6.294534113415414e-05
+MRPL30,Random Forest,0.0005725179226562401
+MRPL35,Random Forest,0.0014812768606262067
+MRPS10,Random Forest,0.0077751622969960245
+MRPS18C,Random Forest,0.0005653149750149516
+MRPS21,Random Forest,0.0
+MSH3,Random Forest,0.0003924980563794877
+MTAP,Random Forest,1.020716458694456e-18
+MTERF1,Random Forest,0.00046054798637479316
+MTMR2,Random Forest,0.0005983212976529287
+MTPAP,Random Forest,0.0004959522400648846
+MYEF2,Random Forest,7.253457094217676e-19
+MYH10,Random Forest,0.0003694268419338473
+NAA35,Random Forest,0.000228484125141077
+NANP,Random Forest,0.0006880203623382097
+NCBP1,Random Forest,0.00018210477843505303
+ND2,Random Forest,0.0008205119147160411
+NDUFA6,Random Forest,0.0025982452527638787
+NDUFAF7,Random Forest,0.005147235097016873
+NETO2,Random Forest,7.477323366403618e-05
+NFKB2,Random Forest,0.00033691699287878286
+NIPA2,Random Forest,0.0024458900768054752
+NIPAL3,Random Forest,0.0018726348639418514
+NLK,Random Forest,0.02756710972450252
+NOL10,Random Forest,0.001068753641537061
+NORAD,Random Forest,0.0054649018896702345
+NT5DC1,Random Forest,4.332256487492078e-20
+NUBPL,Random Forest,0.0025781203481229265
+NUFIP2,Random Forest,0.0030487683207183268
+NUP155,Random Forest,0.0
+NUP62CL,Random Forest,0.0001828225231646525
+NVL,Random Forest,0.0
+ORC5,Random Forest,7.788205156626155e-05
+OSBPL1A,Random Forest,0.006328803084643398
+OSGEPL1,Random Forest,0.0
+OTUD6B-AS1,Random Forest,0.0053749199384135245
+PAK4,Random Forest,0.0
+PALLD,Random Forest,0.0010972234849469238
+PALMD,Random Forest,0.009075191340889799
+PANK1,Random Forest,0.0
+PARG,Random Forest,9.595863193878069e-05
+PAXIP1,Random Forest,9.097817703370861e-05
+PCBD2,Random Forest,0.0008408813910439049
+PCGF1,Random Forest,0.0004442334731202145
+PDIK1L,Random Forest,0.0
+PDS5A,Random Forest,0.0
+PEX2,Random Forest,0.00017178724810043572
+PFN1,Random Forest,0.001245115274093645
+PGBD1,Random Forest,0.000556817249684016
+PGF,Random Forest,0.00028500378482792973
+PHAX,Random Forest,0.0008490303545886296
+PHF14,Random Forest,0.0
+PHTF1,Random Forest,0.00211618689277747
+PIGM,Random Forest,0.00026492638840074393
+PKP4,Random Forest,0.003181234886468558
+PLCL2,Random Forest,0.0002231218989414931
+PLK4,Random Forest,0.00046862971508815094
+PLOD2,Random Forest,0.0035906423795057625
+PLPPR2,Random Forest,0.000511281814637722
+POGK,Random Forest,0.005612622229070614
+POLE2,Random Forest,0.00045763443276139383
+POLR2J2,Random Forest,0.0004287634260639354
+PPAT,Random Forest,8.606200090664975e-05
+PPCS,Random Forest,0.0006644614316649615
+PPIG,Random Forest,0.00031308477156958734
+PPP2R5E,Random Forest,0.0005708292604945136
+PPP6R1,Random Forest,0.0037364897796297674
+PRKCI,Random Forest,0.001104256444123072
+PRKCSH,Random Forest,0.00022160664819944562
+PSMA5,Random Forest,8.705886337465366e-05
+PTCD2,Random Forest,0.0007695562384956727
+PTENP1,Random Forest,0.0002822309846841251
+PTER,Random Forest,0.005799000951173271
+PTMA,Random Forest,0.0015390324298986198
+PTPA,Random Forest,0.00042972419412634253
+PXK,Random Forest,0.0003341137629349123
+RAB22A,Random Forest,0.0001445982176033142
+RAB29,Random Forest,0.004091553930049501
+RABL3,Random Forest,0.0
+RAD21,Random Forest,0.003408522037790233
+RBAK,Random Forest,0.011034570451322495
+RBBP5,Random Forest,0.001423697403551497
+RBM12B,Random Forest,0.0025506733810086945
+RBM18,Random Forest,8.423832059012374e-19
+RBM3,Random Forest,0.002562383116332338
+RBM41,Random Forest,0.0008968399411029708
+RCE1,Random Forest,0.0006393660074813109
+RFC1,Random Forest,0.000979399856034168
+RFX3,Random Forest,0.0007651094376883553
+RLIM,Random Forest,0.0
+RPGRIP1L,Random Forest,0.00031472670567077136
+RPP30,Random Forest,0.00019357007276178364
+RPRD1A,Random Forest,1.6821326940059736e-18
+RRNAD1,Random Forest,0.0
+RSF1,Random Forest,8.523230464156547e-05
+RSRC1,Random Forest,0.00013977838348213918
+RWDD1,Random Forest,0.0004067945860324627
+RYK,Random Forest,0.010319787830870886
+S100A11,Random Forest,1.0830641218730182e-18
+SART3,Random Forest,8.375695875818015e-19
+SASS6,Random Forest,0.0005344884463486014
+SEC22A,Random Forest,0.0003708521710599839
+SEC23IP,Random Forest,0.001009702174269664
+SEMA4C,Random Forest,0.004547778508362797
+SEPSECS,Random Forest,0.0037054414918758893
+SEPT11,Random Forest,0.01672072732416564
+SFR1,Random Forest,0.0007420885233819927
+SH2B2,Random Forest,0.0007498485440746074
+SHQ1,Random Forest,6.070159281168447e-05
+SLAIN2,Random Forest,0.009200415290410161
+SLC26A6,Random Forest,0.004356114459841914
+SLC31A1,Random Forest,1.4884799441596174e-05
+SLC35G1,Random Forest,0.0018712063628965189
+SLC4A2,Random Forest,0.0006655231236100904
+SLC7A6OS,Random Forest,0.0
+SMAD5,Random Forest,0.004004219520008612
+SMARCA2,Random Forest,0.02583252039112584
+SMARCC1,Random Forest,0.005216291812002692
+SMC3,Random Forest,0.0005710453632579236
+SMIM10,Random Forest,0.0005196755047356525
+SMIM14,Random Forest,0.005127322762411646
+SP2-AS1,Random Forest,0.0021259205720330857
+SPAST,Random Forest,0.0011775698846607215
+SPOP,Random Forest,0.0005506735333938909
+SPRED1,Random Forest,0.0
+SPRYD3,Random Forest,0.004285634531057903
+SPTLC2,Random Forest,0.01089971545188941
+SPTY2D1,Random Forest,0.0
+SRBD1,Random Forest,0.0
+SRGAP2C,Random Forest,0.01105732311815801
+SRPK2,Random Forest,0.004189969964399729
+SSC5D,Random Forest,0.0072545001493587126
+STX17,Random Forest,0.0031286185217358196
+STXBP2,Random Forest,2.936129151728899e-18
+STXBP4,Random Forest,0.00014423744641860677
+SULT1C4,Random Forest,0.0005627400035591364
+SUSD1,Random Forest,0.00012329067110738724
+SUV39H2,Random Forest,0.00018999086086142803
+SYNCRIP,Random Forest,0.00039677236795587154
+TAF13,Random Forest,0.0035061050339338603
+TAF1B,Random Forest,0.0020176629283593346
+TBC1D31,Random Forest,0.0007872012433800456
+TBKBP1,Random Forest,0.0022289164227991434
+TCAF1,Random Forest,0.00013176574977817823
+TFAM,Random Forest,0.00723964424541343
+TGFB1,Random Forest,0.0004810212758451961
+THAP9,Random Forest,0.00034687250256038124
+TIGD1,Random Forest,0.00038884629199824544
+TIPRL,Random Forest,0.0005314449100087234
+TMA16,Random Forest,8.0885985531462e-05
+TMED8,Random Forest,0.004145780911604518
+TMEM17,Random Forest,0.0006596875235965418
+TMEM184C,Random Forest,0.00016988862085379593
+TMEM214,Random Forest,0.0007988492563872315
+TMEM237,Random Forest,0.0
+TMEM87B,Random Forest,0.012049009846780655
+TNK1,Random Forest,0.00044562977157415397
+TNKS1BP1,Random Forest,0.001985001827166425
+TNPO1,Random Forest,0.0006786345546138687
+TNPO3,Random Forest,0.0030792165811612806
+TOR1AIP1,Random Forest,0.0026215526732913533
+TPMT,Random Forest,0.0001020258715183897
+TRAM2-AS1,Random Forest,0.0
+TRAPPC1,Random Forest,9.34904278318259e-05
+TRIM24,Random Forest,0.0011662295754290676
+TRMT1L,Random Forest,0.0038050564684807852
+TRNT1,Random Forest,0.0003289470340382921
+TSC22D4,Random Forest,0.0003970512369630458
+TTC30A,Random Forest,0.0003370227101834428
+TTC30B,Random Forest,0.00019938154338715387
+TTF1,Random Forest,7.613288435206221e-05
+TTL,Random Forest,0.004484975473027999
+TUBGCP5,Random Forest,0.004289598945181925
+TULP4,Random Forest,0.0003535166892868592
+TUSC3,Random Forest,8.827102600183944e-05
+TXNL4A,Random Forest,0.0
+UBE2H,Random Forest,0.00023914207810400156
+UBE2V2,Random Forest,0.0
+UBXN10,Random Forest,0.0006823702639176407
+UBXN2B,Random Forest,0.0006642345525909706
+UBXN7,Random Forest,0.0008179971802474873
+UGGT1,Random Forest,0.002704062499662731
+UNC119B,Random Forest,0.004105910908817801
+UQCRB,Random Forest,0.0
+USP1,Random Forest,0.00317505159501061
+USP3-AS1,Random Forest,0.00037063168109172605
+USP40,Random Forest,0.00749103669054444
+UTP20,Random Forest,0.01278935426957493
+UXS1,Random Forest,0.0003416256463981534
+WAC-AS1,Random Forest,0.018469071082729053
+WDCP,Random Forest,0.004588214139620683
+WDFY1,Random Forest,0.0047122022266871694
+WDR36,Random Forest,0.00020676480051479994
+WDR61,Random Forest,0.0
+WDR76,Random Forest,0.0002271816660762994
+WHSC1,Random Forest,2.5088626828214075e-18
+XRCC4,Random Forest,0.0002009972291952106
+YIPF5,Random Forest,0.007481213686726391
+YTHDC2,Random Forest,0.0002782258964418311
+ZAK,Random Forest,0.00025172707384317787
+ZBTB14,Random Forest,0.00034057129443757904
+ZBTB5,Random Forest,0.00027429256442856463
+ZBTB7B,Random Forest,0.0
+ZC3H14,Random Forest,0.0006759380630821601
+ZC3H7A,Random Forest,0.00475242081614459
+ZCCHC17,Random Forest,0.027893918558610783
+ZDHHC23,Random Forest,0.00031907406553683245
+ZFP36,Random Forest,0.009196877831918606
+ZFP69B,Random Forest,0.00025052772444553986
+ZFP91,Random Forest,0.004023097819102067
+ZNF112,Random Forest,0.0005547781603717215
+ZNF14,Random Forest,0.0008101591420122807
+ZNF148,Random Forest,0.00034759907295147844
+ZNF16,Random Forest,1.0647822846964891e-19
+ZNF184,Random Forest,0.0003289473684210575
+ZNF2,Random Forest,0.0003250408227975299
+ZNF200,Random Forest,0.0
+ZNF22,Random Forest,0.0
+ZNF222,Random Forest,0.00031438282746021985
+ZNF227,Random Forest,0.00016529368428103028
+ZNF23,Random Forest,0.004047520692338382
+ZNF250,Random Forest,0.00045187980502849165
+ZNF252P,Random Forest,0.003047204988986617
+ZNF271P,Random Forest,0.007006536988486426
+ZNF311,Random Forest,0.0
+ZNF326,Random Forest,0.0015618278480412067
+ZNF347,Random Forest,0.0
+ZNF354C,Random Forest,8.19179654543454e-05
+ZNF398,Random Forest,8.843601630621208e-05
+ZNF420,Random Forest,0.00012904671517452326
+ZNF426,Random Forest,0.00534605504358414
+ZNF45,Random Forest,0.0002635314995563437
+ZNF473,Random Forest,0.0009907696747450563
+ZNF510,Random Forest,0.0027617344539914066
+ZNF566,Random Forest,0.0024218964390296566
+ZNF567,Random Forest,0.0048923788732236975
+ZNF658,Random Forest,7.876425382611264e-05
+ZNF667,Random Forest,0.0025794090289040367
+ZNF670,Random Forest,2.240707472361347e-19
+ZNF75D,Random Forest,0.00042695305451338463
+ZNF766,Random Forest,0.0026937203576127364
+ZNF770,Random Forest,0.0045919846306833115
+ZNF780A,Random Forest,0.00018586339975923494
+ZNF788,Random Forest,0.00016959560103046398
+ZNF813,Random Forest,0.0
+ZNF829,Random Forest,6.452335758726121e-05
+ZNF830,Random Forest,0.00024908773742093833
+ZNF879,Random Forest,0.0
+ZNF883,Random Forest,0.0
+ZWILCH,Random Forest,0.00034080366035577937
+AAAS,Gradient Boosting,0.0
+AAGAB,Gradient Boosting,0.0
+AASDHPPT,Gradient Boosting,0.0
+ABCD1,Gradient Boosting,0.0
+ABHD2,Gradient Boosting,0.0
+ACAD8,Gradient Boosting,0.0
+ACBD4,Gradient Boosting,0.0
+ACER3,Gradient Boosting,0.0
+ACOX1,Gradient Boosting,0.0
+ACTR8,Gradient Boosting,0.0
+ADGRL3,Gradient Boosting,3.596274038071514e-08
+ADNP2,Gradient Boosting,0.0
+AFG3L2,Gradient Boosting,0.0
+AGGF1,Gradient Boosting,0.0
+ALDH3A2,Gradient Boosting,0.0
+ALKBH8,Gradient Boosting,0.0
+ANAPC2,Gradient Boosting,0.0
+AP1G2,Gradient Boosting,1.1921027779655976e-05
+APBB2,Gradient Boosting,0.0
+APC,Gradient Boosting,0.0
+API5,Gradient Boosting,7.977570207200021e-06
+APPL1,Gradient Boosting,0.0
+ARFIP2,Gradient Boosting,0.0005366449784823992
+ARHGEF17,Gradient Boosting,0.0
+ARHGEF9,Gradient Boosting,0.0
+ARID4B,Gradient Boosting,0.0
+ASB8,Gradient Boosting,0.0
+ASTE1,Gradient Boosting,0.0
+ATF6,Gradient Boosting,0.0
+ATP5F1,Gradient Boosting,0.005183991702928457
+ATP6V0C,Gradient Boosting,0.0
+ATXN3,Gradient Boosting,0.0
+B3GALNT1,Gradient Boosting,0.0
+BANF1,Gradient Boosting,0.0
+BCLAF1,Gradient Boosting,0.0
+BDH2,Gradient Boosting,2.422848763565119e-10
+BEND6,Gradient Boosting,0.0
+BHLHB9,Gradient Boosting,0.0
+BICD2,Gradient Boosting,0.29742064282029557
+BMPR2,Gradient Boosting,0.0
+BMT2,Gradient Boosting,0.0
+BORA,Gradient Boosting,0.0
+BRAP,Gradient Boosting,0.0
+BRD7,Gradient Boosting,0.0
+BRMS1L,Gradient Boosting,0.0
+BTBD7,Gradient Boosting,0.0
+BTC,Gradient Boosting,0.00011816731495758811
+BUB3,Gradient Boosting,0.0
+BZW2,Gradient Boosting,8.654324570272519e-05
+C11orf57,Gradient Boosting,0.0
+C14orf37,Gradient Boosting,0.0
+C17orf75,Gradient Boosting,7.226733410193033e-07
+C1orf112,Gradient Boosting,0.0
+C5orf24,Gradient Boosting,0.0
+C5orf34,Gradient Boosting,0.0
+C7orf43,Gradient Boosting,0.0
+C8orf48,Gradient Boosting,5.974637924722139e-11
+C8orf76,Gradient Boosting,0.0
+CAP2,Gradient Boosting,0.0
+CASP2,Gradient Boosting,1.3229246591124231e-08
+CASP3,Gradient Boosting,0.0
+CASP6,Gradient Boosting,0.0
+CBX3,Gradient Boosting,0.0
+CCDC138,Gradient Boosting,0.0
+CCDC25,Gradient Boosting,3.582121570175013e-06
+CCDC43,Gradient Boosting,0.0
+CCDC71,Gradient Boosting,1.190659939401421e-05
+CCDC77,Gradient Boosting,0.0
+CCDC9,Gradient Boosting,5.345526508461324e-06
+CCSER2,Gradient Boosting,0.0
+CDADC1,Gradient Boosting,1.0886521329204153e-10
+CDC27,Gradient Boosting,0.0
+CDC37L1,Gradient Boosting,1.0831106237462661e-08
+CDC40,Gradient Boosting,0.0
+CENPB,Gradient Boosting,0.0
+CENPBD1,Gradient Boosting,0.0
+CENPL,Gradient Boosting,0.0
+CEP162,Gradient Boosting,0.0
+CEP19,Gradient Boosting,0.0
+CEP290,Gradient Boosting,0.0
+CEP76,Gradient Boosting,0.0
+CFL1,Gradient Boosting,0.0
+CHMP2B,Gradient Boosting,7.23044491989572e-05
+CHST12,Gradient Boosting,0.0
+CIPC,Gradient Boosting,0.0
+CLCN3,Gradient Boosting,0.0
+CMTM6,Gradient Boosting,0.0
+CNOT6,Gradient Boosting,0.0
+CNOT9,Gradient Boosting,0.0
+COA7,Gradient Boosting,0.0
+COIL,Gradient Boosting,0.0
+COL6A2,Gradient Boosting,0.0
+COMMD2,Gradient Boosting,0.0
+COPG2,Gradient Boosting,0.0
+COX1,Gradient Boosting,0.0
+COX11,Gradient Boosting,0.0
+COX2,Gradient Boosting,0.0
+COX7B,Gradient Boosting,0.0
+CROT,Gradient Boosting,0.0
+CRTC1,Gradient Boosting,0.0
+CSTF2,Gradient Boosting,0.0
+CYB5D1,Gradient Boosting,0.0
+DBR1,Gradient Boosting,0.0
+DBT,Gradient Boosting,0.0
+DCAF16,Gradient Boosting,0.3898528673680934
+DCAF5,Gradient Boosting,0.0
+DCLRE1A,Gradient Boosting,0.0
+DCTN5,Gradient Boosting,0.0
+DHX29,Gradient Boosting,0.0
+DNAJC3-AS1,Gradient Boosting,0.0
+DRAP1,Gradient Boosting,0.0
+DSG2,Gradient Boosting,0.0
+DSN1,Gradient Boosting,0.00019740271543807681
+DUBR,Gradient Boosting,0.0
+DUS4L,Gradient Boosting,0.0
+EGR1,Gradient Boosting,0.08902601305596522
+EHHADH,Gradient Boosting,3.761806876291951e-10
+EIF2AK4,Gradient Boosting,0.0
+EIF3F,Gradient Boosting,0.0
+ELF1,Gradient Boosting,0.0
+ELOVL6,Gradient Boosting,0.0
+EML3,Gradient Boosting,6.530198955459307e-06
+EMP3,Gradient Boosting,0.0
+ENPP5,Gradient Boosting,0.0
+ENTPD7,Gradient Boosting,0.0
+EPB41L2,Gradient Boosting,0.0
+EPHX1,Gradient Boosting,0.0
+ERCC6L2,Gradient Boosting,0.0
+ERG,Gradient Boosting,0.0
+ERI1,Gradient Boosting,1.3465223425553265e-06
+ERLIN2,Gradient Boosting,0.0
+ERN2,Gradient Boosting,0.0
+EXO1,Gradient Boosting,0.0
+EXOC2,Gradient Boosting,0.0
+EXOSC9,Gradient Boosting,0.0
+FAM149B1,Gradient Boosting,1.1941383503637535e-07
+FAM161A,Gradient Boosting,0.0
+FAM175A,Gradient Boosting,0.0
+FAM200A,Gradient Boosting,0.0
+FAM204A,Gradient Boosting,0.0
+FAM210B,Gradient Boosting,0.0
+FBXL2,Gradient Boosting,0.0
+FER,Gradient Boosting,0.0
+FGFR1OP2,Gradient Boosting,0.0
+FKBP14,Gradient Boosting,0.0040609443883864865
+FOS,Gradient Boosting,0.0
+FOSB,Gradient Boosting,0.0
+FXR1,Gradient Boosting,0.0
+G2E3,Gradient Boosting,0.0
+GALNT7,Gradient Boosting,0.0
+GAPVD1,Gradient Boosting,0.0
+GATA2-AS1,Gradient Boosting,0.0
+GDI1,Gradient Boosting,0.0
+GEMIN2,Gradient Boosting,0.0
+GINM1,Gradient Boosting,0.0
+GLRB,Gradient Boosting,0.0
+GOLGA1,Gradient Boosting,0.0
+GOLIM4,Gradient Boosting,0.0
+GOPC,Gradient Boosting,0.0
+GPAM,Gradient Boosting,0.0
+GPATCH11,Gradient Boosting,0.0
+GPD2,Gradient Boosting,0.011265836981554095
+GPX8,Gradient Boosting,0.0
+GTF2A2,Gradient Boosting,0.0
+GTF3C4,Gradient Boosting,0.0
+GUF1,Gradient Boosting,0.0
+GXYLT1,Gradient Boosting,0.0
+HACD2,Gradient Boosting,0.0
+HAUS2,Gradient Boosting,0.0
+HCG11,Gradient Boosting,0.0
+HDGFRP3,Gradient Boosting,0.0
+HEATR6,Gradient Boosting,0.0
+HECA,Gradient Boosting,0.0
+HECTD3,Gradient Boosting,0.0
+HELQ,Gradient Boosting,0.0
+HENMT1,Gradient Boosting,0.0
+HIBADH,Gradient Boosting,1.4911834364187071e-07
+HIP1,Gradient Boosting,0.0
+HNRNPUL2,Gradient Boosting,0.0
+HS2ST1,Gradient Boosting,0.0
+HSDL1,Gradient Boosting,2.4005707810485703e-06
+HSDL2,Gradient Boosting,0.0
+HSPG2,Gradient Boosting,0.0
+HTR7P1,Gradient Boosting,0.0
+IER2,Gradient Boosting,0.012691835636742043
+IFT52,Gradient Boosting,0.0
+IGSF8,Gradient Boosting,0.0
+IL13RA1,Gradient Boosting,0.0
+IMPACT,Gradient Boosting,0.0
+INIP,Gradient Boosting,0.0
+INO80E,Gradient Boosting,0.0
+INTS7,Gradient Boosting,0.0
+IRAK1BP1,Gradient Boosting,0.0
+IRF3,Gradient Boosting,0.0
+ITPR2,Gradient Boosting,1.6088239903726241e-06
+ITPRIPL2,Gradient Boosting,0.0
+JAK1,Gradient Boosting,1.6158378079693422e-08
+JUNB,Gradient Boosting,0.0
+KANK2,Gradient Boosting,0.0
+KBTBD6,Gradient Boosting,2.1979417253502793e-11
+KDELC1,Gradient Boosting,0.0
+KDM4A,Gradient Boosting,0.0
+KHDRBS1,Gradient Boosting,0.0
+KIAA1143,Gradient Boosting,0.0
+KIAA1549,Gradient Boosting,0.013874801889599123
+KIAA1652,Gradient Boosting,0.0
+KIF21A,Gradient Boosting,0.0
+KPNA3,Gradient Boosting,0.0
+LIAS,Gradient Boosting,0.0012167030353024614
+LIN52,Gradient Boosting,3.984424644437983e-09
+LIN7C,Gradient Boosting,5.9161168786981975e-05
+LINC00865,Gradient Boosting,0.0
+LINC00938,Gradient Boosting,0.0
+LINC01000,Gradient Boosting,6.602725812132249e-09
+LMBR1,Gradient Boosting,0.0
+LOC100287896,Gradient Boosting,0.0
+LOC101927027,Gradient Boosting,1.4393611947906128e-07
+LOC284926,Gradient Boosting,9.825247027068142e-10
+LOC730101,Gradient Boosting,6.553149776929268e-08
+LRP1,Gradient Boosting,0.0
+LRP12,Gradient Boosting,0.0
+LRRC8D,Gradient Boosting,0.0
+LYRM2,Gradient Boosting,0.0
+LYRM7,Gradient Boosting,5.392178587416314e-10
+LZIC,Gradient Boosting,2.176050554764298e-07
+M6PR,Gradient Boosting,0.012318348380592778
+MANEA,Gradient Boosting,2.65319903738725e-05
+MAP2K4,Gradient Boosting,4.422154508160103e-08
+MAP3K1,Gradient Boosting,0.0
+MAP9,Gradient Boosting,0.0
+MAPKAPK5-AS1,Gradient Boosting,0.0
+MBD5,Gradient Boosting,0.0
+MBD6,Gradient Boosting,1.7815427890275546e-07
+MCM6,Gradient Boosting,0.0
+MED1,Gradient Boosting,0.0
+MED20,Gradient Boosting,0.0
+MEF2D,Gradient Boosting,3.241939148734038e-05
+METAP2,Gradient Boosting,0.0
+MFAP3,Gradient Boosting,0.0
+MFSD9,Gradient Boosting,0.0
+MGAT5,Gradient Boosting,0.0
+MIB1,Gradient Boosting,0.0
+MIEF1,Gradient Boosting,0.0
+MIER2,Gradient Boosting,0.0
+MIIP,Gradient Boosting,0.0
+MIPEP,Gradient Boosting,0.0
+MIS18BP1,Gradient Boosting,0.0
+MOSPD1,Gradient Boosting,0.0
+MPP5,Gradient Boosting,0.015803135320215864
+MR1,Gradient Boosting,0.0
+MRM2,Gradient Boosting,0.0
+MRPL30,Gradient Boosting,0.0
+MRPL35,Gradient Boosting,0.0
+MRPS10,Gradient Boosting,0.005933533652514841
+MRPS18C,Gradient Boosting,0.0
+MRPS21,Gradient Boosting,0.0
+MSH3,Gradient Boosting,0.0
+MTAP,Gradient Boosting,3.278946181872029e-11
+MTERF1,Gradient Boosting,0.0
+MTMR2,Gradient Boosting,0.0
+MTPAP,Gradient Boosting,0.0
+MYEF2,Gradient Boosting,0.0
+MYH10,Gradient Boosting,0.0
+NAA35,Gradient Boosting,0.0
+NANP,Gradient Boosting,0.0
+NCBP1,Gradient Boosting,0.0017432047689782079
+ND2,Gradient Boosting,0.0
+NDUFA6,Gradient Boosting,0.0
+NDUFAF7,Gradient Boosting,0.0
+NETO2,Gradient Boosting,0.0
+NFKB2,Gradient Boosting,4.841008738943829e-05
+NIPA2,Gradient Boosting,1.6609620427310835e-05
+NIPAL3,Gradient Boosting,0.0
+NLK,Gradient Boosting,0.0009503476166400548
+NOL10,Gradient Boosting,0.0
+NORAD,Gradient Boosting,0.0
+NT5DC1,Gradient Boosting,0.0
+NUBPL,Gradient Boosting,4.4147354636266394e-10
+NUFIP2,Gradient Boosting,0.0
+NUP155,Gradient Boosting,0.0
+NUP62CL,Gradient Boosting,0.0
+NVL,Gradient Boosting,0.0
+ORC5,Gradient Boosting,0.0
+OSBPL1A,Gradient Boosting,0.0
+OSGEPL1,Gradient Boosting,0.0
+OTUD6B-AS1,Gradient Boosting,0.0
+PAK4,Gradient Boosting,0.0
+PALLD,Gradient Boosting,0.0
+PALMD,Gradient Boosting,0.0
+PANK1,Gradient Boosting,0.0
+PARG,Gradient Boosting,0.0
+PAXIP1,Gradient Boosting,8.913123482148761e-11
+PCBD2,Gradient Boosting,0.0
+PCGF1,Gradient Boosting,0.0
+PDIK1L,Gradient Boosting,0.0
+PDS5A,Gradient Boosting,0.0
+PEX2,Gradient Boosting,0.0
+PFN1,Gradient Boosting,0.0
+PGBD1,Gradient Boosting,2.1714624172286098e-05
+PGF,Gradient Boosting,0.0
+PHAX,Gradient Boosting,0.0
+PHF14,Gradient Boosting,0.0
+PHTF1,Gradient Boosting,8.827320283482387e-07
+PIGM,Gradient Boosting,0.0
+PKP4,Gradient Boosting,0.0027621274706435927
+PLCL2,Gradient Boosting,0.0
+PLK4,Gradient Boosting,0.0
+PLOD2,Gradient Boosting,0.008482966592188728
+PLPPR2,Gradient Boosting,0.0
+POGK,Gradient Boosting,0.0014929633235380147
+POLE2,Gradient Boosting,0.0
+POLR2J2,Gradient Boosting,0.0
+PPAT,Gradient Boosting,0.0
+PPCS,Gradient Boosting,0.0
+PPIG,Gradient Boosting,0.0
+PPP2R5E,Gradient Boosting,0.0
+PPP6R1,Gradient Boosting,8.837390580941897e-05
+PRKCI,Gradient Boosting,0.0
+PRKCSH,Gradient Boosting,1.9736076293517202e-08
+PSMA5,Gradient Boosting,3.961497970757684e-05
+PTCD2,Gradient Boosting,0.0
+PTENP1,Gradient Boosting,0.0
+PTER,Gradient Boosting,0.0
+PTMA,Gradient Boosting,0.0
+PTPA,Gradient Boosting,4.866610348081606e-09
+PXK,Gradient Boosting,0.0
+RAB22A,Gradient Boosting,0.0
+RAB29,Gradient Boosting,2.6845730314620515e-11
+RABL3,Gradient Boosting,0.0
+RAD21,Gradient Boosting,0.0
+RBAK,Gradient Boosting,0.0
+RBBP5,Gradient Boosting,0.0
+RBM12B,Gradient Boosting,0.0
+RBM18,Gradient Boosting,0.0
+RBM3,Gradient Boosting,0.0
+RBM41,Gradient Boosting,0.0
+RCE1,Gradient Boosting,2.9324099150443957e-06
+RFC1,Gradient Boosting,0.0
+RFX3,Gradient Boosting,0.0
+RLIM,Gradient Boosting,0.0
+RPGRIP1L,Gradient Boosting,0.0
+RPP30,Gradient Boosting,0.0
+RPRD1A,Gradient Boosting,0.005196533296031255
+RRNAD1,Gradient Boosting,0.00023243017675120498
+RSF1,Gradient Boosting,0.0018313065107693131
+RSRC1,Gradient Boosting,0.0
+RWDD1,Gradient Boosting,5.3651716713575645e-08
+RYK,Gradient Boosting,0.0
+S100A11,Gradient Boosting,0.0
+SART3,Gradient Boosting,0.0
+SASS6,Gradient Boosting,0.0003611640427594117
+SEC22A,Gradient Boosting,3.4583466608199767e-07
+SEC23IP,Gradient Boosting,0.0
+SEMA4C,Gradient Boosting,0.0006619593969222766
+SEPSECS,Gradient Boosting,0.0
+SEPT11,Gradient Boosting,2.1866730342513766e-09
+SFR1,Gradient Boosting,0.0
+SH2B2,Gradient Boosting,0.0
+SHQ1,Gradient Boosting,0.0
+SLAIN2,Gradient Boosting,0.0
+SLC26A6,Gradient Boosting,0.0
+SLC31A1,Gradient Boosting,0.0
+SLC35G1,Gradient Boosting,0.0
+SLC4A2,Gradient Boosting,0.0
+SLC7A6OS,Gradient Boosting,0.0
+SMAD5,Gradient Boosting,0.001764119182855239
+SMARCA2,Gradient Boosting,0.0
+SMARCC1,Gradient Boosting,0.0
+SMC3,Gradient Boosting,0.0
+SMIM10,Gradient Boosting,0.0008105537997217883
+SMIM14,Gradient Boosting,0.0
+SP2-AS1,Gradient Boosting,0.0
+SPAST,Gradient Boosting,0.0
+SPOP,Gradient Boosting,0.004192102612754565
+SPRED1,Gradient Boosting,0.0
+SPRYD3,Gradient Boosting,8.867696961082925e-09
+SPTLC2,Gradient Boosting,0.0
+SPTY2D1,Gradient Boosting,0.0
+SRBD1,Gradient Boosting,0.0
+SRGAP2C,Gradient Boosting,0.0
+SRPK2,Gradient Boosting,0.0
+SSC5D,Gradient Boosting,2.410595282581307e-08
+STX17,Gradient Boosting,0.0
+STXBP2,Gradient Boosting,0.0
+STXBP4,Gradient Boosting,0.0
+SULT1C4,Gradient Boosting,0.0
+SUSD1,Gradient Boosting,0.0
+SUV39H2,Gradient Boosting,0.0
+SYNCRIP,Gradient Boosting,0.0
+TAF13,Gradient Boosting,0.0
+TAF1B,Gradient Boosting,0.0
+TBC1D31,Gradient Boosting,0.0
+TBKBP1,Gradient Boosting,1.777258124122676e-05
+TCAF1,Gradient Boosting,0.0
+TFAM,Gradient Boosting,0.0
+TGFB1,Gradient Boosting,1.790290765426493e-09
+THAP9,Gradient Boosting,0.002247251827867495
+TIGD1,Gradient Boosting,0.0
+TIPRL,Gradient Boosting,0.0
+TMA16,Gradient Boosting,0.0
+TMED8,Gradient Boosting,0.0
+TMEM17,Gradient Boosting,0.0
+TMEM184C,Gradient Boosting,0.0
+TMEM214,Gradient Boosting,0.0
+TMEM237,Gradient Boosting,0.0
+TMEM87B,Gradient Boosting,4.843687459642937e-07
+TNK1,Gradient Boosting,0.0
+TNKS1BP1,Gradient Boosting,0.0
+TNPO1,Gradient Boosting,0.0
+TNPO3,Gradient Boosting,5.91640455738899e-07
+TOR1AIP1,Gradient Boosting,0.0
+TPMT,Gradient Boosting,0.003399591577716087
+TRAM2-AS1,Gradient Boosting,0.0
+TRAPPC1,Gradient Boosting,0.0
+TRIM24,Gradient Boosting,0.0
+TRMT1L,Gradient Boosting,0.0
+TRNT1,Gradient Boosting,0.0
+TSC22D4,Gradient Boosting,3.8135886300927743e-05
+TTC30A,Gradient Boosting,0.0
+TTC30B,Gradient Boosting,0.0
+TTF1,Gradient Boosting,0.0
+TTL,Gradient Boosting,0.08519414731637118
+TUBGCP5,Gradient Boosting,0.0
+TULP4,Gradient Boosting,0.0
+TUSC3,Gradient Boosting,0.0
+TXNL4A,Gradient Boosting,0.0
+UBE2H,Gradient Boosting,1.6240808200484583e-10
+UBE2V2,Gradient Boosting,0.0
+UBXN10,Gradient Boosting,0.006441044040043704
+UBXN2B,Gradient Boosting,0.0
+UBXN7,Gradient Boosting,0.0
+UGGT1,Gradient Boosting,0.0
+UNC119B,Gradient Boosting,0.006345699094254185
+UQCRB,Gradient Boosting,1.4877739736229492e-06
+USP1,Gradient Boosting,0.0
+USP3-AS1,Gradient Boosting,0.0
+USP40,Gradient Boosting,0.0
+UTP20,Gradient Boosting,0.0
+UXS1,Gradient Boosting,0.0
+WAC-AS1,Gradient Boosting,1.200061209413899e-09
+WDCP,Gradient Boosting,0.0
+WDFY1,Gradient Boosting,0.0
+WDR36,Gradient Boosting,0.0
+WDR61,Gradient Boosting,0.0
+WDR76,Gradient Boosting,0.0
+WHSC1,Gradient Boosting,0.0
+XRCC4,Gradient Boosting,0.0
+YIPF5,Gradient Boosting,0.0
+YTHDC2,Gradient Boosting,0.0
+ZAK,Gradient Boosting,0.0
+ZBTB14,Gradient Boosting,0.0
+ZBTB5,Gradient Boosting,1.9836586930123113e-10
+ZBTB7B,Gradient Boosting,0.0
+ZC3H14,Gradient Boosting,4.375846067409523e-06
+ZC3H7A,Gradient Boosting,0.0
+ZCCHC17,Gradient Boosting,0.0
+ZDHHC23,Gradient Boosting,1.799521910336805e-11
+ZFP36,Gradient Boosting,0.00011926774535620529
+ZFP69B,Gradient Boosting,2.6708178645205624e-09
+ZFP91,Gradient Boosting,0.00013205359003766944
+ZNF112,Gradient Boosting,0.0
+ZNF14,Gradient Boosting,0.0
+ZNF148,Gradient Boosting,0.0014917844685914507
+ZNF16,Gradient Boosting,0.000992863383993376
+ZNF184,Gradient Boosting,0.0
+ZNF2,Gradient Boosting,0.0
+ZNF200,Gradient Boosting,4.004915633854508e-11
+ZNF22,Gradient Boosting,0.0
+ZNF222,Gradient Boosting,0.0
+ZNF227,Gradient Boosting,0.0
+ZNF23,Gradient Boosting,0.0
+ZNF250,Gradient Boosting,0.0
+ZNF252P,Gradient Boosting,0.0
+ZNF271P,Gradient Boosting,0.00016144580449758213
+ZNF311,Gradient Boosting,0.0
+ZNF326,Gradient Boosting,0.0
+ZNF347,Gradient Boosting,0.0
+ZNF354C,Gradient Boosting,0.0
+ZNF398,Gradient Boosting,0.0
+ZNF420,Gradient Boosting,0.0
+ZNF426,Gradient Boosting,0.0
+ZNF45,Gradient Boosting,0.0
+ZNF473,Gradient Boosting,0.0005407717204384265
+ZNF510,Gradient Boosting,0.0
+ZNF566,Gradient Boosting,0.0
+ZNF567,Gradient Boosting,0.0
+ZNF658,Gradient Boosting,0.0
+ZNF667,Gradient Boosting,0.0
+ZNF670,Gradient Boosting,7.260209687785784e-09
+ZNF75D,Gradient Boosting,0.0023382618652402
+ZNF766,Gradient Boosting,0.0
+ZNF770,Gradient Boosting,0.0
+ZNF780A,Gradient Boosting,1.329683760505724e-10
+ZNF788,Gradient Boosting,0.0
+ZNF813,Gradient Boosting,8.044214748094125e-10
+ZNF829,Gradient Boosting,0.0
+ZNF830,Gradient Boosting,0.0
+ZNF879,Gradient Boosting,0.0
+ZNF883,Gradient Boosting,0.0
+ZWILCH,Gradient Boosting,0.0
+AAAS,SVM,0.004313360466188934
+AAGAB,SVM,0.09122401962320024
+AASDHPPT,SVM,0.003963979367774912
+ABCD1,SVM,0.012962765184696395
+ABHD2,SVM,0.05163648790859424
+ACAD8,SVM,0.04631213149745099
+ACBD4,SVM,0.002977915685004535
+ACER3,SVM,0.03862566107408998
+ACOX1,SVM,0.012966129054069178
+ACTR8,SVM,0.06623219299418379
+ADGRL3,SVM,0.002071018493395139
+ADNP2,SVM,0.016205760011951013
+AFG3L2,SVM,0.03335297372734201
+AGGF1,SVM,0.004376769347865118
+ALDH3A2,SVM,0.00699337590954117
+ALKBH8,SVM,0.01086558435327043
+ANAPC2,SVM,0.01644064236250323
+AP1G2,SVM,0.00015921366773510425
+APBB2,SVM,0.008483490253341695
+APC,SVM,0.027821373168382887
+API5,SVM,0.03222213943158871
+APPL1,SVM,0.01704074990605001
+ARFIP2,SVM,0.0084699051496243
+ARHGEF17,SVM,0.009035238630727083
+ARHGEF9,SVM,0.0007890650788468191
+ARID4B,SVM,0.006864174018250565
+ASB8,SVM,0.03222517818037961
+ASTE1,SVM,0.02753953798365683
+ATF6,SVM,0.018188311162208513
+ATP5F1,SVM,0.0023923588386537175
+ATP6V0C,SVM,0.023783629075737393
+ATXN3,SVM,0.005165459826134295
+B3GALNT1,SVM,0.009476519381980155
+BANF1,SVM,0.017291338395570476
+BCLAF1,SVM,0.012482847648029817
+BDH2,SVM,0.019153447333962178
+BEND6,SVM,0.017343495975605427
+BHLHB9,SVM,0.0401454425060613
+BICD2,SVM,0.024207457730039024
+BMPR2,SVM,0.009878865798401483
+BMT2,SVM,0.009036927203820998
+BORA,SVM,0.003659641080751959
+BRAP,SVM,0.006884540441572101
+BRD7,SVM,0.010976112078884942
+BRMS1L,SVM,0.034588542810857645
+BTBD7,SVM,0.013644768520822782
+BTC,SVM,0.006610097097922497
+BUB3,SVM,0.0018330143021936538
+BZW2,SVM,0.018719814075038158
+C11orf57,SVM,0.003160546323864054
+C14orf37,SVM,0.034522487655377104
+C17orf75,SVM,0.0015251629549382553
+C1orf112,SVM,0.03320551709398388
+C5orf24,SVM,0.01117243420719901
+C5orf34,SVM,0.02197373403363917
+C7orf43,SVM,0.016307702104928858
+C8orf48,SVM,0.06958441383501356
+C8orf76,SVM,0.00450770208964015
+CAP2,SVM,0.0303620020088234
+CASP2,SVM,0.02616362488565107
+CASP3,SVM,0.013589251942246427
+CASP6,SVM,0.018685110494554798
+CBX3,SVM,0.02671395040292443
+CCDC138,SVM,0.010574768784293703
+CCDC25,SVM,0.00924937416002955
+CCDC43,SVM,0.003417337844423135
+CCDC71,SVM,0.02537547961667013
+CCDC77,SVM,0.007679461827247155
+CCDC9,SVM,0.015709364619291545
+CCSER2,SVM,0.023650258545199206
+CDADC1,SVM,0.013355991823392952
+CDC27,SVM,0.02613304636963179
+CDC37L1,SVM,0.006142217482448703
+CDC40,SVM,0.015799058753566273
+CENPB,SVM,0.019051726447928248
+CENPBD1,SVM,0.0013430752141028075
+CENPL,SVM,0.020674828991368036
+CEP162,SVM,0.010997213964132287
+CEP19,SVM,0.026306762559815976
+CEP290,SVM,0.03322499594848162
+CEP76,SVM,0.03507463308930281
+CFL1,SVM,0.013554706812859484
+CHMP2B,SVM,0.0021706246935195355
+CHST12,SVM,0.012158873879741353
+CIPC,SVM,0.006785775314318784
+CLCN3,SVM,0.014226080903914659
+CMTM6,SVM,0.019095794008401376
+CNOT6,SVM,0.009876663363102887
+CNOT9,SVM,0.01668984468718672
+COA7,SVM,0.017412616191407534
+COIL,SVM,0.011580776773180642
+COL6A2,SVM,0.014252374369123884
+COMMD2,SVM,0.011216894326937284
+COPG2,SVM,0.01777860904678457
+COX1,SVM,0.024333607781150627
+COX11,SVM,0.002608113244125877
+COX2,SVM,0.005511414893767249
+COX7B,SVM,0.011724493544665399
+CROT,SVM,0.026889169229611487
+CRTC1,SVM,0.024745792145882264
+CSTF2,SVM,0.04151111135376474
+CYB5D1,SVM,0.0020762876914207744
+DBR1,SVM,0.01975874428252121
+DBT,SVM,0.011083349188804704
+DCAF16,SVM,0.036925474292313236
+DCAF5,SVM,0.021146636813169136
+DCLRE1A,SVM,0.03665672846768746
+DCTN5,SVM,0.019273764042985038
+DHX29,SVM,0.0028077763390218532
+DNAJC3-AS1,SVM,0.01596972987527759
+DRAP1,SVM,0.004683922011744052
+DSG2,SVM,0.006684683567359048
+DSN1,SVM,0.017815662911453575
+DUBR,SVM,0.05502503904404066
+DUS4L,SVM,0.0014945086591617992
+EGR1,SVM,0.08445954307967177
+EHHADH,SVM,0.02493941280665367
+EIF2AK4,SVM,0.0006001076112622308
+EIF3F,SVM,0.030647684888664966
+ELF1,SVM,0.017178229370033035
+ELOVL6,SVM,0.0018109142204831112
+EML3,SVM,0.028256876965426822
+EMP3,SVM,0.004245518915907617
+ENPP5,SVM,0.003408151422485489
+ENTPD7,SVM,0.0065567815646054815
+EPB41L2,SVM,0.006409526879780495
+EPHX1,SVM,0.04298885905009035
+ERCC6L2,SVM,0.04430359446593935
+ERG,SVM,0.026939836604490116
+ERI1,SVM,0.011551779701119806
+ERLIN2,SVM,0.049966152034190706
+ERN2,SVM,0.018699464519250596
+EXO1,SVM,0.0543850666453129
+EXOC2,SVM,0.013250293675004774
+EXOSC9,SVM,0.02152219308054067
+FAM149B1,SVM,0.002923645631791541
+FAM161A,SVM,0.030839840025293937
+FAM175A,SVM,0.02229106755854087
+FAM200A,SVM,0.04403579026632682
+FAM204A,SVM,0.005866358550321596
+FAM210B,SVM,0.007220697129636158
+FBXL2,SVM,0.011650519146191262
+FER,SVM,0.00041829342519848246
+FGFR1OP2,SVM,0.017788346081024614
+FKBP14,SVM,0.023655976720264114
+FOS,SVM,0.10298798031827504
+FOSB,SVM,0.0669724831342143
+FXR1,SVM,0.014135384473468956
+G2E3,SVM,0.012895759494864826
+GALNT7,SVM,0.0010181504947967997
+GAPVD1,SVM,0.011034054109597752
+GATA2-AS1,SVM,0.003497427128869241
+GDI1,SVM,0.0072777976038831205
+GEMIN2,SVM,0.01178933105195311
+GINM1,SVM,0.0429308083805278
+GLRB,SVM,0.007805573345843465
+GOLGA1,SVM,0.016423836270422685
+GOLIM4,SVM,0.04976581923926232
+GOPC,SVM,0.01680408635690118
+GPAM,SVM,0.020490421016657885
+GPATCH11,SVM,0.013844548061785509
+GPD2,SVM,0.012240819566728293
+GPX8,SVM,0.015775377862514955
+GTF2A2,SVM,0.0013541747325698673
+GTF3C4,SVM,0.03567361029157943
+GUF1,SVM,0.014861773770036162
+GXYLT1,SVM,0.05432782118511045
+HACD2,SVM,0.03825780563719945
+HAUS2,SVM,0.002342115062490501
+HCG11,SVM,0.07869982027622434
+HDGFRP3,SVM,0.027504783126984223
+HEATR6,SVM,0.015223325578097698
+HECA,SVM,0.01147235998943123
+HECTD3,SVM,0.019810641207870856
+HELQ,SVM,0.004204737248413978
+HENMT1,SVM,0.011184708217587144
+HIBADH,SVM,0.0257667607302546
+HIP1,SVM,0.04380773801270457
+HNRNPUL2,SVM,0.005099993490394424
+HS2ST1,SVM,0.002856590599048277
+HSDL1,SVM,0.006056832849600374
+HSDL2,SVM,0.022718392416982126
+HSPG2,SVM,0.011087739057827985
+HTR7P1,SVM,0.028940981346083524
+IER2,SVM,0.036485703059554675
+IFT52,SVM,0.028299226476475432
+IGSF8,SVM,0.0034998372998876863
+IL13RA1,SVM,0.01143595004425102
+IMPACT,SVM,0.01670069218549786
+INIP,SVM,0.029352800941318466
+INO80E,SVM,0.03348102735558826
+INTS7,SVM,0.015504661290972539
+IRAK1BP1,SVM,0.0148719290966549
+IRF3,SVM,0.00866948242219581
+ITPR2,SVM,0.03866091157478184
+ITPRIPL2,SVM,0.02954564327578013
+JAK1,SVM,0.045803244679956015
+JUNB,SVM,0.04532887811467761
+KANK2,SVM,0.0077319062999074185
+KBTBD6,SVM,0.048187733695879004
+KDELC1,SVM,0.03481618403110935
+KDM4A,SVM,0.020007929271824938
+KHDRBS1,SVM,0.0003523364957159821
+KIAA1143,SVM,0.025640182271490383
+KIAA1549,SVM,0.02693030289291671
+KIAA1652,SVM,0.00541200316237773
+KIF21A,SVM,0.0038431110475410386
+KPNA3,SVM,0.005130298142151208
+LIAS,SVM,0.02606437152743491
+LIN52,SVM,0.019915312895415906
+LIN7C,SVM,0.019034286580921402
+LINC00865,SVM,0.02106087525002162
+LINC00938,SVM,0.004948016898551002
+LINC01000,SVM,0.01856056579586613
+LMBR1,SVM,0.014370832714328607
+LOC100287896,SVM,0.026125260923132384
+LOC101927027,SVM,0.011352884430935531
+LOC284926,SVM,0.029023026962086335
+LOC730101,SVM,0.027552104229659896
+LRP1,SVM,9.113328019850521e-05
+LRP12,SVM,0.025525298404489166
+LRRC8D,SVM,0.0027536712406587976
+LYRM2,SVM,0.011883049598948797
+LYRM7,SVM,0.02442815477787064
+LZIC,SVM,0.008270444383831127
+M6PR,SVM,0.033078931948444856
+MANEA,SVM,0.018461430732520104
+MAP2K4,SVM,0.03148246648030477
+MAP3K1,SVM,0.017406800923661817
+MAP9,SVM,0.00700420361220589
+MAPKAPK5-AS1,SVM,0.009634400868999624
+MBD5,SVM,0.025641827927972632
+MBD6,SVM,0.022350297775910653
+MCM6,SVM,0.0038634131780550824
+MED1,SVM,0.007020505416119025
+MED20,SVM,0.03342409115552529
+MEF2D,SVM,0.006158362376316737
+METAP2,SVM,0.014282779359611976
+MFAP3,SVM,0.039185298544689696
+MFSD9,SVM,0.02150674184619037
+MGAT5,SVM,0.05563636957368182
+MIB1,SVM,0.009194422000578259
+MIEF1,SVM,0.024503229781095606
+MIER2,SVM,0.0015594406522152666
+MIIP,SVM,0.0057147289379772155
+MIPEP,SVM,0.007661928832164872
+MIS18BP1,SVM,0.02104156282072899
+MOSPD1,SVM,0.006380202511523816
+MPP5,SVM,0.0018073533694641362
+MR1,SVM,0.014741880321206801
+MRM2,SVM,0.0301057810415099
+MRPL30,SVM,0.02172362000784775
+MRPL35,SVM,0.01970408366398632
+MRPS10,SVM,0.00416450328754848
+MRPS18C,SVM,0.022937500801138072
+MRPS21,SVM,0.002744385471873015
+MSH3,SVM,0.00361629169165873
+MTAP,SVM,0.003264692667440794
+MTERF1,SVM,0.0006107095680916788
+MTMR2,SVM,0.009779827578109555
+MTPAP,SVM,0.006814586764001667
+MYEF2,SVM,0.0054870173017296745
+MYH10,SVM,0.03033098862026714
+NAA35,SVM,0.006993755087119101
+NANP,SVM,0.01310100571084764
+NCBP1,SVM,0.0024787246442162375
+ND2,SVM,0.024856830196015454
+NDUFA6,SVM,0.008066273488585143
+NDUFAF7,SVM,0.007535867541080734
+NETO2,SVM,0.039498368180582596
+NFKB2,SVM,0.014270072854170321
+NIPA2,SVM,0.0016356828916914892
+NIPAL3,SVM,0.06690151401972592
+NLK,SVM,0.04082113422411332
+NOL10,SVM,0.005949408919599514
+NORAD,SVM,0.016442052930149116
+NT5DC1,SVM,0.00200380246792407
+NUBPL,SVM,0.014263135155262563
+NUFIP2,SVM,0.003577453799324868
+NUP155,SVM,0.028390631084163793
+NUP62CL,SVM,0.0007308110041565376
+NVL,SVM,0.020003696934309388
+ORC5,SVM,0.018357457287419263
+OSBPL1A,SVM,0.014525983726990935
+OSGEPL1,SVM,0.02973744923330632
+OTUD6B-AS1,SVM,0.03023582458597265
+PAK4,SVM,0.014296246915497352
+PALLD,SVM,0.015037839911666413
+PALMD,SVM,0.04646653960888805
+PANK1,SVM,0.024226141951541835
+PARG,SVM,0.02013648484539427
+PAXIP1,SVM,0.00942410941660806
+PCBD2,SVM,0.035796712562455646
+PCGF1,SVM,0.02891718638109539
+PDIK1L,SVM,0.012097540789056206
+PDS5A,SVM,0.010953938284070805
+PEX2,SVM,0.006387558410747017
+PFN1,SVM,0.0013589810251418103
+PGBD1,SVM,0.013943481783255348
+PGF,SVM,0.021423343992797123
+PHAX,SVM,0.004129108628696415
+PHF14,SVM,0.004727642264752124
+PHTF1,SVM,0.0030751085307074294
+PIGM,SVM,0.02829720562291803
+PKP4,SVM,0.03309743279554827
+PLCL2,SVM,0.036710828005440066
+PLK4,SVM,0.014139184738341044
+PLOD2,SVM,0.010785079365839213
+PLPPR2,SVM,0.022011629648969466
+POGK,SVM,0.003999216008838399
+POLE2,SVM,0.006078972438856473
+POLR2J2,SVM,0.0021993613939861167
+PPAT,SVM,0.007408965051643134
+PPCS,SVM,0.007111681401894689
+PPIG,SVM,0.006682139122888389
+PPP2R5E,SVM,0.0026259776836704413
+PPP6R1,SVM,0.025233390069901118
+PRKCI,SVM,0.012613733508986615
+PRKCSH,SVM,0.015253817879026292
+PSMA5,SVM,0.0004559190117982906
+PTCD2,SVM,0.04577011804759282
+PTENP1,SVM,0.024831293907699715
+PTER,SVM,0.02717383762091397
+PTMA,SVM,0.05444485016751839
+PTPA,SVM,0.005277232824085112
+PXK,SVM,0.017535614304290584
+RAB22A,SVM,0.01621055248249789
+RAB29,SVM,0.02638965981108596
+RABL3,SVM,0.0012709140519184883
+RAD21,SVM,0.016072717751848938
+RBAK,SVM,0.010385424899157319
+RBBP5,SVM,0.015882205153712088
+RBM12B,SVM,0.00743354854345002
+RBM18,SVM,0.009134121603033254
+RBM3,SVM,0.015055349397052406
+RBM41,SVM,0.02783742292922413
+RCE1,SVM,0.009341641966053516
+RFC1,SVM,0.023295584081563223
+RFX3,SVM,0.021245639830319938
+RLIM,SVM,0.014248773882714193
+RPGRIP1L,SVM,0.04267318266541417
+RPP30,SVM,0.031314325495128026
+RPRD1A,SVM,0.021048873282133403
+RRNAD1,SVM,0.012204525962125037
+RSF1,SVM,0.0033835285772069804
+RSRC1,SVM,0.011589585863927481
+RWDD1,SVM,0.027476760836850665
+RYK,SVM,0.0034066625989550604
+S100A11,SVM,0.006971959667823469
+SART3,SVM,0.019740362303003692
+SASS6,SVM,0.014199588994497032
+SEC22A,SVM,0.014185884705307707
+SEC23IP,SVM,0.014508241036695815
+SEMA4C,SVM,0.0011527511248109919
+SEPSECS,SVM,0.10733842022854086
+SEPT11,SVM,0.022594472044758923
+SFR1,SVM,1.1671632931364861e-05
+SH2B2,SVM,0.0029782565469790613
+SHQ1,SVM,0.005861995767159352
+SLAIN2,SVM,0.008669729481112522
+SLC26A6,SVM,0.06361131084112927
+SLC31A1,SVM,0.04031855357185493
+SLC35G1,SVM,0.02680877942955187
+SLC4A2,SVM,0.0019997880124384
+SLC7A6OS,SVM,0.0007779197140701175
+SMAD5,SVM,0.017278315878513334
+SMARCA2,SVM,0.07605687710766594
+SMARCC1,SVM,0.017511846677524597
+SMC3,SVM,0.012685477177618157
+SMIM10,SVM,0.04865892992909176
+SMIM14,SVM,0.018350680679264472
+SP2-AS1,SVM,0.015931583221672534
+SPAST,SVM,0.022696835194718785
+SPOP,SVM,0.052852003893902
+SPRED1,SVM,0.017227224274411354
+SPRYD3,SVM,0.005774975966091332
+SPTLC2,SVM,0.013221434403667888
+SPTY2D1,SVM,0.03481888069610224
+SRBD1,SVM,0.0028798064798304535
+SRGAP2C,SVM,0.009439137410537967
+SRPK2,SVM,0.013904311077803228
+SSC5D,SVM,0.026499734690415902
+STX17,SVM,0.006340419305630616
+STXBP2,SVM,0.020171156517583392
+STXBP4,SVM,0.006937345951660444
+SULT1C4,SVM,0.005795510880138709
+SUSD1,SVM,0.029001733441052925
+SUV39H2,SVM,0.004013886346341598
+SYNCRIP,SVM,0.013188628916405622
+TAF13,SVM,0.0058380779088540915
+TAF1B,SVM,0.014460313700435302
+TBC1D31,SVM,0.011822226386448333
+TBKBP1,SVM,0.00026160438375631614
+TCAF1,SVM,0.0009100859671692454
+TFAM,SVM,0.004906664959180235
+TGFB1,SVM,0.00632685195900759
+THAP9,SVM,0.001203790622299302
+TIGD1,SVM,0.021630806771730286
+TIPRL,SVM,0.048248729322413204
+TMA16,SVM,0.009609380669668745
+TMED8,SVM,0.03621117497299315
+TMEM17,SVM,0.011485656570954503
+TMEM184C,SVM,0.02672807513542675
+TMEM214,SVM,0.0272192152473479
+TMEM237,SVM,0.0006755423160236832
+TMEM87B,SVM,0.015292497419236146
+TNK1,SVM,0.006666517871466944
+TNKS1BP1,SVM,0.02271347404282687
+TNPO1,SVM,0.0005658858986109291
+TNPO3,SVM,0.04474654751436595
+TOR1AIP1,SVM,0.012493165841265218
+TPMT,SVM,0.020760628809583712
+TRAM2-AS1,SVM,0.00039088125663965575
+TRAPPC1,SVM,0.0193196195613918
+TRIM24,SVM,0.017690208424645224
+TRMT1L,SVM,0.01563938392929371
+TRNT1,SVM,0.02119476952997099
+TSC22D4,SVM,0.02199896440371231
+TTC30A,SVM,0.0015683626055954386
+TTC30B,SVM,0.011330924924215207
+TTF1,SVM,0.025221664505302475
+TTL,SVM,0.04378106995026605
+TUBGCP5,SVM,0.007369903716214123
+TULP4,SVM,0.012682122390984658
+TUSC3,SVM,0.009110943061161187
+TXNL4A,SVM,0.0018625919017578717
+UBE2H,SVM,0.00451135827475212
+UBE2V2,SVM,0.006337026663686638
+UBXN10,SVM,0.01746502981430719
+UBXN2B,SVM,0.005377387192875616
+UBXN7,SVM,0.005769785637333061
+UGGT1,SVM,0.0049546731028443924
+UNC119B,SVM,0.043805777503175075
+UQCRB,SVM,0.0031328604163462235
+USP1,SVM,0.017545653753917277
+USP3-AS1,SVM,0.014778605000516082
+USP40,SVM,0.015109677209036162
+UTP20,SVM,0.0197954531923226
+UXS1,SVM,0.026021463836432848
+WAC-AS1,SVM,0.013782911831329939
+WDCP,SVM,0.04948364067083774
+WDFY1,SVM,0.00026744961495231683
+WDR36,SVM,0.016904383694211957
+WDR61,SVM,0.005932116734204025
+WDR76,SVM,0.018760349214327204
+WHSC1,SVM,0.02193419676520377
+XRCC4,SVM,0.022245196163593155
+YIPF5,SVM,0.012570954030373078
+YTHDC2,SVM,0.005536154770062755
+ZAK,SVM,0.0037498896542304547
+ZBTB14,SVM,0.008536419480077058
+ZBTB5,SVM,0.017237212535631763
+ZBTB7B,SVM,0.01427176176974174
+ZC3H14,SVM,0.010132017972628452
+ZC3H7A,SVM,0.008937585428424528
+ZCCHC17,SVM,0.02349921659443905
+ZDHHC23,SVM,0.0028229019309128044
+ZFP36,SVM,0.03241033207798135
+ZFP69B,SVM,0.02733440463281854
+ZFP91,SVM,0.031196668774754896
+ZNF112,SVM,0.007381371805600532
+ZNF14,SVM,0.007210354307316511
+ZNF148,SVM,0.003624725594824815
+ZNF16,SVM,0.003199415301042942
+ZNF184,SVM,0.006186894129757402
+ZNF2,SVM,0.013239328960567386
+ZNF200,SVM,0.0014666807510376988
+ZNF22,SVM,0.003922932595566127
+ZNF222,SVM,0.0112350932780695
+ZNF227,SVM,0.007934810156067411
+ZNF23,SVM,0.0030815249798863756
+ZNF250,SVM,0.016583086030207802
+ZNF252P,SVM,0.019371150728980924
+ZNF271P,SVM,0.029689938741876504
+ZNF311,SVM,0.02434382170189882
+ZNF326,SVM,0.01784693060858639
+ZNF347,SVM,0.015558669120898828
+ZNF354C,SVM,0.026138742930849113
+ZNF398,SVM,0.005194211374808145
+ZNF420,SVM,0.03082735627823477
+ZNF426,SVM,0.0008486403203985214
+ZNF45,SVM,0.000306665328133302
+ZNF473,SVM,0.0028160591775661607
+ZNF510,SVM,0.022790014113296404
+ZNF566,SVM,0.03846542953692027
+ZNF567,SVM,0.030673411550772082
+ZNF658,SVM,0.0019390247462551906
+ZNF667,SVM,0.030088198951369025
+ZNF670,SVM,0.0032096664177498173
+ZNF75D,SVM,0.011976406247076476
+ZNF766,SVM,0.005690731851355792
+ZNF770,SVM,0.05628866200287931
+ZNF780A,SVM,0.015428546873340722
+ZNF788,SVM,0.02800325439041998
+ZNF813,SVM,0.011021541791460454
+ZNF829,SVM,0.00893411086253769
+ZNF830,SVM,0.025570932013787625
+ZNF879,SVM,0.03497725353918826
+ZNF883,SVM,0.021498185790600716
+ZWILCH,SVM,0.012117507156241145
+AAAS,Gaussian Naive Bayes,1.295181453795225
+AAGAB,Gaussian Naive Bayes,1.5014228869729147
+AASDHPPT,Gaussian Naive Bayes,1.29158880445781
+ABCD1,Gaussian Naive Bayes,1.3162048300833558
+ABHD2,Gaussian Naive Bayes,1.3412320927940924
+ACAD8,Gaussian Naive Bayes,1.327593181761575
+ACBD4,Gaussian Naive Bayes,1.3302045501595272
+ACER3,Gaussian Naive Bayes,1.3055474981583677
+ACOX1,Gaussian Naive Bayes,1.4084011873765037
+ACTR8,Gaussian Naive Bayes,1.4266155038860617
+ADGRL3,Gaussian Naive Bayes,1.3537592479791418
+ADNP2,Gaussian Naive Bayes,1.4285212952782147
+AFG3L2,Gaussian Naive Bayes,1.3045289568455145
+AGGF1,Gaussian Naive Bayes,1.35915806747788
+ALDH3A2,Gaussian Naive Bayes,1.2946389035865487
+ALKBH8,Gaussian Naive Bayes,1.3452471467278393
+ANAPC2,Gaussian Naive Bayes,1.3340556727220099
+AP1G2,Gaussian Naive Bayes,1.4229922525645542
+APBB2,Gaussian Naive Bayes,1.33547086632726
+APC,Gaussian Naive Bayes,1.300485236841243
+API5,Gaussian Naive Bayes,1.2949363603668318
+APPL1,Gaussian Naive Bayes,1.4464692539944652
+ARFIP2,Gaussian Naive Bayes,1.3852689565455591
+ARHGEF17,Gaussian Naive Bayes,1.3972176656197177
+ARHGEF9,Gaussian Naive Bayes,1.2912505084337798
+ARID4B,Gaussian Naive Bayes,1.3570045140151756
+ASB8,Gaussian Naive Bayes,1.3290407007376155
+ASTE1,Gaussian Naive Bayes,1.3530259963230022
+ATF6,Gaussian Naive Bayes,1.307646063622945
+ATP5F1,Gaussian Naive Bayes,1.413641112024078
+ATP6V0C,Gaussian Naive Bayes,1.3388743396624916
+ATXN3,Gaussian Naive Bayes,1.3187783905687052
+B3GALNT1,Gaussian Naive Bayes,1.3153734653741236
+BANF1,Gaussian Naive Bayes,1.4027734272591008
+BCLAF1,Gaussian Naive Bayes,1.301683953870072
+BDH2,Gaussian Naive Bayes,1.361712738386952
+BEND6,Gaussian Naive Bayes,1.3016493413870187
+BHLHB9,Gaussian Naive Bayes,1.4607463511498182
+BICD2,Gaussian Naive Bayes,1.5395928380412123
+BMPR2,Gaussian Naive Bayes,1.6025442169449116
+BMT2,Gaussian Naive Bayes,1.2919366682483573
+BORA,Gaussian Naive Bayes,1.2992658264244794
+BRAP,Gaussian Naive Bayes,1.3853019881699031
+BRD7,Gaussian Naive Bayes,1.3944202036998814
+BRMS1L,Gaussian Naive Bayes,1.354687054967035
+BTBD7,Gaussian Naive Bayes,1.5202431860118009
+BTC,Gaussian Naive Bayes,1.3836089589738068
+BUB3,Gaussian Naive Bayes,1.3055547471190612
+BZW2,Gaussian Naive Bayes,1.3729376767180441
+C11orf57,Gaussian Naive Bayes,1.4168386671531659
+C14orf37,Gaussian Naive Bayes,1.4420036715911795
+C17orf75,Gaussian Naive Bayes,1.2987634320437484
+C1orf112,Gaussian Naive Bayes,1.4256075709333866
+C5orf24,Gaussian Naive Bayes,1.4755250220413714
+C5orf34,Gaussian Naive Bayes,1.3302966234930371
+C7orf43,Gaussian Naive Bayes,1.3571228722923148
+C8orf48,Gaussian Naive Bayes,1.4010973461780272
+C8orf76,Gaussian Naive Bayes,1.317195727408371
+CAP2,Gaussian Naive Bayes,1.3292968839221682
+CASP2,Gaussian Naive Bayes,1.3973930966855181
+CASP3,Gaussian Naive Bayes,1.4612931501690145
+CASP6,Gaussian Naive Bayes,1.3142422474323672
+CBX3,Gaussian Naive Bayes,1.408235501741528
+CCDC138,Gaussian Naive Bayes,1.4643115197644934
+CCDC25,Gaussian Naive Bayes,1.3771318601068556
+CCDC43,Gaussian Naive Bayes,1.4343869238521434
+CCDC71,Gaussian Naive Bayes,1.3251750800823783
+CCDC77,Gaussian Naive Bayes,1.3173371007452963
+CCDC9,Gaussian Naive Bayes,1.3447787460598017
+CCSER2,Gaussian Naive Bayes,1.406145078687377
+CDADC1,Gaussian Naive Bayes,1.295857419957985
+CDC27,Gaussian Naive Bayes,1.3581711649944745
+CDC37L1,Gaussian Naive Bayes,1.3439195905162826
+CDC40,Gaussian Naive Bayes,1.4457117133729127
+CENPB,Gaussian Naive Bayes,1.3188377675077974
+CENPBD1,Gaussian Naive Bayes,1.3237563144485907
+CENPL,Gaussian Naive Bayes,1.5686320248297818
+CEP162,Gaussian Naive Bayes,1.3782492241234647
+CEP19,Gaussian Naive Bayes,1.477362256915994
+CEP290,Gaussian Naive Bayes,1.3146105188773705
+CEP76,Gaussian Naive Bayes,1.3114356722370684
+CFL1,Gaussian Naive Bayes,1.3676862627882576
+CHMP2B,Gaussian Naive Bayes,1.3203030588916957
+CHST12,Gaussian Naive Bayes,1.3112670188229976
+CIPC,Gaussian Naive Bayes,1.2998885617587064
+CLCN3,Gaussian Naive Bayes,1.343841337179248
+CMTM6,Gaussian Naive Bayes,1.322965760544685
+CNOT6,Gaussian Naive Bayes,1.3286200867894273
+CNOT9,Gaussian Naive Bayes,1.3026125847782966
+COA7,Gaussian Naive Bayes,1.40625122016628
+COIL,Gaussian Naive Bayes,1.3236462173256451
+COL6A2,Gaussian Naive Bayes,1.3222850787600224
+COMMD2,Gaussian Naive Bayes,1.322346766622108
+COPG2,Gaussian Naive Bayes,1.4862639333975727
+COX1,Gaussian Naive Bayes,1.3754123945298136
+COX11,Gaussian Naive Bayes,1.336854397343738
+COX2,Gaussian Naive Bayes,1.3011205397488281
+COX7B,Gaussian Naive Bayes,1.3049110059094557
+CROT,Gaussian Naive Bayes,1.3140055410531084
+CRTC1,Gaussian Naive Bayes,1.3066259797056774
+CSTF2,Gaussian Naive Bayes,1.3332126301090566
+CYB5D1,Gaussian Naive Bayes,1.3283286069755254
+DBR1,Gaussian Naive Bayes,1.3462967393893874
+DBT,Gaussian Naive Bayes,1.3886225723227505
+DCAF16,Gaussian Naive Bayes,1.6330752627661984
+DCAF5,Gaussian Naive Bayes,1.3668508201659932
+DCLRE1A,Gaussian Naive Bayes,1.4041991991693061
+DCTN5,Gaussian Naive Bayes,1.2995632898628608
+DHX29,Gaussian Naive Bayes,1.3327644111330164
+DNAJC3-AS1,Gaussian Naive Bayes,1.3186575185272762
+DRAP1,Gaussian Naive Bayes,1.3243460748693496
+DSG2,Gaussian Naive Bayes,1.3042258310373485
+DSN1,Gaussian Naive Bayes,1.3960743029598583
+DUBR,Gaussian Naive Bayes,1.4618967535319034
+DUS4L,Gaussian Naive Bayes,1.361926204261895
+EGR1,Gaussian Naive Bayes,1.4430927626742958
+EHHADH,Gaussian Naive Bayes,1.3633657742685175
+EIF2AK4,Gaussian Naive Bayes,1.3961182179215619
+EIF3F,Gaussian Naive Bayes,1.3502051603756962
+ELF1,Gaussian Naive Bayes,1.3430402279270623
+ELOVL6,Gaussian Naive Bayes,1.5693326563795607
+EML3,Gaussian Naive Bayes,1.4663554915660382
+EMP3,Gaussian Naive Bayes,1.3217149457470267
+ENPP5,Gaussian Naive Bayes,1.3736440955939606
+ENTPD7,Gaussian Naive Bayes,1.347362992217895
+EPB41L2,Gaussian Naive Bayes,1.3277114240250447
+EPHX1,Gaussian Naive Bayes,1.3331131087663068
+ERCC6L2,Gaussian Naive Bayes,1.3245672600514398
+ERG,Gaussian Naive Bayes,1.4581109729515431
+ERI1,Gaussian Naive Bayes,1.3317603012915293
+ERLIN2,Gaussian Naive Bayes,1.3136541864043818
+ERN2,Gaussian Naive Bayes,1.2895767439847288
+EXO1,Gaussian Naive Bayes,1.3260172286594187
+EXOC2,Gaussian Naive Bayes,1.4331464064423627
+EXOSC9,Gaussian Naive Bayes,1.3174977479160312
+FAM149B1,Gaussian Naive Bayes,1.3293023512508662
+FAM161A,Gaussian Naive Bayes,1.5984324199753113
+FAM175A,Gaussian Naive Bayes,1.4590882165299823
+FAM200A,Gaussian Naive Bayes,1.3041917577237652
+FAM204A,Gaussian Naive Bayes,1.4041989244518085
+FAM210B,Gaussian Naive Bayes,1.5582054077541452
+FBXL2,Gaussian Naive Bayes,1.3452677048427621
+FER,Gaussian Naive Bayes,1.4529110172378197
+FGFR1OP2,Gaussian Naive Bayes,1.2956474238262303
+FKBP14,Gaussian Naive Bayes,1.4089528538948706
+FOS,Gaussian Naive Bayes,1.385783761737764
+FOSB,Gaussian Naive Bayes,1.3546711582708602
+FXR1,Gaussian Naive Bayes,1.3525167457563054
+G2E3,Gaussian Naive Bayes,1.3010487336985281
+GALNT7,Gaussian Naive Bayes,1.3443752835479328
+GAPVD1,Gaussian Naive Bayes,1.4640615075088086
+GATA2-AS1,Gaussian Naive Bayes,1.4410224758293433
+GDI1,Gaussian Naive Bayes,1.3347716624675012
+GEMIN2,Gaussian Naive Bayes,1.312439054771661
+GINM1,Gaussian Naive Bayes,1.4553307819278136
+GLRB,Gaussian Naive Bayes,1.2895138384410914
+GOLGA1,Gaussian Naive Bayes,1.2957250144515295
+GOLIM4,Gaussian Naive Bayes,1.533488956113043
+GOPC,Gaussian Naive Bayes,1.3072406365946108
+GPAM,Gaussian Naive Bayes,1.6022572053716861
+GPATCH11,Gaussian Naive Bayes,1.3807422989542681
+GPD2,Gaussian Naive Bayes,1.4396150740784106
+GPX8,Gaussian Naive Bayes,1.3044462674888944
+GTF2A2,Gaussian Naive Bayes,1.2928780402758793
+GTF3C4,Gaussian Naive Bayes,1.322256113361216
+GUF1,Gaussian Naive Bayes,1.3109032963951222
+GXYLT1,Gaussian Naive Bayes,1.4728188507382722
+HACD2,Gaussian Naive Bayes,1.4307424885600342
+HAUS2,Gaussian Naive Bayes,1.5468471154319157
+HCG11,Gaussian Naive Bayes,1.6870480837952506
+HDGFRP3,Gaussian Naive Bayes,1.5313088574134417
+HEATR6,Gaussian Naive Bayes,1.332834366972362
+HECA,Gaussian Naive Bayes,1.2999524147327688
+HECTD3,Gaussian Naive Bayes,1.376086223588554
+HELQ,Gaussian Naive Bayes,1.305218922686649
+HENMT1,Gaussian Naive Bayes,1.3929660639669263
+HIBADH,Gaussian Naive Bayes,1.3792989431858078
+HIP1,Gaussian Naive Bayes,1.3657269566368235
+HNRNPUL2,Gaussian Naive Bayes,1.2954020065703962
+HS2ST1,Gaussian Naive Bayes,1.3989852773493194
+HSDL1,Gaussian Naive Bayes,1.3078364211508906
+HSDL2,Gaussian Naive Bayes,1.341214408178006
+HSPG2,Gaussian Naive Bayes,1.3108070361939126
+HTR7P1,Gaussian Naive Bayes,1.3070165984405488
+IER2,Gaussian Naive Bayes,1.493541008733282
+IFT52,Gaussian Naive Bayes,1.3972443965405905
+IGSF8,Gaussian Naive Bayes,1.3024970913019598
+IL13RA1,Gaussian Naive Bayes,1.3917361488540163
+IMPACT,Gaussian Naive Bayes,1.3358776318066228
+INIP,Gaussian Naive Bayes,1.5262505903618167
+INO80E,Gaussian Naive Bayes,1.3136547661992402
+INTS7,Gaussian Naive Bayes,1.4727074792327464
+IRAK1BP1,Gaussian Naive Bayes,1.4178271943779333
+IRF3,Gaussian Naive Bayes,1.3614228728281519
+ITPR2,Gaussian Naive Bayes,1.3016377239601518
+ITPRIPL2,Gaussian Naive Bayes,1.405849104238609
+JAK1,Gaussian Naive Bayes,1.5324643034504
+JUNB,Gaussian Naive Bayes,1.538325577327133
+KANK2,Gaussian Naive Bayes,1.4021099516899485
+KBTBD6,Gaussian Naive Bayes,1.2981415696672534
+KDELC1,Gaussian Naive Bayes,1.2983892872580323
+KDM4A,Gaussian Naive Bayes,1.4569761931465948
+KHDRBS1,Gaussian Naive Bayes,1.3146165644949723
+KIAA1143,Gaussian Naive Bayes,1.2907346902177146
+KIAA1549,Gaussian Naive Bayes,1.299195748134335
+KIAA1652,Gaussian Naive Bayes,1.3367504640159535
+KIF21A,Gaussian Naive Bayes,1.345245650095872
+KPNA3,Gaussian Naive Bayes,1.3044319980253267
+LIAS,Gaussian Naive Bayes,1.3738619802847658
+LIN52,Gaussian Naive Bayes,1.3411491114530694
+LIN7C,Gaussian Naive Bayes,1.3116371256583772
+LINC00865,Gaussian Naive Bayes,1.3118873747131392
+LINC00938,Gaussian Naive Bayes,1.3714352549838176
+LINC01000,Gaussian Naive Bayes,1.307299635758802
+LMBR1,Gaussian Naive Bayes,1.314492629506032
+LOC100287896,Gaussian Naive Bayes,1.2925777616212555
+LOC101927027,Gaussian Naive Bayes,1.4056823321042313
+LOC284926,Gaussian Naive Bayes,1.2953194716034473
+LOC730101,Gaussian Naive Bayes,1.325625440490988
+LRP1,Gaussian Naive Bayes,1.333488264229414
+LRP12,Gaussian Naive Bayes,1.5035969094190809
+LRRC8D,Gaussian Naive Bayes,1.3048238193107902
+LYRM2,Gaussian Naive Bayes,1.582289062687481
+LYRM7,Gaussian Naive Bayes,1.2899302999302973
+LZIC,Gaussian Naive Bayes,1.4140099994685735
+M6PR,Gaussian Naive Bayes,1.3588174594241644
+MANEA,Gaussian Naive Bayes,1.303335403073154
+MAP2K4,Gaussian Naive Bayes,1.3064777950897764
+MAP3K1,Gaussian Naive Bayes,1.411558927373524
+MAP9,Gaussian Naive Bayes,1.3175477208895086
+MAPKAPK5-AS1,Gaussian Naive Bayes,1.3413838469643147
+MBD5,Gaussian Naive Bayes,1.3076146572930647
+MBD6,Gaussian Naive Bayes,1.3690287870801088
+MCM6,Gaussian Naive Bayes,1.3105441958218444
+MED1,Gaussian Naive Bayes,1.2959031982867852
+MED20,Gaussian Naive Bayes,1.3637787724921044
+MEF2D,Gaussian Naive Bayes,1.3119513040970479
+METAP2,Gaussian Naive Bayes,1.323276605620318
+MFAP3,Gaussian Naive Bayes,1.2967696439053689
+MFSD9,Gaussian Naive Bayes,1.429320560865328
+MGAT5,Gaussian Naive Bayes,1.3284837227438622
+MIB1,Gaussian Naive Bayes,1.296273238381846
+MIEF1,Gaussian Naive Bayes,1.3477411504738508
+MIER2,Gaussian Naive Bayes,1.2939353579979884
+MIIP,Gaussian Naive Bayes,1.3481150791828698
+MIPEP,Gaussian Naive Bayes,1.3548144713529013
+MIS18BP1,Gaussian Naive Bayes,1.40449865511034
+MOSPD1,Gaussian Naive Bayes,1.4061323022143843
+MPP5,Gaussian Naive Bayes,1.3293982856005846
+MR1,Gaussian Naive Bayes,1.4016077129745095
+MRM2,Gaussian Naive Bayes,1.2975003538760812
+MRPL30,Gaussian Naive Bayes,1.3277540874245939
+MRPL35,Gaussian Naive Bayes,1.3074323310935838
+MRPS10,Gaussian Naive Bayes,1.4410044774765924
+MRPS18C,Gaussian Naive Bayes,1.4533532227432386
+MRPS21,Gaussian Naive Bayes,1.3854980428132218
+MSH3,Gaussian Naive Bayes,1.3541550329589445
+MTAP,Gaussian Naive Bayes,1.411742445368527
+MTERF1,Gaussian Naive Bayes,1.387205090435676
+MTMR2,Gaussian Naive Bayes,1.3877637282526374
+MTPAP,Gaussian Naive Bayes,1.3227780795410484
+MYEF2,Gaussian Naive Bayes,1.2924907969949804
+MYH10,Gaussian Naive Bayes,1.471603707216306
+NAA35,Gaussian Naive Bayes,1.3764665408439565
+NANP,Gaussian Naive Bayes,1.4069667475931398
+NCBP1,Gaussian Naive Bayes,1.3154143729900092
+ND2,Gaussian Naive Bayes,1.2913684464327118
+NDUFA6,Gaussian Naive Bayes,1.3093561482900617
+NDUFAF7,Gaussian Naive Bayes,1.3859546160072609
+NETO2,Gaussian Naive Bayes,1.2906772790713545
+NFKB2,Gaussian Naive Bayes,1.2958452993981129
+NIPA2,Gaussian Naive Bayes,1.34706630682957
+NIPAL3,Gaussian Naive Bayes,1.3406142541292174
+NLK,Gaussian Naive Bayes,1.4439356624634114
+NOL10,Gaussian Naive Bayes,1.395235907386371
+NORAD,Gaussian Naive Bayes,1.3707977345931388
+NT5DC1,Gaussian Naive Bayes,1.4157097150961602
+NUBPL,Gaussian Naive Bayes,1.2922839146705924
+NUFIP2,Gaussian Naive Bayes,1.3061544557738531
+NUP155,Gaussian Naive Bayes,1.3154559899883311
+NUP62CL,Gaussian Naive Bayes,1.312240433085635
+NVL,Gaussian Naive Bayes,1.3399000082590553
+ORC5,Gaussian Naive Bayes,1.3971618531588321
+OSBPL1A,Gaussian Naive Bayes,1.393754813825238
+OSGEPL1,Gaussian Naive Bayes,1.296226879125096
+OTUD6B-AS1,Gaussian Naive Bayes,1.2989775914536175
+PAK4,Gaussian Naive Bayes,1.3295694768707458
+PALLD,Gaussian Naive Bayes,1.3234995071925928
+PALMD,Gaussian Naive Bayes,1.4500254123242506
+PANK1,Gaussian Naive Bayes,1.290914221244619
+PARG,Gaussian Naive Bayes,1.324754908327252
+PAXIP1,Gaussian Naive Bayes,1.2936822120513403
+PCBD2,Gaussian Naive Bayes,1.3314515307269756
+PCGF1,Gaussian Naive Bayes,1.3220068066627122
+PDIK1L,Gaussian Naive Bayes,1.2969606169881644
+PDS5A,Gaussian Naive Bayes,1.3082243764330095
+PEX2,Gaussian Naive Bayes,1.4333626982272605
+PFN1,Gaussian Naive Bayes,1.3104671121840417
+PGBD1,Gaussian Naive Bayes,1.3758810076916415
+PGF,Gaussian Naive Bayes,1.2952514936747246
+PHAX,Gaussian Naive Bayes,1.4978245568898236
+PHF14,Gaussian Naive Bayes,1.3067662404594558
+PHTF1,Gaussian Naive Bayes,1.4778771804914117
+PIGM,Gaussian Naive Bayes,1.292989900980952
+PKP4,Gaussian Naive Bayes,1.5454295374146463
+PLCL2,Gaussian Naive Bayes,1.3602126809543371
+PLK4,Gaussian Naive Bayes,1.3088104244641385
+PLOD2,Gaussian Naive Bayes,1.3087080609992903
+PLPPR2,Gaussian Naive Bayes,1.3535844921042077
+POGK,Gaussian Naive Bayes,1.4272857334197007
+POLE2,Gaussian Naive Bayes,1.299569635713411
+POLR2J2,Gaussian Naive Bayes,1.2915428419289081
+PPAT,Gaussian Naive Bayes,1.3257313555021912
+PPCS,Gaussian Naive Bayes,1.3087161211408902
+PPIG,Gaussian Naive Bayes,1.3419559237511898
+PPP2R5E,Gaussian Naive Bayes,1.291824242761651
+PPP6R1,Gaussian Naive Bayes,1.2972775742672855
+PRKCI,Gaussian Naive Bayes,1.2919328670752352
+PRKCSH,Gaussian Naive Bayes,1.3650272611256657
+PSMA5,Gaussian Naive Bayes,1.3099447654323355
+PTCD2,Gaussian Naive Bayes,1.393411322855572
+PTENP1,Gaussian Naive Bayes,1.3185244485120828
+PTER,Gaussian Naive Bayes,1.3749596457160702
+PTMA,Gaussian Naive Bayes,1.3390082093557876
+PTPA,Gaussian Naive Bayes,1.3201777308908595
+PXK,Gaussian Naive Bayes,1.2933505502117582
+RAB22A,Gaussian Naive Bayes,1.2951478529247689
+RAB29,Gaussian Naive Bayes,1.3498746415485912
+RABL3,Gaussian Naive Bayes,1.5611617057043596
+RAD21,Gaussian Naive Bayes,1.292935221393206
+RBAK,Gaussian Naive Bayes,1.5131274287172674
+RBBP5,Gaussian Naive Bayes,1.4711089110448463
+RBM12B,Gaussian Naive Bayes,1.3226876262521856
+RBM18,Gaussian Naive Bayes,1.44785174027224
+RBM3,Gaussian Naive Bayes,1.4054141555349335
+RBM41,Gaussian Naive Bayes,1.4225177145906271
+RCE1,Gaussian Naive Bayes,1.3238676511096288
+RFC1,Gaussian Naive Bayes,1.4210897862794254
+RFX3,Gaussian Naive Bayes,1.3696034824020409
+RLIM,Gaussian Naive Bayes,1.2958354742655243
+RPGRIP1L,Gaussian Naive Bayes,1.3156880825153112
+RPP30,Gaussian Naive Bayes,1.4829498075957557
+RPRD1A,Gaussian Naive Bayes,1.2946811766281827
+RRNAD1,Gaussian Naive Bayes,1.3083198130652045
+RSF1,Gaussian Naive Bayes,1.3895905390826218
+RSRC1,Gaussian Naive Bayes,1.3430287549372009
+RWDD1,Gaussian Naive Bayes,1.4016439257989164
+RYK,Gaussian Naive Bayes,1.3408539536229955
+S100A11,Gaussian Naive Bayes,1.3188094149893987
+SART3,Gaussian Naive Bayes,1.358577159264843
+SASS6,Gaussian Naive Bayes,1.2900288710633907
+SEC22A,Gaussian Naive Bayes,1.433901508980227
+SEC23IP,Gaussian Naive Bayes,1.489502540820284
+SEMA4C,Gaussian Naive Bayes,1.3075747519332732
+SEPSECS,Gaussian Naive Bayes,1.496693068745404
+SEPT11,Gaussian Naive Bayes,1.424011680017703
+SFR1,Gaussian Naive Bayes,1.3293589170554747
+SH2B2,Gaussian Naive Bayes,1.359552246039027
+SHQ1,Gaussian Naive Bayes,1.310385291087114
+SLAIN2,Gaussian Naive Bayes,1.4857844891500929
+SLC26A6,Gaussian Naive Bayes,1.3816359670516127
+SLC31A1,Gaussian Naive Bayes,1.322525640703364
+SLC35G1,Gaussian Naive Bayes,1.3030947317519352
+SLC4A2,Gaussian Naive Bayes,1.4154972377441233
+SLC7A6OS,Gaussian Naive Bayes,1.3885624673021104
+SMAD5,Gaussian Naive Bayes,1.3156061546345446
+SMARCA2,Gaussian Naive Bayes,1.5408520955504783
+SMARCC1,Gaussian Naive Bayes,1.3925077109981765
+SMC3,Gaussian Naive Bayes,1.4514853711210551
+SMIM10,Gaussian Naive Bayes,1.476662172480574
+SMIM14,Gaussian Naive Bayes,1.3178523320623563
+SP2-AS1,Gaussian Naive Bayes,1.392796992829397
+SPAST,Gaussian Naive Bayes,1.3189406913792465
+SPOP,Gaussian Naive Bayes,1.31283051958636
+SPRED1,Gaussian Naive Bayes,1.2966728963305436
+SPRYD3,Gaussian Naive Bayes,1.473894643774513
+SPTLC2,Gaussian Naive Bayes,1.39090501349214
+SPTY2D1,Gaussian Naive Bayes,1.330259353899133
+SRBD1,Gaussian Naive Bayes,1.3433710353817798
+SRGAP2C,Gaussian Naive Bayes,1.4716391076751179
+SRPK2,Gaussian Naive Bayes,1.2979401995071145
+SSC5D,Gaussian Naive Bayes,1.3834185428394263
+STX17,Gaussian Naive Bayes,1.359753067783779
+STXBP2,Gaussian Naive Bayes,1.3314484375552702
+STXBP4,Gaussian Naive Bayes,1.3281213915361176
+SULT1C4,Gaussian Naive Bayes,1.3089310917860728
+SUSD1,Gaussian Naive Bayes,1.4146742554204266
+SUV39H2,Gaussian Naive Bayes,1.3785994011814346
+SYNCRIP,Gaussian Naive Bayes,1.291144973164183
+TAF13,Gaussian Naive Bayes,1.3482190132787237
+TAF1B,Gaussian Naive Bayes,1.3875426259954833
+TBC1D31,Gaussian Naive Bayes,1.3893039713912951
+TBKBP1,Gaussian Naive Bayes,1.3669811187180585
+TCAF1,Gaussian Naive Bayes,1.46561079861056
+TFAM,Gaussian Naive Bayes,1.5498191299884638
+TGFB1,Gaussian Naive Bayes,1.3024030801817128
+THAP9,Gaussian Naive Bayes,1.315657370387176
+TIGD1,Gaussian Naive Bayes,1.3410314160816899
+TIPRL,Gaussian Naive Bayes,1.2906007052991968
+TMA16,Gaussian Naive Bayes,1.352653863913974
+TMED8,Gaussian Naive Bayes,1.4112550212350121
+TMEM17,Gaussian Naive Bayes,1.520076123190543
+TMEM184C,Gaussian Naive Bayes,1.5694373682992575
+TMEM214,Gaussian Naive Bayes,1.3564407375998826
+TMEM237,Gaussian Naive Bayes,1.5245018431169792
+TMEM87B,Gaussian Naive Bayes,1.289444386563446
+TNK1,Gaussian Naive Bayes,1.3020059837236884
+TNKS1BP1,Gaussian Naive Bayes,1.3383633715591934
+TNPO1,Gaussian Naive Bayes,1.3058050643398713
+TNPO3,Gaussian Naive Bayes,1.5073082083599048
+TOR1AIP1,Gaussian Naive Bayes,1.380194895067142
+TPMT,Gaussian Naive Bayes,1.297702388464376
+TRAM2-AS1,Gaussian Naive Bayes,1.4185310275133243
+TRAPPC1,Gaussian Naive Bayes,1.2895397653560245
+TRIM24,Gaussian Naive Bayes,1.3673975882693048
+TRMT1L,Gaussian Naive Bayes,1.3210888516759407
+TRNT1,Gaussian Naive Bayes,1.3721807392405019
+TSC22D4,Gaussian Naive Bayes,1.338433115472799
+TTC30A,Gaussian Naive Bayes,1.4649962226465758
+TTC30B,Gaussian Naive Bayes,1.4401728582509261
+TTF1,Gaussian Naive Bayes,1.3680096455040467
+TTL,Gaussian Naive Bayes,1.2901562072143173
+TUBGCP5,Gaussian Naive Bayes,1.2957116257877357
+TULP4,Gaussian Naive Bayes,1.3517183010407532
+TUSC3,Gaussian Naive Bayes,1.3354561730358565
+TXNL4A,Gaussian Naive Bayes,1.3920664926921564
+UBE2H,Gaussian Naive Bayes,1.3533979305904527
+UBE2V2,Gaussian Naive Bayes,1.3829752918259353
+UBXN10,Gaussian Naive Bayes,1.307470305508983
+UBXN2B,Gaussian Naive Bayes,1.4139253657899937
+UBXN7,Gaussian Naive Bayes,1.385496322144339
+UGGT1,Gaussian Naive Bayes,1.3415521935206183
+UNC119B,Gaussian Naive Bayes,1.399714986934675
+UQCRB,Gaussian Naive Bayes,1.340293797915005
+USP1,Gaussian Naive Bayes,1.367147952048591
+USP3-AS1,Gaussian Naive Bayes,1.4359839451259582
+USP40,Gaussian Naive Bayes,1.3357576732343435
+UTP20,Gaussian Naive Bayes,1.4707122664180725
+UXS1,Gaussian Naive Bayes,1.364335094426927
+WAC-AS1,Gaussian Naive Bayes,1.434700716717862
+WDCP,Gaussian Naive Bayes,1.4025834832861006
+WDFY1,Gaussian Naive Bayes,1.5124497000873671
+WDR36,Gaussian Naive Bayes,1.3147522741190754
+WDR61,Gaussian Naive Bayes,1.3639374850512824
+WDR76,Gaussian Naive Bayes,1.3553000936217179
+WHSC1,Gaussian Naive Bayes,1.304438320336371
+XRCC4,Gaussian Naive Bayes,1.3252302269294998
+YIPF5,Gaussian Naive Bayes,1.3172493419370248
+YTHDC2,Gaussian Naive Bayes,1.4740325816836282
+ZAK,Gaussian Naive Bayes,1.383502176884064
+ZBTB14,Gaussian Naive Bayes,1.289968993598047
+ZBTB5,Gaussian Naive Bayes,1.299178306659699
+ZBTB7B,Gaussian Naive Bayes,1.3323752764421446
+ZC3H14,Gaussian Naive Bayes,1.3065323575296217
+ZC3H7A,Gaussian Naive Bayes,1.328430224986224
+ZCCHC17,Gaussian Naive Bayes,1.5240726528905697
+ZDHHC23,Gaussian Naive Bayes,1.3523149871852513
+ZFP36,Gaussian Naive Bayes,1.4168115503474839
+ZFP69B,Gaussian Naive Bayes,1.428337486042352
+ZFP91,Gaussian Naive Bayes,1.3636311038512554
+ZNF112,Gaussian Naive Bayes,1.3111052666007657
+ZNF14,Gaussian Naive Bayes,1.3068573968115154
+ZNF148,Gaussian Naive Bayes,1.2924347637188944
+ZNF16,Gaussian Naive Bayes,1.3520226095774404
+ZNF184,Gaussian Naive Bayes,1.3027778084929864
+ZNF2,Gaussian Naive Bayes,1.3288617679228572
+ZNF200,Gaussian Naive Bayes,1.298516125432682
+ZNF22,Gaussian Naive Bayes,1.3421079395319366
+ZNF222,Gaussian Naive Bayes,1.35293582172348
+ZNF227,Gaussian Naive Bayes,1.3084993908642402
+ZNF23,Gaussian Naive Bayes,1.2927793240255048
+ZNF250,Gaussian Naive Bayes,1.3221552178587062
+ZNF252P,Gaussian Naive Bayes,1.334364831953713
+ZNF271P,Gaussian Naive Bayes,1.4437131218654828
+ZNF311,Gaussian Naive Bayes,1.3897887100104604
+ZNF326,Gaussian Naive Bayes,1.3946348931096808
+ZNF347,Gaussian Naive Bayes,1.4798032295774588
+ZNF354C,Gaussian Naive Bayes,1.3413460385624425
+ZNF398,Gaussian Naive Bayes,1.2908635030213897
+ZNF420,Gaussian Naive Bayes,1.33753623101132
+ZNF426,Gaussian Naive Bayes,1.3021550240825575
+ZNF45,Gaussian Naive Bayes,1.380586281029794
+ZNF473,Gaussian Naive Bayes,1.4772112522474088
+ZNF510,Gaussian Naive Bayes,1.4427603201009802
+ZNF566,Gaussian Naive Bayes,1.440702176760071
+ZNF567,Gaussian Naive Bayes,1.4040984147976077
+ZNF658,Gaussian Naive Bayes,1.3221735854370182
+ZNF667,Gaussian Naive Bayes,1.3567419576928983
+ZNF670,Gaussian Naive Bayes,1.340872022683762
+ZNF75D,Gaussian Naive Bayes,1.3370743931457738
+ZNF766,Gaussian Naive Bayes,1.382218100100645
+ZNF770,Gaussian Naive Bayes,1.502670250898375
+ZNF780A,Gaussian Naive Bayes,1.3126955480483873
+ZNF788,Gaussian Naive Bayes,1.3317267043186587
+ZNF813,Gaussian Naive Bayes,1.3937156311594623
+ZNF829,Gaussian Naive Bayes,1.4143689248682176
+ZNF830,Gaussian Naive Bayes,1.3268628658085375
+ZNF879,Gaussian Naive Bayes,1.4145036490146734
+ZNF883,Gaussian Naive Bayes,1.323029037718534
+ZWILCH,Gaussian Naive Bayes,1.3229630540803978

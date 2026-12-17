@@ -1,0 +1,11 @@
+Dataset,Best_Model,Best_F1,Number_of_Tied_Models
+GSE11691,"Gaussian Naive Bayes, Gradient Boosting, Logistic Regression, Random Forest, SVM",0.86,5
+GSE266265,"Logistic Regression, SVM",0.5523809523809523,2
+GSE303635,Random Forest,0.967741935483871,1
+GSE309027,"Gradient Boosting, LASSO Logistic Regression, Logistic Regression, Random Forest, SVM",1.0,5
+GSE315857,Gaussian Naive Bayes,0.5454545454545454,1
+GSE37837,Gaussian Naive Bayes,0.6671861471861471,1
+GSE5108,"Gradient Boosting, LASSO Logistic Regression",1.0,2
+GSE51981,SVM,0.9356739811912226,1
+GSE6364,SVM,0.8338274797098326,1
+GSE7305,"Gaussian Naive Bayes, Gradient Boosting, Logistic Regression, Random Forest, SVM",1.0,5

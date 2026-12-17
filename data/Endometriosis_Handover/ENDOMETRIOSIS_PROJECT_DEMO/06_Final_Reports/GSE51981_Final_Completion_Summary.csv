@@ -1,0 +1,15 @@
+Item,Result
+Dataset,GSE51981
+Selected samples,109
+Endometriosis samples,75
+Healthy controls,34
+Gene features,20848
+ML models,6
+Best model,SVM
+Best F1-score,0.9357
+Best ROC-AUC,0.9771
+Consensus candidates,20
+Candidates with previous significant evidence,14
+GO:BP terms returned,57
+KEGG pathways returned,2
+Patient-level independence,Unverified

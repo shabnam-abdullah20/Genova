@@ -1,0 +1,9 @@
+Gene_Set,Database,Significant_Term_Count
+ML_175,GO:CC,24
+ML_175,GO:MF,6
+ML_175,GO:BP,1
+ML_175,KEGG,0
+Final_15,GO:CC,12
+Final_15,GO:MF,17
+Final_15,GO:BP,8
+Final_15,KEGG,0

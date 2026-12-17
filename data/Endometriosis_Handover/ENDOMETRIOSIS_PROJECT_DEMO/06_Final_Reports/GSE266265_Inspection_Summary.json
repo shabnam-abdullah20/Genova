@@ -1,0 +1,13 @@
+{
+    "dataset": "GSE266265",
+    "original_rds_found": true,
+    "rds_size_gb": 1.01,
+    "rds_parsed": true,
+    "python_conversion_successful": true,
+    "conversion_error": null,
+    "accessible_dataframe_count": 0,
+    "metadata_candidate_tables_saved": 0,
+    "pseudobulk_ready": false,
+    "ml_ready": false,
+    "reason": "Patient-level expression aggregation requires verification of expression assay, patient IDs, condition labels and cell types."
+}

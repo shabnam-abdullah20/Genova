@@ -1,0 +1,11 @@
+Dataset,Study_Type,ML_Models,Key_Result,Validation_Status,Limitation
+GSE11691,Ectopic vs eutopic tissue,6,Best F1 approximately 0.86,Performance results available; independent validation not established,Tissue comparison; not a direct disease-versus-healthy diagnostic task
+GSE266265,Exploratory comparison,6,Best F1 approximately 0.552,Exploratory,Patient-level independence not verified
+GSE303635,Exploratory comparison,6,Best F1 approximately 0.968,Exploratory,Small-sample and repeated-comparison limitations
+GSE309027,Treatment response,6,Five models F1=1.00; Naive Bayes F1=0.80,LOPO predictions recalculated,Only 4 patients and 8 samples; preliminary evidence
+GSE315857,Exploratory comparison,6,Best F1 approximately 0.545,Exploratory,Only 8 samples; weak model performance
+GSE37837,Ectopic vs eutopic tissue,6,Best F1 approximately 0.667,Performance results available,Tissue comparison; modest performance
+GSE5108,Paired ectopic vs eutopic tissue,6,F1 ranges from 0.96 to 1.00,Patient pairing verified; ML split procedure unverified,11 paired patients; patient-level separation not confirmed
+GSE6364,Disease vs control,6,SVM F1=0.834; Logistic Regression AUC=0.850,"Repeated phase-stratified 3-fold CV, 10 repetitions","37 samples and 20,821 features; overfitting risk"
+GSE7305,Disease vs control,6,All six models report perfect scores across 5 folds,Original and leakage-safe result files agree; procedure not independently inspected,20 samples; perfect scores require further leakage investigation
+GSE339400,Symptom association,0,No supervised ML performed,Retained as supporting gene-expression evidence,Symptom labels unknown; patient-sample mapping unavailable

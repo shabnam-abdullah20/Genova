@@ -1,0 +1,31 @@
+Model,Fold,accuracy,precision,recall,f1,roc_auc
+Random Forest,1,1.0,1.0,1.0,1.0,1.0
+Random Forest,2,1.0,1.0,1.0,1.0,1.0
+Random Forest,3,1.0,1.0,1.0,1.0,1.0
+Random Forest,4,1.0,1.0,1.0,1.0,1.0
+Random Forest,5,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,1,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,2,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,3,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,4,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,5,1.0,1.0,1.0,1.0,1.0
+SVM,1,1.0,1.0,1.0,1.0,1.0
+SVM,2,1.0,1.0,1.0,1.0,1.0
+SVM,3,1.0,1.0,1.0,1.0,1.0
+SVM,4,1.0,1.0,1.0,1.0,1.0
+SVM,5,1.0,1.0,1.0,1.0,1.0
+Gradient Boosting,1,1.0,1.0,1.0,1.0,1.0
+Gradient Boosting,2,1.0,1.0,1.0,1.0,1.0
+Gradient Boosting,3,1.0,1.0,1.0,1.0,1.0
+Gradient Boosting,4,1.0,1.0,1.0,1.0,1.0
+Gradient Boosting,5,1.0,1.0,1.0,1.0,1.0
+Gaussian Naive Bayes,1,1.0,1.0,1.0,1.0,1.0
+Gaussian Naive Bayes,2,1.0,1.0,1.0,1.0,1.0
+Gaussian Naive Bayes,3,1.0,1.0,1.0,1.0,1.0
+Gaussian Naive Bayes,4,1.0,1.0,1.0,1.0,1.0
+Gaussian Naive Bayes,5,1.0,1.0,1.0,1.0,1.0
+LASSO,1,1.0,1.0,1.0,1.0,1.0
+LASSO,2,1.0,1.0,1.0,1.0,1.0
+LASSO,3,1.0,1.0,1.0,1.0,1.0
+LASSO,4,1.0,1.0,1.0,1.0,1.0
+LASSO,5,1.0,1.0,1.0,1.0,1.0

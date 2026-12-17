@@ -1,0 +1,86 @@
+ENDOMETRIOSIS MACHINE LEARNING COMPARISON
+=================================================================
+
+PROJECT SUMMARY
+The comparison includes 10 Endometriosis ML datasets and six common ML model categories.
+GSE339400 is retained as supporting gene-expression evidence and is not included in the ML comparison.
+
+DATASET AND MODEL RESULTS
+-----------------------------------------------------------------
+  Dataset  Gaussian Naive Bayes  Gradient Boosting  LASSO Logistic Regression  Logistic Regression  Random Forest      SVM
+ GSE11691              0.860000           0.860000                   0.625000             0.860000       0.860000 0.860000
+GSE266265              0.416667           0.323810                   0.428571             0.552381       0.357143 0.552381
+GSE303635              0.933333           0.933333                   0.933333             0.933333       0.967742 0.933333
+GSE309027              0.800000           1.000000                   1.000000             1.000000       1.000000 1.000000
+GSE315857              0.545455           0.285714                   0.250000             0.285714       0.285714 0.285714
+ GSE37837              0.667186           0.437143                   0.666667             0.513651       0.446667 0.525772
+  GSE5108              0.960000           1.000000                   1.000000             0.960000       0.960000 0.960000
+ GSE51981              0.867151           0.867694                   0.884054             0.920287       0.928384 0.935674
+  GSE6364              0.759257           0.664793                   0.058440             0.793519       0.776099 0.833827
+  GSE7305              1.000000           1.000000                        NaN             1.000000       1.000000 1.000000
+
+BEST MODEL PER DATASET
+-----------------------------------------------------------------
+  Dataset                                                                            Best_Model  Best_F1  Number_of_Tied_Models
+ GSE11691      Gaussian Naive Bayes, Gradient Boosting, Logistic Regression, Random Forest, SVM 0.860000                      5
+GSE266265                                                              Logistic Regression, SVM 0.552381                      2
+GSE303635                                                                         Random Forest 0.967742                      1
+GSE309027 Gradient Boosting, LASSO Logistic Regression, Logistic Regression, Random Forest, SVM 1.000000                      5
+GSE315857                                                                  Gaussian Naive Bayes 0.545455                      1
+ GSE37837                                                                  Gaussian Naive Bayes 0.667186                      1
+  GSE5108                                          Gradient Boosting, LASSO Logistic Regression 1.000000                      2
+ GSE51981                                                                                   SVM 0.935674                      1
+  GSE6364                                                                                   SVM 0.833827                      1
+  GSE7305      Gaussian Naive Bayes, Gradient Boosting, Logistic Regression, Random Forest, SVM 1.000000                      5
+
+MODEL BEST-PERFORMANCE COUNTS
+-----------------------------------------------------------------
+                    Model  Best_Performance_Count
+     Gaussian Naive Bayes                       4
+        Gradient Boosting                       4
+LASSO Logistic Regression                       2
+      Logistic Regression                       4
+            Random Forest                       4
+                      SVM                       6
+Note: Counts include ties. They are not exclusive wins and must not be interpreted as independent evidence of overall model superiority.
+
+VALIDATION STATUS
+-----------------------------------------------------------------
+  Dataset                        Study_Type  ML_Models                                          Key_Result                                                                    Validation_Status                                                                                                                                                                             Limitation
+ GSE11691         Ectopic vs eutopic tissue          6                          Best F1 approximately 0.86                Performance results available; independent validation not established                                                                                                                 Tissue comparison; not a direct disease-versus-healthy diagnostic task
+GSE266265            Exploratory comparison          6                         Best F1 approximately 0.552                                                                          Exploratory                                                                                                                                                Patient-level independence not verified
+GSE303635            Exploratory comparison          6                         Best F1 approximately 0.968                                                                          Exploratory                                                                                                                                       Small-sample and repeated-comparison limitations
+GSE309027                Treatment response          6            Five models F1=1.00; Naive Bayes F1=0.80                                                        LOPO predictions recalculated                                                                                                                                    Only 4 patients and 8 samples; preliminary evidence
+GSE315857            Exploratory comparison          6                         Best F1 approximately 0.545                                                                          Exploratory                                                                                                                                                 Only 8 samples; weak model performance
+ GSE37837         Ectopic vs eutopic tissue          6                         Best F1 approximately 0.667                                                        Performance results available                                                                                                                                                  Tissue comparison; modest performance
+  GSE5108  Paired ectopic vs eutopic tissue          6                         F1 ranges from 0.96 to 1.00                              Patient pairing verified; ML split procedure unverified                                                                                                                             11 paired patients; patient-level separation not confirmed
+  GSE6364                Disease vs control          6         SVM F1=0.834; Logistic Regression AUC=0.850                                  Repeated phase-stratified 3-fold CV, 10 repetitions                                                                                                                                       37 samples and 20,821 features; overfitting risk
+  GSE7305                Disease vs control          6 All six models report perfect scores across 5 folds  Original and leakage-safe result files agree; procedure not independently inspected                                                                                                                       20 samples; perfect scores require further leakage investigation
+GSE339400               Symptom association          0                          No supervised ML performed                                      Retained as supporting gene-expression evidence                                                                                                                             Symptom labels unknown; patient-sample mapping unavailable
+ GSE51981 Endometriosis vs healthy controls          6                Best F1=0.9357 (SVM); ROC-AUC=0.9771 Exploratory 5-fold stratified sample-level CV; patient-level independence unverified 109 selected samples (75 cases, 34 controls); patient-level independence is not established. High-dimensional data with 20,848 genes; results are not independent external validation.
+
+DATASET INVENTORY
+-----------------------------------------------------------------
+  Dataset Included_in_ML_Comparison                                     Role
+ GSE11691                       Yes                               ML dataset
+GSE266265                       Yes                               ML dataset
+GSE303635                       Yes                               ML dataset
+GSE309027                       Yes                               ML dataset
+GSE315857                       Yes                               ML dataset
+ GSE37837                       Yes                               ML dataset
+  GSE5108                       Yes                               ML dataset
+  GSE6364                       Yes                               ML dataset
+  GSE7305                       Yes                               ML dataset
+ GSE51981                       Yes                   Newly added ML dataset
+GSE339400                        No Supporting gene-expression evidence only
+
+IMPORTANT SCIENTIFIC LIMITATIONS
+-----------------------------------------------------------------
+1. Datasets have different sample sizes, study designs, tissue comparisons and validation procedures.
+2. F1 scores are descriptive comparisons and do not establish universal model superiority.
+3. GSE7305 and GSE309027 report perfect or near-perfect results, but their small sample sizes and validation limitations require caution.
+4. Patient-level independence is unverified for GSE51981. Its sample-level cross-validation is exploratory.
+5. GSE5108 contains paired tissue samples; its ML split procedure needs patient-level verification.
+6. GSE6364 contains 37 samples and 20,821 gene features, so overfitting is a concern.
+7. These results do not constitute independent external validation across all datasets.
+8. Missing values, including the unavailable GSE7305 LASSO F1 score, must remain missing rather than being replaced with zero.

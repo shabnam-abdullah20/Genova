@@ -1,0 +1,18 @@
+{
+    "dataset": "GSE266265",
+    "samples": 58,
+    "genes_after_filtering": 17545,
+    "patient_identifier_field": null,
+    "patient_mapping_available": false,
+    "unique_patients": null,
+    "cycle_phase_columns": [
+        "Cycle_Phase",
+        "CycleDay",
+        "MenstrualCyclePhase",
+        "MenstrualCyclePhase_main"
+    ],
+    "normalization_method": "Median-of-ratios (DESeq-style)",
+    "validation_recommendation": "Patient independence is unverified. Do not assume samples are independent and do not finalize ordinary random/stratified CV. Find the patient-to-sample mapping or document this limitation.",
+    "ml_ready": false,
+    "reason": "ML readiness requires review of patient independence, metadata confounding, and normalization outputs."
+}
