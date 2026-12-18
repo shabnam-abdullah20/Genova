@@ -1,3 +1,4 @@
+from pathlib import Path
 
 import streamlit as st
 import pandas as pd
@@ -53,9 +54,10 @@ footer {visibility:hidden;}
 """, unsafe_allow_html=True)
 
 # ---------- DATA DISCOVERY ----------
-ROOT = Path("/content/drive/MyDrive/Genova/data")
+BASE = Path(__file__).resolve().parent
+ROOT = BASE / "data"
 if not ROOT.exists():
-    ROOT = Path("data")
+    ROOT = BASE
 
 def read_csv(path):
     try:
