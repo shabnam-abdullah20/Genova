@@ -1,9 +1,4 @@
 streamlit
 pandas
-numpy
 plotly
-scikit-learn
-python-docx
-xgboost
-openai
-joblib
+numpy
