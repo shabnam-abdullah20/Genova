@@ -1,665 +1,371 @@
-
-import os, re, json, glob, hashlib, warnings
 from pathlib import Path
-import numpy as np
-import pandas as pd
+import re
+import warnings
+warnings.filterwarnings('ignore')
+
 import streamlit as st
+import pandas as pd
+import numpy as np
 import plotly.express as px
-from docx import Document
-from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.metrics.pairwise import cosine_similarity
+import plotly.graph_objects as go
 
-try:
-    from xgboost import XGBRanker
-except Exception:
-    XGBRanker = None
+# -----------------------------------------------------------------------------
+# Genova | PCOS + Endometriosis research dashboard
+# Place this file beside the project's data/ directory and run: streamlit run app.py
+# All displayed counts, genes, rankings and metrics are loaded from project files.
+# -----------------------------------------------------------------------------
 
+st.set_page_config(page_title='Genova | Integrated Gene Research', page_icon='🧬', layout='wide')
 ROOT = Path(__file__).resolve().parent
-DATA = ROOT / "data"
-LIT = DATA / "literature"
-st.set_page_config(page_title="GENOVA | Research Intelligence", page_icon="◈",
-                   layout="wide", initial_sidebar_state="expanded")
+DATA = ROOT / 'data'
 
-# ---------- DESIGN SYSTEM ----------
-st.markdown("""
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
-:root{--paper:#f5f3ec;--card:#fffefa;--ink:#202b25;--muted:#788178;--sage:#718575;--deep:#263d32;--line:#e3e5dc;--wine:#854d59}
-html,body,[class*="css"]{font-family:'DM Sans',sans-serif;color:var(--ink)}
-.stApp{background:var(--paper)}
-[data-testid="stSidebar"]{background:#263d32}
-[data-testid="stSidebar"] *{color:#f5f3ec!important}
-h1,h2,h3{font-family:'Playfair Display',serif!important;color:var(--deep)}
-h1{font-size:2.7rem!important;letter-spacing:-1px}
-h2{font-size:1.8rem!important}
-p,.stMarkdown{line-height:1.65}
-[data-testid="stMetric"]{background:var(--card);border:1px solid var(--line);padding:18px;border-radius:12px}
-[data-testid="stMetricValue"]{color:var(--deep)}
-div[data-testid="stVerticalBlockBorderWrapper"]{background:var(--card);border-color:var(--line);border-radius:13px}
-.stButton>button{background:var(--deep);color:white;border:0;border-radius:8px;padding:.55rem 1rem}
-.stButton>button:hover{background:#476653;color:white}
-hr{border-color:var(--line)}
-.smallcap{font-family:'DM Mono';font-size:.72rem;letter-spacing:2px;color:var(--sage);text-transform:uppercase}
-.hero{padding:30px 32px;background:#263d32;color:#f6f3e9;border-radius:16px;margin:8px 0 22px}
-.hero h1{color:#f6f3e9!important;margin-bottom:4px}
-.hero p{color:#d8e0d5;margin:0}
-.kicker{font-family:'DM Mono';font-size:11px;letter-spacing:2px;color:#a9bda9}
-.panel{padding:20px;background:#fffefa;border:1px solid #e3e5dc;border-radius:12px;margin:8px 0}
-.tag{display:inline-block;background:#e8eee6;color:#34533f;padding:4px 9px;border-radius:20px;font-size:12px;margin:2px}
-div[data-testid="stDataFrame"]{border:1px solid var(--line);border-radius:10px}
-</style>
-""", unsafe_allow_html=True)
+# Lavender dashboard design system
+st.markdown(r'''<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+html, body, [class*="css"] {font-family:'DM Sans',sans-serif;}
+.stApp {background:#f6f7fb;color:#25243a;}
+.block-container {padding-top:1.25rem;padding-bottom:2.5rem;max-width:1500px;}
+header[data-testid="stHeader"] {background:transparent;}
+.genova-head {display:flex;align-items:center;gap:15px;padding:5px 0 18px 0;}
+.dna-mark {width:48px;height:48px;border-radius:15px;background:#eee9ff;color:#7657d5;display:flex;align-items:center;justify-content:center;font-size:27px;}
+.brand-title {font-size:27px;font-weight:800;letter-spacing:-.8px;color:#28243d;line-height:1.15;}
+.brand-sub {font-size:12px;color:#77748d;margin-top:5px;}
+.hero-title {font-size:24px;font-weight:800;letter-spacing:-.6px;color:#29253f;margin:2px 0 3px 0;}
+.hero-sub {color:#77748d;font-size:13px;margin-bottom:18px;}
+.section-title {font-size:16px;font-weight:750;color:#302b49;margin:2px 0 12px 0;}
+.panel {background:white;border:1px solid #eceaf3;border-radius:15px;padding:17px 18px;box-shadow:0 3px 14px rgba(48,39,88,.035);height:100%;}
+.kpi {border-radius:13px;padding:15px 16px;min-height:105px;border:1px solid rgba(110,90,170,.08);}
+.kpi-label {font-size:11px;font-weight:700;color:#77728c;text-transform:uppercase;letter-spacing:.55px;}
+.kpi-value {font-size:27px;font-weight:800;color:#30294a;margin-top:8px;line-height:1.05;}
+.kpi-note {font-size:11px;color:#77748d;margin-top:5px;}
+.purple {background:#f0ecff;} .blue {background:#edf4ff;} .pink {background:#fff0f5;} .mint {background:#eaf7f2;}
+.insight {background:#f3efff;border-left:4px solid #8b70df;border-radius:9px;padding:12px 14px;color:#4e466c;font-size:12px;line-height:1.55;}
+.small-note {font-size:11px;color:#817d91;line-height:1.5;}
+div[data-testid="stRadio"] > div {gap:7px;flex-wrap:wrap;}
+div[data-testid="stRadio"] label {background:#fff;border:1px solid #e9e6f1;padding:7px 13px;border-radius:999px;font-size:12px;font-weight:650;color:#625d78;}
+div[data-testid="stRadio"] label:has(input:checked) {background:#7657d5;border-color:#7657d5;color:white;}
+div[data-testid="stRadio"] label p {font-size:12px;}
+[data-testid="stMetric"] {background:white;border:1px solid #eceaf3;padding:12px 14px;border-radius:12px;}
+[data-testid="stDataFrame"] {border:1px solid #eeecf4;border-radius:10px;}
+hr {border-color:#eae8f1;}
+footer {visibility:hidden;}
+</style>''', unsafe_allow_html=True)
 
-# ---------- DATA DISCOVERY ----------
+# Find a named file anywhere under data/. Exact filename matching avoids assumptions
+# about the user's nested handover-folder names.
 @st.cache_data(show_spinner=False)
-def inventory():
-    files = [p for p in DATA.rglob("*") if p.is_file()]
-    return pd.DataFrame([{"file":p.name,"folder":str(p.parent.relative_to(DATA)),
-                          "size_mb":round(p.stat().st_size/1048576,2),
-                          "extension":p.suffix.lower()} for p in files])
-
-@st.cache_data(show_spinner=False)
-def load_csvs():
-    out=[]
-    for p in DATA.rglob("*.csv"):
-        try:
-            if p.stat().st_size > 35_000_000: continue
-            df=pd.read_csv(p,low_memory=False)
-            out.append((p,df))
-        except Exception:
-            pass
-    return out
-
-@st.cache_data(show_spinner=False)
-def load_papers():
-    """Load one record per paper row where possible; retain a robust text fallback."""
-    papers = []
-    for path in sorted(LIT.glob("*.docx")):
-        try:
-            doc = Document(path)
-            # The curated collection is table-based: each non-header row is a paper.
-            for table in doc.tables:
-                for row_index, row in enumerate(table.rows):
-                    cells = [re.sub(r"\s+", " ", c.text).strip() for c in row.cells]
-                    cells = [c for c in cells if c]
-                    if not cells:
-                        continue
-                    joined = "\n".join(cells).strip()
-                    if row_index == 0 and re.search(r"\b(title|author|year|abstract|paper)\b", joined, re.I):
-                        continue
-                    if len(joined) < 80:
-                        continue
-                    title = cells[0][:220]
-                    body = joined
-                    # If the first cell is a serial number, use the next cell as title.
-                    if re.fullmatch(r"(?:paper\s*)?\d{1,2}[.)]?", title, re.I) and len(cells) > 1:
-                        title = cells[1][:220]
-                    papers.append({
-                        "id": f"{path.stem}-table-{len(papers)+1}",
-                        "title": title,
-                        "text": body[:12000],
-                        "source": path.name
-                    })
-
-            # Fallback for documents whose content is not stored in useful tables.
-            if not papers:
-                paragraphs = [x.text.strip() for x in doc.paragraphs if x.text.strip()]
-                raw = "\n".join(paragraphs)
-                chunks = re.split(r"(?m)(?=^(?:Paper\s*)?\d{1,2}\s*[:.)-])", raw)
-                chunks = [c.strip() for c in chunks if len(c.strip()) > 100]
-                if len(chunks) <= 1 and len(raw) > 100:
-                    chunks = [raw[i:i+4500] for i in range(0, len(raw), 4000) if len(raw[i:i+4000]) > 100]
-                for chunk in chunks:
-                    title = next((line.strip() for line in chunk.splitlines() if len(line.strip()) > 8), path.stem)
-                    papers.append({
-                        "id": f"{path.stem}-text-{len(papers)+1}",
-                        "title": title[:220],
-                        "text": chunk[:12000],
-                        "source": path.name
-                    })
-        except Exception as exc:
-            st.warning(f"Could not read literature document {path.name}: {exc}")
-    # De-duplicate repeated table rows caused by merged Word cells.
-    unique, seen = [], set()
-    for paper in papers:
-        key = re.sub(r"\W+", "", paper["text"].lower())[:500]
-        if key and key not in seen:
-            seen.add(key)
-            unique.append(paper)
-    return unique
-
-FILES=inventory()
-CSV_DATA=load_csvs()
-PAPERS=load_papers()
-
-# Public interface scope: PCOS and Endometriosis only.
-# Source files remain untouched.
-if not FILES.empty:
-    _file_text=FILES.astype(str).agg(" ".join,axis=1)
-    FILES=FILES.loc[
-        ~_file_text.str.contains(
-            r"uterine|fibroid",
-            case=False,
-            na=False
-        )
-    ].reset_index(drop=True)
-
-CSV_DATA=[
-    (p,df) for p,df in CSV_DATA
-    if not re.search(
-        r"uterine|fibroid",
-        str(p),
-        re.I
-    )
-]
-
-PAPERS=[
-    p for p in PAPERS
-    if not re.search(
-        r"uterine|fibroid",
-        str(p.get("title",""))+" "+
-        str(p.get("text",""))+" "+
-        str(p.get("source","")),
-        re.I
-    )
-]
-
-
-# ---------- LITERATURE RETRIEVAL ----------
-@st.cache_resource(show_spinner=False)
-def paper_index(texts):
-    vec=TfidfVectorizer(stop_words="english",ngram_range=(1,2),max_features=25000)
-    mat=vec.fit_transform(texts) if texts else None
-    return vec,mat
-
-def _retrieve_tfidf(query,k=None):
-    if not PAPERS: return []
-    texts=[p["title"]+" "+p["text"] for p in PAPERS]
-    try:
-        vec,mat=paper_index(tuple(texts))
-        q=vec.transform([query])
-        scores=cosine_similarity(q,mat).ravel()
-    except ValueError:
-        return []
-    order=np.argsort(scores)[::-1]
-    results=[(PAPERS[i],float(scores[i])) for i in order if scores[i]>0]
-    return results if k is None else results[:k]
-
-def retrieve(query,k=5):
-    results=_retrieve_tfidf(query)
-    if not results:
-        return []
-
-    model_path=LIT/"xgboost_reranker.joblib"
-
-    if model_path.exists() and XGBRanker is not None:
-        try:
-            import joblib
-            model=joblib.load(model_path)
-
-            features=np.asarray(
-                [[score,len(p["text"])] for p,score in results],
-                dtype=float
-            )
-
-            predictions=model.predict(features)
-
-            ranked=sorted(
-                zip(results,predictions),
-                key=lambda item:float(item[1]),
-                reverse=True
-            )
-
-            return [
-                (item[0][0],float(item[1]))
-                for item in ranked[:k]
-            ]
-
-        except Exception as e:
-            st.warning(
-                f"XGBoost unavailable; using TF-IDF ranking. Details: {e}"
-            )
-
-    return results[:k]
-
-def feedback_path():
-    return LIT/"relevance_labels.csv"
-
-def save_feedback(query,paper_id,relevance):
-    path=feedback_path()
-    row=pd.DataFrame([{"query":query,"paper_id":paper_id,"relevance":int(relevance)}])
-    old=pd.read_csv(path) if path.exists() else pd.DataFrame(columns=row.columns)
-    pd.concat([old,row],ignore_index=True).drop_duplicates(
-        ["query","paper_id"],keep="last").to_csv(path,index=False)
-
-def train_ranker():
-    path=feedback_path()
-    if XGBRanker is None or not path.exists(): return None,"XGBoost or labels unavailable."
-    labels=pd.read_csv(path)
-    required={"query","paper_id","relevance"}
-    if not required.issubset(labels.columns): return None,"Label file has an invalid schema."
-    if len(labels)<20 or labels.relevance.nunique()<2:
-        return None,"Need at least 20 relevance judgements and more than one relevance level."
-    # Build query-paper features from retrieval score and text similarity.
-    rows=[]
-    for q,g in labels.groupby("query",sort=False):
-        retrieved=_retrieve_tfidf(q)
-        scores={p["id"]:s for p,s in retrieved}
-        for _,r in g.iterrows():
-            paper=next((p for p in PAPERS if p["id"]==r.paper_id),None)
-            if paper:
-                rows.append({"query":q,"paper_id":r.paper_id,
-                             "retrieval_score":scores.get(r.paper_id,0),
-                             "text_length":len(paper["text"]),
-                             "relevance":int(r.relevance)})
-    d=pd.DataFrame(rows)
-    if len(d)<20: return None,"Not enough matched paper judgements."
-    X=d[["retrieval_score","text_length"]].to_numpy()
-    y=d.relevance.to_numpy()
-    groups=d.groupby("query",sort=False).size().tolist()
-    if len(groups)<2: return None,"Need judgements for at least two distinct queries."
-    model=XGBRanker(objective="rank:pairwise",n_estimators=80,max_depth=3,
-                    learning_rate=.05,subsample=.85,colsample_bytree=.85,
-                    random_state=42)
-    model.fit(X,y,group=groups,verbose=False)
-    return model,f"Trained on {len(d)} labelled query-paper pairs across {len(groups)} queries."
-
-def _sentences(text):
-    text = re.sub(r"\s+", " ", str(text)).strip()
-    return [s.strip() for s in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", text) if len(s.strip()) > 35]
-
-def generate_answer(query, results):
-    """Build a transparent extractive answer from retrieved paper summaries."""
-    if not results:
-        return ("**Insufficient evidence in the indexed collection.** "
-                "Try a more specific gene, pathway, disease or mechanism term.")
-
-    query_terms = set(re.findall(r"[A-Za-z0-9-]{3,}", query.lower()))
-    candidates = []
-    for paper, retrieval_score in results:
-        for sentence in _sentences(paper["text"]):
-            terms = set(re.findall(r"[A-Za-z0-9-]{3,}", sentence.lower()))
-            overlap = len(query_terms & terms) / max(1, len(query_terms))
-            score = 0.7 * float(retrieval_score) + 0.3 * overlap
-            if score > 0:
-                candidates.append((score, sentence, paper, float(retrieval_score)))
-
-    candidates.sort(key=lambda x: x[0], reverse=True)
-    selected, used = [], set()
-    for score, sentence, paper, retrieval_score in candidates:
-        key = re.sub(r"\W+", "", sentence.lower())
-        if key in used:
-            continue
-        used.add(key)
-        selected.append((sentence, paper, retrieval_score))
-        if len(selected) >= 6:
-            break
-
-    if not selected:
-        return ("**Insufficient directly matching evidence.** The collection returned "
-                "related summaries, but no extractable passage matched the question closely enough.")
-
-    lines = [
-        "**Evidence-based synthesis (extractive; no external language model used)**",
-        "",
-        "The passages below are selected from the retrieved paper summaries. "
-        "They are not full-text articles, and this synthesis does not establish causality."
-    ]
-    for i, (sentence, paper, score) in enumerate(selected, 1):
-        lines.append(f"- {sentence} **[{i}]**")
-    lines.extend(["", "**Sources**"])
-    for i, (_, paper, _) in enumerate(selected, 1):
-        lines.append(f"[{i}] {paper['title']} — *{paper['source']}*")
-    lines.extend([
-        "",
-        "_Interpretation limit: treat these as literature leads. Verify each claim against "
-        "the original publication before using it as a scientific conclusion._"
-    ])
-    return "\n".join(lines)
-
-def render_dataset_visuals(label, datasets):
-    """Create data-driven charts only when suitable columns exist."""
-    st.subheader(f"{label} data visualisations")
-    if not datasets:
-        st.info("No matching CSV datasets are available for visualisation.")
-        return
-    plotted = 0
-    for path, frame in datasets[:8]:
-        if frame.empty or len(frame.columns) == 0:
-            continue
-        with st.expander(f"{path.name} · visual summary", expanded=(plotted == 0)):
-            numeric = frame.select_dtypes(include=np.number).columns.tolist()
-            categorical = [c for c in frame.columns if c not in numeric and frame[c].nunique(dropna=True) <= 25]
-            c1, c2, c3 = st.columns(3)
-            c1.metric("Rows", f"{len(frame):,}")
-            c2.metric("Columns", len(frame.columns))
-            c3.metric("Numeric fields", len(numeric))
-            if numeric:
-                metric_col = st.selectbox(
-                    f"Numeric field · {path.name}", numeric,
-                    key=f"metric_{str(path)}"
-                )
-                values = pd.to_numeric(frame[metric_col], errors="coerce").dropna()
-                if len(values):
-                    hist = pd.DataFrame({metric_col: values})
-                    fig = px.histogram(hist, x=metric_col, nbins=30,
-                                       title=f"Distribution of {metric_col}")
-                    fig.update_layout(template="plotly_white", height=340)
-                    st.plotly_chart(fig, use_container_width=True)
-            if categorical:
-                cat_col = categorical[0]
-                counts = frame[cat_col].astype(str).value_counts().head(15).rename_axis(cat_col).reset_index(name="records")
-                fig = px.bar(counts, x=cat_col, y="records",
-                             title=f"Records by {cat_col}")
-                fig.update_layout(template="plotly_white", height=340, xaxis_tickangle=-35)
-                st.plotly_chart(fig, use_container_width=True)
-            if len(numeric) >= 2:
-                xcol, ycol = numeric[:2]
-                scatter = frame[[xcol, ycol]].replace([np.inf, -np.inf], np.nan).dropna()
-                if len(scatter) > 2:
-                    fig = px.scatter(scatter, x=xcol, y=ycol,
-                                     title=f"{ycol} vs {xcol}", opacity=0.65)
-                    fig.update_layout(template="plotly_white", height=360)
-                    st.plotly_chart(fig, use_container_width=True)
-            plotted += 1
-    if plotted == 0:
-        st.info("The matching files did not contain chartable tabular data.")
-
-
-def render_project_figures(label, disease_terms):
-    st.subheader(f"{label} saved research figures")
-    image_exts = {".png", ".jpg", ".jpeg", ".webp"}
-    candidates = []
-    for path in DATA.rglob("*"):
-        if not path.is_file() or path.suffix.lower() not in image_exts:
-            continue
-        searchable = str(path.relative_to(DATA)).lower()
-        if any(term in searchable for term in disease_terms) and not re.search(r"uterine|fibroid", searchable):
-            candidates.append(path)
-    if not candidates:
-        st.caption("No saved image figures with a matching disease label were found.")
-        return
-    candidates = sorted(candidates)[:30]
-    for start_idx in range(0, len(candidates), 2):
-        cols = st.columns(2)
-        for col, path in zip(cols, candidates[start_idx:start_idx+2]):
-            with col:
-                st.image(str(path), caption=path.name, use_container_width=True)
-
-# ---------- NAVIGATION ----------
-with st.sidebar:
-    st.markdown("## ◈ GENOVA")
-    st.caption("RESEARCH, MADE UNDERSTANDABLE")
-    st.divider()
-    page_labels = {
-        "Research overview": "Home",
-        "PCOS workspace": "Explore PCOS",
-        "Endometriosis workspace": "Explore Endometriosis",
-        "Gene & evidence explorer": "Shared genes & evidence",
-        "Model evaluation": "Model results",
-        "Literature intelligence": "Research library",
-        "Data provenance": "About the data",
-        "Settings": "Methods & limitations"
-    }
-    page = st.radio(
-        "EXPLORE GENOVA",
-        list(page_labels.keys()),
-        format_func=lambda item: page_labels[item],
-        label_visibility="visible"
-    )
-    st.divider()
-    st.caption("A research resource about PCOS and Endometriosis")
-
-def hero(eyebrow,title,subtitle):
-    st.markdown(f'<div class="hero"><div class="kicker">{eyebrow}</div><h1>{title}</h1><p>{subtitle}</p></div>',unsafe_allow_html=True)
-
-def section_csv(disease_terms):
-    selected=[]
-    for p,df in CSV_DATA:
-        label=(p.name+" "+str(p.parent)).lower()
-        if any(t in label for t in disease_terms):
-            selected.append((p,df))
-    return selected
-
-if page=="Research overview":
-    hero(
-        "WELCOME TO GENOVA",
-        "Making genetic research easier to explore.",
-        "A guided look at research into PCOS and Endometriosis — what scientists study, "
-        "what the data may suggest, and what still needs investigation."
-    )
-
-    st.markdown("### Start exploring")
-    left, right = st.columns(2)
-
-    with left:
-        st.markdown(
-            '<div class="panel"><div class="smallcap">01 · PCOS</div>'
-            '<h3>Polycystic Ovary Syndrome</h3>'
-            '<p>Explore available research data, visualisations and genetic evidence related to PCOS.</p>'
-            '<span class="tag">Choose Explore PCOS in the sidebar</span></div>',
-            unsafe_allow_html=True
-        )
-
-    with right:
-        st.markdown(
-            '<div class="panel"><div class="smallcap">02 · ENDOMETRIOSIS</div>'
-            '<h3>Endometriosis</h3>'
-            '<p>Explore datasets, gene-level evidence and scientific literature related to Endometriosis.</p>'
-            '<span class="tag">Choose Explore Endometriosis in the sidebar</span></div>',
-            unsafe_allow_html=True
-        )
-
-    st.markdown("### Explore Genova")
-    c1, c2, c3 = st.columns(3)
-    c1.markdown("**Research findings**\n\nBrowse available data and visualisations.")
-    c2.markdown("**Shared gene evidence**\n\nExplore gene records and comparisons.")
-    c3.markdown("**Research library**\n\nRead scientific summaries and technical results.")
-
-    st.info(
-        "Genova is a research and educational resource, not a diagnostic tool. "
-        "Exploratory gene overlaps are not confirmed biomarkers, and findings require validation."
-    )
-
-    with st.expander("What is Genova?"):
-        st.write(
-            "Genova brings together selected PCOS and Endometriosis research outputs, "
-            "visualisations and literature summaries in one place. It is designed to "
-            "make research easier to explore without replacing scientific or medical advice."
-        )
-
-    with st.expander("Technical project overview"):
-        a, b, c = st.columns(3)
-        a.metric("Project files", len(FILES))
-        b.metric("CSV datasets", len(CSV_DATA))
-        c.metric("Paper-summary records", len(PAPERS))
-        st.caption("These are indexed file and record counts, not patient or validated biomarker counts.")
-
-
-elif page in ["PCOS workspace","Endometriosis workspace"]:
-    disease=page.split()[0].lower()
-
-    hero(
-        "DISEASE WORKSPACE",
-        page,
-        "Dataset evidence, candidate genes and analysis outputs."
-    )
-
-    terms=["pcos"] if disease=="pcos" else ["endometriosis","endo"]
-    matches=section_csv(terms)
-
-    st.metric("Matching CSV files",len(matches))
-    render_dataset_visuals(page.split()[0], matches)
-    render_project_figures(page.split()[0], terms)
-
+def read_csv_named(filename):
+    if not DATA.exists():
+        return None
+    matches = list(DATA.rglob(filename))
     if not matches:
-        st.warning(
-            "No matching CSV files found by filename. Review Data provenance."
-        )
+        return None
+    # Prefer the first exact match; all values remain traceable to a source file.
+    try:
+        return pd.read_csv(matches[0], low_memory=False)
+    except Exception:
+        try:
+            return pd.read_csv(matches[0], low_memory=False, encoding='latin-1')
+        except Exception:
+            return None
 
-    for p,df in matches[:20]:
-        with st.expander(
-            f"{p.name}  ·  {len(df):,} rows × {len(df.columns)} columns"
-        ):
-            st.caption(str(p.relative_to(ROOT)))
-            st.dataframe(df.head(100),use_container_width=True)
-            st.download_button(
-                "Download this table",
-                df.to_csv(index=False),
-                file_name=p.name,
-                mime="text/csv",
-                key=str(p)
-            )
+def first_existing(*names):
+    for name in names:
+        df = read_csv_named(name)
+        if df is not None:
+            return df, name
+    return None, None
 
-elif page=="Gene & evidence explorer":
-    hero("GENE INTELLIGENCE","Explore the evidence.","Search gene symbols or inspect candidate and cross-dataset evidence tables.")
-    query=st.text_input("Gene symbol or keyword",placeholder="e.g. SYNE2, BNIP3, shared genes")
-    candidates=[]
-    for p,df in CSV_DATA:
-        gene_cols=[c for c in df.columns if any(x in c.lower() for x in ["gene","symbol"])]
-        if gene_cols:
-            for col in gene_cols:
-                mask=df[col].astype(str).str.contains(query,case=False,na=False) if query else pd.Series([False]*len(df))
-                if query and mask.any():
-                    x=df.loc[mask].copy()
-                    x.insert(0,"source_file",p.name)
-                    candidates.append(x)
-    if query:
-        if candidates:
-            result=pd.concat(candidates,ignore_index=True,sort=False)
-            st.success(f"Found {len(result)} matching evidence rows.")
-            st.dataframe(result.head(500),use_container_width=True,hide_index=True)
-        else: st.info("No matching gene-symbol records found in the indexed CSV files.")
+def clean_gene_set(df, gene_col='Gene'):
+    if df is None or gene_col not in df.columns:
+        return set()
+    s = df[gene_col].dropna().astype(str).str.strip().str.upper()
+    s = s[(s != '') & (s != 'NAN')]
+    return set(s)
+
+def numeric_col(df, col):
+    if df is None or col not in df.columns:
+        return pd.Series(dtype=float)
+    return pd.to_numeric(df[col], errors='coerce')
+
+def fmt_int(v):
+    try: return f'{int(v):,}'
+    except Exception: return '—'
+
+def card(label, value, note, color='purple'):
+    st.markdown(f'''<div class="kpi {color}"><div class="kpi-label">{label}</div><div class="kpi-value">{value}</div><div class="kpi-note">{note}</div></div>''', unsafe_allow_html=True)
+
+def panel_title(t):
+    st.markdown(f'<div class="section-title">{t}</div>', unsafe_allow_html=True)
+
+def style_fig(fig, height=300):
+    fig.update_layout(height=height, margin=dict(l=8,r=8,t=18,b=8), paper_bgcolor='rgba(0,0,0,0)', plot_bgcolor='rgba(0,0,0,0)', font=dict(family='DM Sans',color='#625d78',size=11), showlegend=True, legend=dict(font=dict(size=10)))
+    fig.update_xaxes(showgrid=False, zeroline=False)
+    fig.update_yaxes(gridcolor='#f0eef6', zeroline=False)
+    return fig
+
+# Load core source outputs
+pcos_deg, pcos_deg_file = first_existing('PCOS_DEG_master_all.csv')
+pcos_short, pcos_short_file = first_existing('Final15_Candidate_Shortlist_Recovered.csv')
+pcos_models, pcos_models_file = first_existing('Model_Performance_Recovered.csv')
+pcos_enrich, pcos_enrich_file = first_existing('Enrichment_Gene_Intersections_Recovered.csv')
+endo_evidence, endo_evidence_file = first_existing('Gene_Evidence_By_Dataset_ALL_10.csv')
+endo_rank, endo_rank_file = first_existing('Top_20_Endometriosis_Candidate_Genes.csv', 'All_Genes_Evidence_Ranking.csv')
+endo_enrich, endo_enrich_file = first_existing('Endometriosis_Significant_Enrichment_v1.csv', 'Endometriosis_Enrichment_Results_v1.csv')
+endo_models, endo_models_file = first_existing('STEP8_Six_Model_Summary.csv', 'Endometriosis_All_Dataset_Model_Metrics.csv')
+
+# PCOS significant genes: use adjusted p-value from the master DEG table.
+pcos_sig = None
+pcos_genes = set()
+if pcos_deg is not None:
+    pcol = next((c for c in ['adj.P.Val','padj','FDR','Adjusted_P_Value'] if c in pcos_deg.columns), None)
+    if pcol:
+        pcos_sig = pcos_deg[numeric_col(pcos_deg,pcol) < .05].copy()
+        pcos_genes = clean_gene_set(pcos_sig)
+
+# Endometriosis: initial evidence pool. This file spans comparison types, so its
+# overlap is explicitly exploratory unless restricted to primary disease/control.
+endo_sig = None
+endo_genes = set()
+if endo_evidence is not None and 'FDR' in endo_evidence.columns:
+    endo_sig = endo_evidence[numeric_col(endo_evidence,'FDR') < .05].copy()
+    endo_genes = clean_gene_set(endo_sig)
+
+shared_genes = pcos_genes & endo_genes
+
+# Header and horizontal navigation
+st.markdown('''<div class="genova-head"><div class="dna-mark">🧬</div><div><div class="brand-title">Genova</div><div class="brand-sub">Integrative bioinformatics · PCOS & Endometriosis</div></div></div>''', unsafe_allow_html=True)
+page = st.radio('Dashboard navigation', ['Overview','Gene Explorer','Gene Prioritization','Disease Comparison','Biological Pathways','Model Evaluation','Literature Evidence','Data Provenance'], horizontal=True, label_visibility='collapsed')
+st.markdown('<div class="hero-title">ML-Based Common Gene Prioritization of PCOS and Endometriosis</div><div class="hero-sub">Integrative analysis of shared genes, candidate prioritization, pathways and biological evidence</div>', unsafe_allow_html=True)
+
+# -----------------------------------------------------------------------------
+# OVERVIEW
+# -----------------------------------------------------------------------------
+if page == 'Overview':
+    panel_title('Key Highlights')
+    k1,k2,k3,k4 = st.columns(4)
+    with k1: card('PCOS FDR-significant genes',fmt_int(len(pcos_genes)),'Unique genes · adjusted p < 0.05','purple')
+    with k2: card('Endometriosis FDR evidence genes',fmt_int(len(endo_genes)),'Unique genes · all supplied comparison types','blue')
+    with k3: card('Initial shared-gene overlap',fmt_int(len(shared_genes)),'Exploratory intersection','pink')
+    with k4:
+        n_path = len(endo_enrich) if endo_enrich is not None else 0
+        card('Endometriosis significant terms',fmt_int(n_path),'Rows in supplied enrichment output','mint')
+    st.write('')
+    left,right = st.columns([1.05,1])
+    with left:
+        with st.container(border=True):
+            panel_title('Common Gene Overlap')
+            # Venn-style circles: labels use exact unique and shared counts.
+            fig = go.Figure()
+            fig.add_shape(type='circle',x0=0.08,y0=.18,x1=.57,y1=.82,line=dict(color='#8b70df',width=2),fillcolor='rgba(139,112,223,.20)')
+            fig.add_shape(type='circle',x0=.43,y0=.18,x1=.92,y1=.82,line=dict(color='#5b9bd5',width=2),fillcolor='rgba(91,155,213,.20)')
+            fig.add_annotation(x=.29,y=.51,text=f'<b>PCOS</b><br>{fmt_int(len(pcos_genes)-len(shared_genes))} unique',showarrow=False,font=dict(size=13,color='#57469b'))
+            fig.add_annotation(x=.71,y=.51,text=f'<b>Endometriosis</b><br>{fmt_int(len(endo_genes)-len(shared_genes))} unique',showarrow=False,font=dict(size=12,color='#376f9e'))
+            fig.add_annotation(x=.50,y=.51,text=f'<b>{fmt_int(len(shared_genes))}</b><br>shared',showarrow=False,font=dict(size=12,color='#40365f'))
+            fig.update_xaxes(visible=False,range=[0,1]); fig.update_yaxes(visible=False,range=[0,1],scaleanchor='x')
+            fig.update_layout(height=260,margin=dict(l=0,r=0,t=0,b=0),paper_bgcolor='rgba(0,0,0,0)',plot_bgcolor='rgba(0,0,0,0)')
+            st.plotly_chart(fig,use_container_width=True,config={'displayModeBar':False})
+            st.markdown('<div class="insight"><b>Interpretation:</b> The initial intersection is exploratory. Endometriosis evidence includes different comparison types; this is not yet a validated shared-disease signature.</div>',unsafe_allow_html=True)
+    with right:
+        with st.container(border=True):
+            panel_title('Top Priority Genes')
+            if pcos_short is not None and {'Gene','Priority_Score'}.issubset(pcos_short.columns):
+                top = pcos_short.copy(); top['Priority_Score']=numeric_col(top,'Priority_Score'); top=top.dropna(subset=['Priority_Score']).sort_values('Priority_Score',ascending=True).tail(10)
+                fig=px.bar(top,x='Priority_Score',y='Gene',orientation='h',text='Priority_Score',color_discrete_sequence=['#8b70df'])
+                fig.update_traces(textposition='outside',cliponaxis=False)
+                st.plotly_chart(style_fig(fig,300),use_container_width=True,config={'displayModeBar':False})
+                st.caption('PCOS recovered candidate Priority_Score; not directly comparable with Endometriosis evidence rank.')
+            else: st.info('PCOS candidate ranking file was not found.')
+    st.write('')
+    a,b,c = st.columns(3)
+    with a:
+        with st.container(border=True):
+            panel_title('PCOS Candidate Direction')
+            if pcos_short is not None and 'Dominant_Direction' in pcos_short.columns:
+                d=pcos_short['Dominant_Direction'].fillna('Not reported').value_counts().rename_axis('Direction').reset_index(name='Candidates')
+                fig=px.pie(d,names='Direction',values='Candidates',hole=.62,color_discrete_sequence=['#8b70df','#5b9bd5','#d88aa8','#a7a0bd'])
+                st.plotly_chart(style_fig(fig,230),use_container_width=True,config={'displayModeBar':False})
+            else: st.info('Candidate direction values unavailable.')
+    with b:
+        with st.container(border=True):
+            panel_title('Significant Endometriosis Enrichment')
+            if endo_enrich is not None:
+                termcol=next((c for c in ['Term','Term_Name','name'] if c in endo_enrich.columns),None)
+                pvalcol=next((c for c in ['Adjusted P-value','Adjusted_P_Value','Adjusted_P_Value','p_value'] if c in endo_enrich.columns),None)
+                if termcol and pvalcol:
+                    q=endo_enrich.copy(); q['_p']=numeric_col(q,pvalcol); q=q.dropna(subset=['_p']).sort_values('_p').head(8)
+                    q['_score']=-np.log10(q['_p'].clip(lower=1e-300))
+                    fig=px.bar(q,x='_score',y=termcol,orientation='h',color_discrete_sequence=['#8b70df'])
+                    fig.update_layout(yaxis={'categoryorder':'total ascending'})
+                    st.plotly_chart(style_fig(fig,230),use_container_width=True,config={'displayModeBar':False})
+                else: st.info('Enrichment file does not contain recognized term and adjusted-p columns.')
+            else: st.info('Enrichment output not found.')
+    with c:
+        with st.container(border=True):
+            panel_title('Evidence Snapshot')
+            st.metric('PCOS recovered candidates',fmt_int(len(pcos_short) if pcos_short is not None else 0))
+            st.metric('Endometriosis ranked candidates',fmt_int(len(endo_rank) if endo_rank is not None else 0))
+            st.metric('PCOS ML models evaluated',fmt_int(len(pcos_models) if pcos_models is not None else 0))
+            st.markdown('<div class="small-note">Counts reflect the source files currently available in the project data folder.</div>',unsafe_allow_html=True)
+
+# -----------------------------------------------------------------------------
+# GENE EXPLORER
+# -----------------------------------------------------------------------------
+elif page == 'Gene Explorer':
+    panel_title('Search and inspect gene-level evidence')
+    gene_query=st.text_input('Search gene symbol',placeholder='e.g. MMP9, VDR, SLC25A23').strip().upper()
+    if gene_query:
+        st.subheader(gene_query)
+        tabs=st.tabs(['PCOS DEG evidence','Endometriosis dataset evidence','Shared intersection'])
+        with tabs[0]:
+            if pcos_deg is not None and 'Gene' in pcos_deg.columns:
+                z=pcos_deg[pcos_deg['Gene'].astype(str).str.upper()==gene_query]
+                st.dataframe(z,use_container_width=True,hide_index=True)
+                if z.empty: st.info('No matching PCOS record in the master DEG table.')
+            else: st.info('PCOS DEG master file unavailable.')
+        with tabs[1]:
+            if endo_evidence is not None and 'Gene' in endo_evidence.columns:
+                z=endo_evidence[endo_evidence['Gene'].astype(str).str.upper()==gene_query]
+                st.dataframe(z,use_container_width=True,hide_index=True)
+                if z.empty: st.info('No matching Endometriosis evidence record.')
+            else: st.info('Endometriosis evidence file unavailable.')
+        with tabs[2]:
+            st.write('Present in both initial significant-gene sets:',gene_query in shared_genes)
+            st.caption('The shared-set membership is exploratory and inherits the comparison-type caveat described on Overview.')
     else:
-        st.info("Enter a gene symbol to search indexed CSV evidence.")
-    st.caption("Search is across columns whose names contain 'gene' or 'symbol'; it does not infer biological relationships.")
+        st.info('Enter a gene symbol to inspect its PCOS and Endometriosis records.')
+        if pcos_deg is not None:
+            st.caption(f'PCOS master DEG source: {pcos_deg_file} · {fmt_int(len(pcos_deg))} rows')
+        if endo_evidence is not None:
+            st.caption(f'Endometriosis evidence source: {endo_evidence_file} · {fmt_int(len(endo_evidence))} rows')
 
+# -----------------------------------------------------------------------------
+# GENE PRIORITIZATION
+# -----------------------------------------------------------------------------
+elif page == 'Gene Prioritization':
+    panel_title('Disease-specific candidate rankings')
+    st.markdown('<div class="small-note">The two studies use different evidence and scoring systems. Rankings are therefore shown separately rather than merged into a misleading single score.</div>',unsafe_allow_html=True)
+    l,r=st.columns(2)
+    with l:
+        with st.container(border=True):
+            panel_title('PCOS · Top recovered candidates')
+            if pcos_short is not None:
+                cols=[c for c in ['Final_Rank','Gene','Selection_Count','Granulosa_FDR_Count','Dominant_Direction','Priority_Score'] if c in pcos_short.columns]
+                st.dataframe(pcos_short[cols].sort_values(cols[0] if cols else pcos_short.columns[0]),use_container_width=True,hide_index=True)
+            else: st.warning('PCOS shortlist not found.')
+    with r:
+        with st.container(border=True):
+            panel_title('Endometriosis · Top ranked candidates')
+            if endo_rank is not None:
+                cols=[c for c in ['Revised_Rank','Evidence_Rank','Gene','Total_Datasets_Supporting','Total_FDR_Significant_Datasets','Evidence_Tier'] if c in endo_rank.columns]
+                st.dataframe(endo_rank[cols].head(20),use_container_width=True,hide_index=True)
+            else: st.warning('Endometriosis ranking file not found.')
     st.divider()
-    st.subheader("PCOS–Endometriosis shared-gene exploration")
-    disease_gene_sets = {}
-    for disease_name, terms in [("PCOS", ["pcos"]), ("Endometriosis", ["endometriosis", "endo"])]:
-        genes = set()
-        for path, frame in section_csv(terms):
-            gene_cols = [c for c in frame.columns if any(x in c.lower() for x in ["gene", "symbol"])]
-            for col in gene_cols:
-                genes.update(frame[col].dropna().astype(str).str.strip().str.upper())
-        disease_gene_sets[disease_name] = {g for g in genes if g and g not in {"NAN", "NONE"}}
-    pcos_genes, endo_genes = disease_gene_sets["PCOS"], disease_gene_sets["Endometriosis"]
-    shared = sorted(pcos_genes & endo_genes)
-    x1, x2, x3 = st.columns(3)
-    x1.metric("PCOS gene symbols", len(pcos_genes))
-    x2.metric("Endometriosis gene symbols", len(endo_genes))
-    x3.metric("Observed overlap", len(shared))
-    if pcos_genes or endo_genes:
-        overlap_frame = pd.DataFrame({
-            "Evidence group": ["PCOS only", "Shared", "Endometriosis only"],
-            "Gene symbols": [len(pcos_genes-shared), len(shared), len(endo_genes-shared)]
-        })
-        fig = px.bar(overlap_frame, x="Evidence group", y="Gene symbols",
-                     title="Observed gene-symbol overlap across indexed CSV files")
-        fig.update_layout(template="plotly_white", height=350)
-        st.plotly_chart(fig, use_container_width=True)
-        if shared:
-            st.dataframe(pd.DataFrame({"Shared gene symbol": shared}),
-                         use_container_width=True, hide_index=True)
-        st.caption("This is a filename- and column-derived exploratory overlap, not a validated biomarker set. Review source datasets, identifiers and harmonisation before interpretation.")
-    else:
-        st.info("No gene-symbol columns were detected in the indexed disease CSV files.")
+    panel_title('Candidate evidence notes')
+    st.markdown('- **PCOS:** recovered shortlist uses selection frequency, granulosa FDR/nominal evidence and a supplied Priority Score.\n- **Endometriosis:** revised ranking emphasizes dataset support, FDR-significant support and evidence tier.\n- These scores are disease-specific evidence-ranking outputs, not directly comparable trained-model probabilities.')
 
-elif page=="Model evaluation":
-    hero("MODEL INTELLIGENCE","Evaluate, don't assume.","Inspect model performance tables and validation caveats.")
-    matches=[(p,df) for p,df in CSV_DATA if any(x in p.name.lower() for x in ["model","performance","validation","f1_summary"])]
-    if not matches: st.info("No model evaluation tables were discovered.")
-    for p,df in matches:
-        with st.expander(f"{p.name} · {len(df)} rows"):
-            st.dataframe(df,use_container_width=True)
-            numeric = df.select_dtypes(include=np.number).columns.tolist()
-            if numeric and not df.empty:
-                label_col = next((c for c in df.columns if c not in numeric), None)
-                metric_col = next((c for c in numeric if any(k in c.lower() for k in ["auc", "f1", "accuracy", "precision", "recall"])), numeric[0])
-                chart_df = df.copy()
-                chart_df[metric_col] = pd.to_numeric(chart_df[metric_col], errors="coerce")
-                chart_df = chart_df.dropna(subset=[metric_col]).head(30)
-                if not chart_df.empty:
-                    x_col = label_col or chart_df.index.astype(str)
-                    if label_col:
-                        fig = px.bar(chart_df, x=label_col, y=metric_col,
-                                     title=f"{metric_col} · {p.name}")
-                    else:
-                        chart_df = chart_df.reset_index(names="record")
-                        fig = px.bar(chart_df, x="record", y=metric_col,
-                                     title=f"{metric_col} · {p.name}")
-                    fig.update_layout(template="plotly_white", height=330, xaxis_tickangle=-30)
-                    st.plotly_chart(fig, use_container_width=True)
-    st.warning("PCOS recovered ML outputs were reconstructed from notebook outputs, not original fitted model files. Validation design and dataset independence must be checked before comparing scores.")
+# -----------------------------------------------------------------------------
+# DISEASE COMPARISON
+# -----------------------------------------------------------------------------
+elif page == 'Disease Comparison':
+    panel_title('Cross-disease comparison')
+    m1,m2,m3=st.columns(3)
+    m1.metric('PCOS unique significant genes',fmt_int(len(pcos_genes)))
+    m2.metric('Endometriosis unique evidence genes',fmt_int(len(endo_genes)))
+    m3.metric('Initial shared genes',fmt_int(len(shared_genes)))
+    st.markdown('<div class="insight"><b>Important:</b> The current Endometriosis set pools all FDR-significant rows from the 10-dataset evidence file. Because it includes primary disease/control, tissue, symptom and exploratory comparisons, the intersection must be treated as exploratory. A final common-gene result should be recomputed using matched primary disease-vs-control evidence only.</div>',unsafe_allow_html=True)
+    st.write('')
+    panel_title('Initial shared-gene list')
+    if shared_genes:
+        shared_df=pd.DataFrame({'Gene':sorted(shared_genes)})
+        st.dataframe(shared_df,use_container_width=True,hide_index=True,height=360)
+        st.download_button('Download exploratory shared-gene list',shared_df.to_csv(index=False).encode(),file_name='genova_exploratory_shared_genes.csv',mime='text/csv')
+    else: st.info('No overlap could be computed from the available files.')
+    if endo_evidence is not None and 'Comparison_Type' in endo_evidence.columns:
+        st.write('')
+        panel_title('Endometriosis evidence by comparison type')
+        cmp=endo_evidence['Comparison_Type'].fillna('Not specified').value_counts().rename_axis('Comparison type').reset_index(name='Evidence rows')
+        fig=px.bar(cmp,x='Comparison type',y='Evidence rows',color_discrete_sequence=['#8b70df'])
+        st.plotly_chart(style_fig(fig,280),use_container_width=True,config={'displayModeBar':False})
 
-elif page=="Literature intelligence":
-    hero("LITERATURE INTELLIGENCE","Ask the evidence.","Retrieve from the curated paper summaries. Answers are grounded in retrieved passages.")
-    if not PAPERS:
-        st.error("No DOCX paper-summary collection found in data/literature.")
-    else:
-        st.caption(f"{len(PAPERS)} paper-summary records indexed from {len(set(p['source'] for p in PAPERS))} document(s). These are summaries, not full-text papers.")
-        if len(PAPERS) != 15:
-            st.warning(f"The collection should contain 15 paper records, but {len(PAPERS)} were parsed. Check the Word table structure before relying on retrieval completeness.")
-        q=st.text_area("Research question",placeholder="What evidence supports shared genetic architecture between PCOS and endometriosis?")
-        k=st.slider("Evidence passages",3,10,5)
-        if st.button("Retrieve evidence",type="primary",disabled=not q.strip()):
-            results=retrieve(q,k)
-            st.session_state["last_query"]=q
-            st.session_state["last_results"]=[(p["id"],s) for p,s in results]
-            st.session_state["last_papers"]={p["id"]:p for p,s in results}
-            st.session_state["answer"]=generate_answer(q,results)
-        if st.session_state.get("answer"):
-            st.subheader("Evidence-grounded response")
-            st.markdown(st.session_state["answer"])
-            st.subheader("Retrieved sources")
-            for i,(pid,score) in enumerate(st.session_state.get("last_results",[]),1):
-                paper=st.session_state["last_papers"][pid]
-                with st.expander(f"[{i}] {paper['title']} · ranking score {score:.3f}",expanded=True):
-                    st.write(paper["text"])
-                    st.caption(f"Source document: {paper['source']} · Record ID: {pid}")
-                    st.markdown("**Relevance feedback**")
-                    col1,col2=st.columns([2,1])
-                    with col1:
-                        rating=st.selectbox("Relevance",["Not relevant","Somewhat relevant","Highly relevant"],key=f"rel_{pid}")
-                    with col2:
-                        if st.button("Save judgement",key=f"save_{pid}"):
-                            save_feedback(st.session_state["last_query"],pid,
-                                          {"Not relevant":0,"Somewhat relevant":1,"Highly relevant":2}[rating])
-                            st.success("Judgement saved.")
-        st.divider()
-        st.subheader("Reranker training")
-        labels=feedback_path()
-        n=len(pd.read_csv(labels)) if labels.exists() else 0
-        st.metric("Saved relevance judgements",n)
-        if st.button("Train XGBoost reranker"):
-            model,msg=train_ranker()
-            st.session_state["ranker_status"]=msg
-            st.session_state["ranker_ready"]=model is not None
-            if model is not None:
-                import joblib
-                joblib.dump(model,LIT/"xgboost_reranker.joblib")
-        if st.session_state.get("ranker_status"): st.info(st.session_state["ranker_status"])
-        st.caption("TF-IDF retrieves candidate papers. Once trained, the saved XGBoost model reranks candidates using retrieval score and text length. Until then, results use TF-IDF ranking. Training requires genuine relevance judgements.")
+# -----------------------------------------------------------------------------
+# BIOLOGICAL PATHWAYS
+# -----------------------------------------------------------------------------
+elif page == 'Biological Pathways':
+    panel_title('Functional enrichment and biological interpretation')
+    l,r=st.columns([1.2,1])
+    with l:
+        with st.container(border=True):
+            panel_title('Endometriosis significant enrichment')
+            if endo_enrich is not None:
+                st.dataframe(endo_enrich,use_container_width=True,hide_index=True)
+            else: st.info('Endometriosis enrichment file not found.')
+    with r:
+        with st.container(border=True):
+            panel_title('PCOS enrichment intersections')
+            if pcos_enrich is not None:
+                st.dataframe(pcos_enrich,use_container_width=True,hide_index=True)
+            else: st.info('PCOS enrichment intersections file not found.')
+    st.markdown('<div class="insight"><b>Interpretation boundary:</b> The current Endometriosis significant-enrichment file contains two reported terms. The dashboard does not manufacture additional pathway categories or percentages. Broader mechanism groupings should be added only after reviewing the complete GO/KEGG result tables and defining a reproducible grouping scheme.</div>',unsafe_allow_html=True)
 
-elif page=="Data provenance":
-    hero("DATA & METHODS","Know what is in the system.","Inspect indexed project files, file sizes and data availability.")
-    st.metric("Files indexed",len(FILES))
-    st.dataframe(FILES,use_container_width=True,hide_index=True)
-    st.download_button("Export inventory CSV",FILES.to_csv(index=False),file_name="genova_file_inventory.csv")
-    st.subheader("Project status")
-    st.markdown("- PCOS: data and recovered analysis outputs detected.")
-    st.markdown("- Endometriosis: project demo and evidence files detected.")
-    st.markdown("- PCOS–Endometriosis integration: exploratory overlap can be derived; do not treat as validated.")
-    st.markdown("- Literature: paper summaries, not full-text articles.")
+# -----------------------------------------------------------------------------
+# MODEL EVALUATION
+# -----------------------------------------------------------------------------
+elif page == 'Model Evaluation':
+    panel_title('Machine-learning model evaluation')
+    l,r=st.columns(2)
+    with l:
+        with st.container(border=True):
+            panel_title('PCOS · Leave-one-dataset-out summary')
+            if pcos_models is not None:
+                st.dataframe(pcos_models,use_container_width=True,hide_index=True)
+                metric=next((c for c in ['Mean_LOSO_Accuracy','Mean_LOSO_ROC_AUC'] if c in pcos_models.columns),None)
+                if metric:
+                    fig=px.bar(pcos_models.sort_values(metric),x=metric,y='Model',orientation='h',color_discrete_sequence=['#8b70df'])
+                    st.plotly_chart(style_fig(fig,280),use_container_width=True,config={'displayModeBar':False})
+            else: st.info('PCOS model recovery summary not found.')
+    with r:
+        with st.container(border=True):
+            panel_title('Endometriosis · Dataset/model summary')
+            if endo_models is not None:
+                st.dataframe(endo_models,use_container_width=True,hide_index=True)
+            else: st.info('Endometriosis model summary not found.')
+    st.markdown('<div class="insight"><b>Model evaluation caution:</b> PCOS reports leave-one-dataset-out metrics, while the supplied Endometriosis summary includes dataset-specific validation protocols (including sample-level stratified folds and group-aware validation). These results should not be compared as if they came from one identical validation design.</div>',unsafe_allow_html=True)
 
-elif page=="Settings":
-    hero("CONFIGURATION","Research controls.","Inspect the local retrieval and reranking configuration.")
-    st.markdown("**Literature retrieval:** TF-IDF lexical retrieval over the curated paper-summary collection.")
-    st.markdown("**Answer synthesis:** Local extractive sentence selection with numbered source references. No external API key is required.")
-    st.markdown("**Reranking:** XGBoost is used only when a saved, successfully trained reranker exists.")
-    st.metric("Paper-summary records loaded", len(PAPERS))
-    st.metric("XGBoost package available", "Yes" if XGBRanker is not None else "No")
-    st.metric("Saved reranker", "Yes" if (LIT/"xgboost_reranker.joblib").exists() else "No")
-    st.metric("Saved relevance judgements", len(pd.read_csv(feedback_path())) if feedback_path().exists() else 0)
-    st.info("The literature collection contains summaries rather than full-text papers. Relevance feedback must be genuine; the app does not create training labels automatically.")
+# -----------------------------------------------------------------------------
+# LITERATURE EVIDENCE
+# -----------------------------------------------------------------------------
+elif page == 'Literature Evidence':
+    panel_title('Literature evidence library')
+    docs=list(DATA.rglob('*.docx')) if DATA.exists() else []
+    st.metric('Word literature files found',fmt_int(len(docs)))
+    if docs:
+        st.write('Available source documents:')
+        for f in docs:
+            st.markdown(f'- `{f.relative_to(DATA)}`')
+    else: st.info('No .docx literature summaries were found inside data/.')
+    st.markdown('The current project inventory identifies one literature summary document containing 15 paper templates/records. Individual paper-level evidence is not fabricated here; connect or export the structured literature table to populate searchable citations and gene-to-paper links.')
+
+# -----------------------------------------------------------------------------
+# DATA PROVENANCE
+# -----------------------------------------------------------------------------
+elif page == 'Data Provenance':
+    panel_title('Source files and data availability')
+    inventory=[
+        ('PCOS DEG master',pcos_deg_file,pcos_deg),('PCOS candidate shortlist',pcos_short_file,pcos_short),('PCOS model summary',pcos_models_file,pcos_models),('PCOS enrichment intersections',pcos_enrich_file,pcos_enrich),('Endometriosis gene evidence',endo_evidence_file,endo_evidence),('Endometriosis candidate ranking',endo_rank_file,endo_rank),('Endometriosis enrichment',endo_enrich_file,endo_enrich),('Endometriosis model summary',endo_models_file,endo_models)]
+    rows=[]
+    for label,filename,df in inventory:
+        rows.append({'Data component':label,'Matched source file':filename or 'Not found','Rows':len(df) if df is not None else '—','Status':'Loaded' if df is not None else 'Missing'})
+    st.dataframe(pd.DataFrame(rows),use_container_width=True,hide_index=True)
+    st.write('')
+    panel_title('Data interpretation and limitations')
+    st.markdown('''- All counts and candidate tables are read dynamically from the files found under `data/`.
+- PCOS significant-gene count uses adjusted p-value < 0.05 in `PCOS_DEG_master_all.csv`.
+- Endometriosis evidence-gene count uses FDR < 0.05 in `Gene_Evidence_By_Dataset_ALL_10.csv` across all comparison types.
+- The current cross-disease overlap is exploratory and requires a matched primary disease-vs-control re-analysis before biological claims are made.
+- Candidate priority scores are evidence-based ranking outputs, not calibrated probabilities or proof of causality.
+- Model metrics are shown with their source validation protocols; different protocols are not directly comparable.''')
+    st.caption(f'Project data directory: {DATA}')
+
+st.divider()
+st.markdown('<div style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#858197;font-size:11px"><span>Genova · Integrative PCOS & Endometriosis research dashboard</span><span>Candidate priority scores represent evidence-based heuristics, not trained-model predictions.</span></div>',unsafe_allow_html=True)
