@@ -389,16 +389,26 @@ def render_project_figures(label, disease_terms):
 # ---------- NAVIGATION ----------
 with st.sidebar:
     st.markdown("## ◈ GENOVA")
-    st.caption("RESEARCH INTELLIGENCE")
+    st.caption("RESEARCH, MADE UNDERSTANDABLE")
     st.divider()
-    page=st.radio("WORKSPACES",[
-        "Research overview","PCOS workspace","Endometriosis workspace",
-        "Gene & evidence explorer","Model evaluation",
-        "Literature intelligence","Data provenance","Settings"
-    ],label_visibility="visible")
+    page_labels = {
+        "Research overview": "Home",
+        "PCOS workspace": "Explore PCOS",
+        "Endometriosis workspace": "Explore Endometriosis",
+        "Gene & evidence explorer": "Shared genes & evidence",
+        "Model evaluation": "Model results",
+        "Literature intelligence": "Research library",
+        "Data provenance": "About the data",
+        "Settings": "Methods & limitations"
+    }
+    page = st.radio(
+        "EXPLORE GENOVA",
+        list(page_labels.keys()),
+        format_func=lambda item: page_labels[item],
+        label_visibility="visible"
+    )
     st.divider()
-    st.caption("PCOS · Endometriosis")
-    st.caption("GENOVA · Research build")
+    st.caption("A research resource about PCOS and Endometriosis")
 
 def hero(eyebrow,title,subtitle):
     st.markdown(f'<div class="hero"><div class="kicker">{eyebrow}</div><h1>{title}</h1><p>{subtitle}</p></div>',unsafe_allow_html=True)
@@ -412,42 +422,59 @@ def section_csv(disease_terms):
     return selected
 
 if page=="Research overview":
-    hero("RESEARCH INTELLIGENCE PLATFORM","Evidence before conclusions.",
-         "A focused research environment for PCOS, Endometriosis, gene prioritisation and literature evidence.")
-
-    a,b,c=st.columns(3)
-    a.metric("Project files",len(FILES))
-    b.metric("CSV datasets",len(CSV_DATA))
-    c.metric("Paper records",len(PAPERS))
-
-    st.subheader("Research workspaces")
-    cols=st.columns(2)
-
-    cards=[
-        ("01 · PCOS",
-         "Dataset-level evidence, differential expression and recovered ML results.",
-         "Available"),
-        ("02 · Endometriosis",
-         "Cross-dataset gene evidence, enrichment and model comparisons.",
-         "Available")
-    ]
-
-    for col,(name,desc,status) in zip(cols,cards):
-        with col:
-            st.markdown(
-                f'<div class="panel"><div class="smallcap">{status}</div>'
-                f'<h3>{name}</h3><p>{desc}</p></div>',
-                unsafe_allow_html=True
-            )
-
-    st.subheader("Evidence integrity")
-    st.info(
-        "Exploratory overlaps are not validated shared biomarkers. "
-        "Reconstructed model outputs are not original trained model artifacts."
+    hero(
+        "WELCOME TO GENOVA",
+        "Making genetic research easier to explore.",
+        "A guided look at research into PCOS and Endometriosis — what scientists study, "
+        "what the data may suggest, and what still needs investigation."
     )
 
-    st.subheader("Recent data inventory")
-    st.dataframe(FILES.head(12),use_container_width=True,hide_index=True)
+    st.markdown("### Start exploring")
+    left, right = st.columns(2)
+
+    with left:
+        st.markdown(
+            '<div class="panel"><div class="smallcap">01 · PCOS</div>'
+            '<h3>Polycystic Ovary Syndrome</h3>'
+            '<p>Explore available research data, visualisations and genetic evidence related to PCOS.</p>'
+            '<span class="tag">Choose Explore PCOS in the sidebar</span></div>',
+            unsafe_allow_html=True
+        )
+
+    with right:
+        st.markdown(
+            '<div class="panel"><div class="smallcap">02 · ENDOMETRIOSIS</div>'
+            '<h3>Endometriosis</h3>'
+            '<p>Explore datasets, gene-level evidence and scientific literature related to Endometriosis.</p>'
+            '<span class="tag">Choose Explore Endometriosis in the sidebar</span></div>',
+            unsafe_allow_html=True
+        )
+
+    st.markdown("### Explore Genova")
+    c1, c2, c3 = st.columns(3)
+    c1.markdown("**Research findings**\n\nBrowse available data and visualisations.")
+    c2.markdown("**Shared gene evidence**\n\nExplore gene records and comparisons.")
+    c3.markdown("**Research library**\n\nRead scientific summaries and technical results.")
+
+    st.info(
+        "Genova is a research and educational resource, not a diagnostic tool. "
+        "Exploratory gene overlaps are not confirmed biomarkers, and findings require validation."
+    )
+
+    with st.expander("What is Genova?"):
+        st.write(
+            "Genova brings together selected PCOS and Endometriosis research outputs, "
+            "visualisations and literature summaries in one place. It is designed to "
+            "make research easier to explore without replacing scientific or medical advice."
+        )
+
+    with st.expander("Technical project overview"):
+        a, b, c = st.columns(3)
+        a.metric("Project files", len(FILES))
+        b.metric("CSV datasets", len(CSV_DATA))
+        c.metric("Paper-summary records", len(PAPERS))
+        st.caption("These are indexed file and record counts, not patient or validated biomarker counts.")
+
 
 elif page in ["PCOS workspace","Endometriosis workspace"]:
     disease=page.split()[0].lower()
