@@ -72,28 +72,61 @@ def load_csvs():
 
 @st.cache_data(show_spinner=False)
 def load_papers():
-    papers=[]
-    for p in LIT.glob("*.docx"):
+    """Load one record per paper row where possible; retain a robust text fallback."""
+    papers = []
+    for path in sorted(LIT.glob("*.docx")):
         try:
-            doc=Document(p)
-            paras=[x.text.strip() for x in doc.paragraphs if x.text.strip()]
-            tables=[]
-            for t in doc.tables:
-                for row in t.rows:
-                    tables.append(" | ".join(c.text.strip() for c in row.cells))
-            raw="\n".join(paras+tables)
-            # Split on numbered paper headings where possible.
-            chunks=re.split(r'(?m)(?=^(?:Paper\s*)?\d{1,2}\s*[:.)-])',raw)
-            chunks=[c.strip() for c in chunks if len(c.strip())>80]
-            if len(chunks)<=1:
-                chunks=[raw[i:i+3500] for i in range(0,len(raw),3000) if len(raw[i:i+3000])>80]
-            for i,c in enumerate(chunks):
-                title=next((line for line in c.splitlines() if len(line)>8),f"Paper {i+1}")
-                papers.append({"id":f"{p.stem}-{i+1}","title":title[:220],
-                               "text":c[:9000],"source":p.name})
-        except Exception as e:
-            papers.append({"id":p.name,"title":p.name,"text":f"Could not parse: {e}","source":p.name})
-    return papers
+            doc = Document(path)
+            # The curated collection is table-based: each non-header row is a paper.
+            for table in doc.tables:
+                for row_index, row in enumerate(table.rows):
+                    cells = [re.sub(r"\s+", " ", c.text).strip() for c in row.cells]
+                    cells = [c for c in cells if c]
+                    if not cells:
+                        continue
+                    joined = "\n".join(cells).strip()
+                    if row_index == 0 and re.search(r"\b(title|author|year|abstract|paper)\b", joined, re.I):
+                        continue
+                    if len(joined) < 80:
+                        continue
+                    title = cells[0][:220]
+                    body = joined
+                    # If the first cell is a serial number, use the next cell as title.
+                    if re.fullmatch(r"(?:paper\s*)?\d{1,2}[.)]?", title, re.I) and len(cells) > 1:
+                        title = cells[1][:220]
+                    papers.append({
+                        "id": f"{path.stem}-table-{len(papers)+1}",
+                        "title": title,
+                        "text": body[:12000],
+                        "source": path.name
+                    })
+
+            # Fallback for documents whose content is not stored in useful tables.
+            if not papers:
+                paragraphs = [x.text.strip() for x in doc.paragraphs if x.text.strip()]
+                raw = "\n".join(paragraphs)
+                chunks = re.split(r"(?m)(?=^(?:Paper\s*)?\d{1,2}\s*[:.)-])", raw)
+                chunks = [c.strip() for c in chunks if len(c.strip()) > 100]
+                if len(chunks) <= 1 and len(raw) > 100:
+                    chunks = [raw[i:i+4500] for i in range(0, len(raw), 4000) if len(raw[i:i+4000]) > 100]
+                for chunk in chunks:
+                    title = next((line.strip() for line in chunk.splitlines() if len(line.strip()) > 8), path.stem)
+                    papers.append({
+                        "id": f"{path.stem}-text-{len(papers)+1}",
+                        "title": title[:220],
+                        "text": chunk[:12000],
+                        "source": path.name
+                    })
+        except Exception as exc:
+            st.warning(f"Could not read literature document {path.name}: {exc}")
+    # De-duplicate repeated table rows caused by merged Word cells.
+    unique, seen = [], set()
+    for paper in papers:
+        key = re.sub(r"\W+", "", paper["text"].lower())[:500]
+        if key and key not in seen:
+            seen.add(key)
+            unique.append(paper)
+    return unique
 
 FILES=inventory()
 CSV_DATA=load_csvs()
@@ -142,9 +175,12 @@ def paper_index(texts):
 def _retrieve_tfidf(query,k=None):
     if not PAPERS: return []
     texts=[p["title"]+" "+p["text"] for p in PAPERS]
-    vec,mat=paper_index(tuple(texts))
-    q=vec.transform([query])
-    scores=cosine_similarity(q,mat).ravel()
+    try:
+        vec,mat=paper_index(tuple(texts))
+        q=vec.transform([query])
+        scores=cosine_similarity(q,mat).ravel()
+    except ValueError:
+        return []
     order=np.argsort(scores)[::-1]
     results=[(PAPERS[i],float(scores[i])) for i in order if scores[i]>0]
     return results if k is None else results[:k]
@@ -228,25 +264,127 @@ def train_ranker():
     model.fit(X,y,group=groups,verbose=False)
     return model,f"Trained on {len(d)} labelled query-paper pairs across {len(groups)} queries."
 
-def generate_answer(query,results):
-    key=st.session_state.get("llm_key","").strip()
-    if not key:
-        return ("**Retrieval-only mode:** Add an OpenAI API key in Settings to generate "
-                "a synthesized answer. The retrieved paper evidence is shown below. "
-                "No generated answer is being fabricated.")
-    try:
-        from openai import OpenAI
-        client=OpenAI(api_key=key)
-        context="\n\n".join([f"[{i+1}] {p['title']}\n{p['text']}" for i,(p,s) in enumerate(results)])
-        response=client.chat.completions.create(
-            model="gpt-4o-mini",temperature=0.1,
-            messages=[
-                {"role":"system","content":"Answer only from supplied research summaries. Cite claims using [1], [2]. State when evidence is absent. Distinguish study findings from interpretation. These are summaries, not full texts."},
-                {"role":"user","content":f"Question: {query}\n\nEvidence:\n{context}"}
-            ])
-        return response.choices[0].message.content
-    except Exception as e:
-        return f"LLM request failed: {e}. Retrieved evidence remains available below."
+def _sentences(text):
+    text = re.sub(r"\s+", " ", str(text)).strip()
+    return [s.strip() for s in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", text) if len(s.strip()) > 35]
+
+def generate_answer(query, results):
+    """Build a transparent extractive answer from retrieved paper summaries."""
+    if not results:
+        return ("**Insufficient evidence in the indexed collection.** "
+                "Try a more specific gene, pathway, disease or mechanism term.")
+
+    query_terms = set(re.findall(r"[A-Za-z0-9-]{3,}", query.lower()))
+    candidates = []
+    for paper, retrieval_score in results:
+        for sentence in _sentences(paper["text"]):
+            terms = set(re.findall(r"[A-Za-z0-9-]{3,}", sentence.lower()))
+            overlap = len(query_terms & terms) / max(1, len(query_terms))
+            score = 0.7 * float(retrieval_score) + 0.3 * overlap
+            if score > 0:
+                candidates.append((score, sentence, paper, float(retrieval_score)))
+
+    candidates.sort(key=lambda x: x[0], reverse=True)
+    selected, used = [], set()
+    for score, sentence, paper, retrieval_score in candidates:
+        key = re.sub(r"\W+", "", sentence.lower())
+        if key in used:
+            continue
+        used.add(key)
+        selected.append((sentence, paper, retrieval_score))
+        if len(selected) >= 6:
+            break
+
+    if not selected:
+        return ("**Insufficient directly matching evidence.** The collection returned "
+                "related summaries, but no extractable passage matched the question closely enough.")
+
+    lines = [
+        "**Evidence-based synthesis (extractive; no external language model used)**",
+        "",
+        "The passages below are selected from the retrieved paper summaries. "
+        "They are not full-text articles, and this synthesis does not establish causality."
+    ]
+    for i, (sentence, paper, score) in enumerate(selected, 1):
+        lines.append(f"- {sentence} **[{i}]**")
+    lines.extend(["", "**Sources**"])
+    for i, (_, paper, _) in enumerate(selected, 1):
+        lines.append(f"[{i}] {paper['title']} — *{paper['source']}*")
+    lines.extend([
+        "",
+        "_Interpretation limit: treat these as literature leads. Verify each claim against "
+        "the original publication before using it as a scientific conclusion._"
+    ])
+    return "\n".join(lines)
+
+def render_dataset_visuals(label, datasets):
+    """Create data-driven charts only when suitable columns exist."""
+    st.subheader(f"{label} data visualisations")
+    if not datasets:
+        st.info("No matching CSV datasets are available for visualisation.")
+        return
+    plotted = 0
+    for path, frame in datasets[:8]:
+        if frame.empty or len(frame.columns) == 0:
+            continue
+        with st.expander(f"{path.name} · visual summary", expanded=(plotted == 0)):
+            numeric = frame.select_dtypes(include=np.number).columns.tolist()
+            categorical = [c for c in frame.columns if c not in numeric and frame[c].nunique(dropna=True) <= 25]
+            c1, c2, c3 = st.columns(3)
+            c1.metric("Rows", f"{len(frame):,}")
+            c2.metric("Columns", len(frame.columns))
+            c3.metric("Numeric fields", len(numeric))
+            if numeric:
+                metric_col = st.selectbox(
+                    f"Numeric field · {path.name}", numeric,
+                    key=f"metric_{str(path)}"
+                )
+                values = pd.to_numeric(frame[metric_col], errors="coerce").dropna()
+                if len(values):
+                    hist = pd.DataFrame({metric_col: values})
+                    fig = px.histogram(hist, x=metric_col, nbins=30,
+                                       title=f"Distribution of {metric_col}")
+                    fig.update_layout(template="plotly_white", height=340)
+                    st.plotly_chart(fig, use_container_width=True)
+            if categorical:
+                cat_col = categorical[0]
+                counts = frame[cat_col].astype(str).value_counts().head(15).rename_axis(cat_col).reset_index(name="records")
+                fig = px.bar(counts, x=cat_col, y="records",
+                             title=f"Records by {cat_col}")
+                fig.update_layout(template="plotly_white", height=340, xaxis_tickangle=-35)
+                st.plotly_chart(fig, use_container_width=True)
+            if len(numeric) >= 2:
+                xcol, ycol = numeric[:2]
+                scatter = frame[[xcol, ycol]].replace([np.inf, -np.inf], np.nan).dropna()
+                if len(scatter) > 2:
+                    fig = px.scatter(scatter, x=xcol, y=ycol,
+                                     title=f"{ycol} vs {xcol}", opacity=0.65)
+                    fig.update_layout(template="plotly_white", height=360)
+                    st.plotly_chart(fig, use_container_width=True)
+            plotted += 1
+    if plotted == 0:
+        st.info("The matching files did not contain chartable tabular data.")
+
+
+def render_project_figures(label, disease_terms):
+    st.subheader(f"{label} saved research figures")
+    image_exts = {".png", ".jpg", ".jpeg", ".webp"}
+    candidates = []
+    for path in DATA.rglob("*"):
+        if not path.is_file() or path.suffix.lower() not in image_exts:
+            continue
+        searchable = str(path.relative_to(DATA)).lower()
+        if any(term in searchable for term in disease_terms) and not re.search(r"uterine|fibroid", searchable):
+            candidates.append(path)
+    if not candidates:
+        st.caption("No saved image figures with a matching disease label were found.")
+        return
+    candidates = sorted(candidates)[:30]
+    for start_idx in range(0, len(candidates), 2):
+        cols = st.columns(2)
+        for col, path in zip(cols, candidates[start_idx:start_idx+2]):
+            with col:
+                st.image(str(path), caption=path.name, use_container_width=True)
 
 # ---------- NAVIGATION ----------
 with st.sidebar:
@@ -324,6 +462,8 @@ elif page in ["PCOS workspace","Endometriosis workspace"]:
     matches=section_csv(terms)
 
     st.metric("Matching CSV files",len(matches))
+    render_dataset_visuals(page.split()[0], matches)
+    render_project_figures(page.split()[0], terms)
 
     if not matches:
         st.warning(
@@ -367,6 +507,38 @@ elif page=="Gene & evidence explorer":
         st.info("Enter a gene symbol to search indexed CSV evidence.")
     st.caption("Search is across columns whose names contain 'gene' or 'symbol'; it does not infer biological relationships.")
 
+    st.divider()
+    st.subheader("PCOS–Endometriosis shared-gene exploration")
+    disease_gene_sets = {}
+    for disease_name, terms in [("PCOS", ["pcos"]), ("Endometriosis", ["endometriosis", "endo"])]:
+        genes = set()
+        for path, frame in section_csv(terms):
+            gene_cols = [c for c in frame.columns if any(x in c.lower() for x in ["gene", "symbol"])]
+            for col in gene_cols:
+                genes.update(frame[col].dropna().astype(str).str.strip().str.upper())
+        disease_gene_sets[disease_name] = {g for g in genes if g and g not in {"NAN", "NONE"}}
+    pcos_genes, endo_genes = disease_gene_sets["PCOS"], disease_gene_sets["Endometriosis"]
+    shared = sorted(pcos_genes & endo_genes)
+    x1, x2, x3 = st.columns(3)
+    x1.metric("PCOS gene symbols", len(pcos_genes))
+    x2.metric("Endometriosis gene symbols", len(endo_genes))
+    x3.metric("Observed overlap", len(shared))
+    if pcos_genes or endo_genes:
+        overlap_frame = pd.DataFrame({
+            "Evidence group": ["PCOS only", "Shared", "Endometriosis only"],
+            "Gene symbols": [len(pcos_genes-shared), len(shared), len(endo_genes-shared)]
+        })
+        fig = px.bar(overlap_frame, x="Evidence group", y="Gene symbols",
+                     title="Observed gene-symbol overlap across indexed CSV files")
+        fig.update_layout(template="plotly_white", height=350)
+        st.plotly_chart(fig, use_container_width=True)
+        if shared:
+            st.dataframe(pd.DataFrame({"Shared gene symbol": shared}),
+                         use_container_width=True, hide_index=True)
+        st.caption("This is a filename- and column-derived exploratory overlap, not a validated biomarker set. Review source datasets, identifiers and harmonisation before interpretation.")
+    else:
+        st.info("No gene-symbol columns were detected in the indexed disease CSV files.")
+
 elif page=="Model evaluation":
     hero("MODEL INTELLIGENCE","Evaluate, don't assume.","Inspect model performance tables and validation caveats.")
     matches=[(p,df) for p,df in CSV_DATA if any(x in p.name.lower() for x in ["model","performance","validation","f1_summary"])]
@@ -374,6 +546,24 @@ elif page=="Model evaluation":
     for p,df in matches:
         with st.expander(f"{p.name} · {len(df)} rows"):
             st.dataframe(df,use_container_width=True)
+            numeric = df.select_dtypes(include=np.number).columns.tolist()
+            if numeric and not df.empty:
+                label_col = next((c for c in df.columns if c not in numeric), None)
+                metric_col = next((c for c in numeric if any(k in c.lower() for k in ["auc", "f1", "accuracy", "precision", "recall"])), numeric[0])
+                chart_df = df.copy()
+                chart_df[metric_col] = pd.to_numeric(chart_df[metric_col], errors="coerce")
+                chart_df = chart_df.dropna(subset=[metric_col]).head(30)
+                if not chart_df.empty:
+                    x_col = label_col or chart_df.index.astype(str)
+                    if label_col:
+                        fig = px.bar(chart_df, x=label_col, y=metric_col,
+                                     title=f"{metric_col} · {p.name}")
+                    else:
+                        chart_df = chart_df.reset_index(names="record")
+                        fig = px.bar(chart_df, x="record", y=metric_col,
+                                     title=f"{metric_col} · {p.name}")
+                    fig.update_layout(template="plotly_white", height=330, xaxis_tickangle=-30)
+                    st.plotly_chart(fig, use_container_width=True)
     st.warning("PCOS recovered ML outputs were reconstructed from notebook outputs, not original fitted model files. Validation design and dataset independence must be checked before comparing scores.")
 
 elif page=="Literature intelligence":
@@ -382,6 +572,8 @@ elif page=="Literature intelligence":
         st.error("No DOCX paper-summary collection found in data/literature.")
     else:
         st.caption(f"{len(PAPERS)} paper-summary records indexed from {len(set(p['source'] for p in PAPERS))} document(s). These are summaries, not full-text papers.")
+        if len(PAPERS) != 15:
+            st.warning(f"The collection should contain 15 paper records, but {len(PAPERS)} were parsed. Check the Word table structure before relying on retrieval completeness.")
         q=st.text_area("Research question",placeholder="What evidence supports shared genetic architecture between PCOS and endometriosis?")
         k=st.slider("Evidence passages",3,10,5)
         if st.button("Retrieve evidence",type="primary",disabled=not q.strip()):
@@ -435,12 +627,12 @@ elif page=="Data provenance":
     st.markdown("- Literature: paper summaries, not full-text articles.")
 
 elif page=="Settings":
-    hero("CONFIGURATION","Connect the intelligence layer.","Keys are held in this session only; do not commit secrets to GitHub.")
-    st.text_input("OpenAI API key",type="password",key="llm_key",
-                  help="Optional. Used for answer synthesis over retrieved paper summaries.")
-    st.caption("The key is not written to project files or Git. Re-enter it after a fresh app session.")
-    st.info("Without an API key, literature retrieval and source inspection still work; generated synthesis is disabled.")
-    st.subheader("Current configuration")
-    st.write({"Paper records":len(PAPERS),"CSV files":len(CSV_DATA),
-              "XGBoost available":XGBRanker is not None,
-              "LLM key configured":bool(st.session_state.get("llm_key",""))})
+    hero("CONFIGURATION","Research controls.","Inspect the local retrieval and reranking configuration.")
+    st.markdown("**Literature retrieval:** TF-IDF lexical retrieval over the curated paper-summary collection.")
+    st.markdown("**Answer synthesis:** Local extractive sentence selection with numbered source references. No external API key is required.")
+    st.markdown("**Reranking:** XGBoost is used only when a saved, successfully trained reranker exists.")
+    st.metric("Paper-summary records loaded", len(PAPERS))
+    st.metric("XGBoost package available", "Yes" if XGBRanker is not None else "No")
+    st.metric("Saved reranker", "Yes" if (LIT/"xgboost_reranker.joblib").exists() else "No")
+    st.metric("Saved relevance judgements", len(pd.read_csv(feedback_path())) if feedback_path().exists() else 0)
+    st.info("The literature collection contains summaries rather than full-text papers. Relevance feedback must be genuine; the app does not create training labels automatically.")
